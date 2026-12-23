@@ -21,6 +21,14 @@ h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em;text-wrap:ba
 #nav a[aria-current] .f{fill:currentColor}
 #nav a span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #nav .logo,#nav .langs{display:none}
+/* the plus: ten more stories */
+.plus{display:flex;align-items:center;justify-content:center;gap:9px;font-weight:700}
+.plus svg{flex:none;width:38px;height:38px;padding:8px;border-radius:50%;background:var(--ink);fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;transition:transform .25s var(--go)}
+.plus:active svg{transform:scale(.88)}.plus.busy svg{animation:spin .52s linear infinite}
+#nav .plus{flex:1}#nav .plus svg{width:38px;height:38px;stroke:#fff;stroke-width:2.4}
+#nav .plus span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.plus.wide{height:56px;font-size:18px;margin-bottom:auto}
+.slip{position:fixed;z-index:8;left:50%;bottom:calc(var(--nav) + var(--low) + 18px);width:max-content;max-width:min(88vw,430px);translate:-50% 0;padding:13px 22px;background:#fdf9f2;font-weight:700;line-height:1.45;text-align:center;text-wrap:balance;clip-path:var(--scrap);animation:up .45s var(--go)}
 .langs{display:flex;justify-content:flex-end;font-size:14px;font-weight:700}
 .langs button{height:44px;padding:0 6px;color:var(--grey);white-space:nowrap}.langs button:last-child{padding-right:0}
 .langs [aria-pressed=true]{color:var(--ink);text-decoration:underline 1.5px;text-underline-offset:5px}
@@ -145,43 +153,7 @@ em.ko>span{background-position:0 97%}
 .clip span{display:block;font-size:14px;line-height:1.45;color:var(--grey)}
 .clip .w{margin-top:14px;font:400 18px/1.25 var(--type);overflow-wrap:anywhere}
 .clip .w p{font:400 21px/1.1 var(--pen);margin-top:3px}
-.clip>div>button{height:44px;color:var(--red);font-weight:700;margin-bottom:-10px}
-.head{display:flex;align-items:center;gap:6px;margin-bottom:6px}
-#page .head h2{margin:0 auto 0 0}
-.plus,.tidy{flex:none;height:44px;display:flex;align-items:center;justify-content:center;font-weight:700}
-.plus{width:44px}.plus svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .35s var(--go)}
-.plus[aria-expanded=true] svg{transform:rotate(45deg)}
-.tidy{padding:0 0 0 8px;text-decoration:underline 1.5px;text-underline-offset:6px}
-.pick button{flex:none;padding:0 8px;height:44px;font-weight:700;color:var(--grey);white-space:nowrap}
-.pick button i{font:400 13px/1 var(--type);margin-left:5px;display:inline-block}
-.pick button[aria-pressed=true]{color:var(--ink);text-decoration:underline 1.5px;text-underline-offset:6px}
-.slip{position:relative;isolation:isolate;padding:16px 18px 10px;margin:4px 0 14px;max-width:460px}
-.slip::before{content:"";position:absolute;z-index:-1;inset:0 -4px;background:var(--sheet);filter:drop-shadow(0 1px 1.5px rgba(40,20,10,.28));clip-path:var(--scrap)}
-.tabs{display:flex;gap:18px;margin:-6px 0 6px}.tabs button{height:44px;font-weight:700;color:var(--grey)}.tabs [aria-pressed=true]{color:var(--ink);text-decoration:underline 1.5px;text-underline-offset:6px}
-.slip label{display:block;margin-bottom:12px}.slip label span{display:block;font-size:14px;color:var(--grey)}
-.slip input{width:100%;height:42px;padding:0;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;background:none;color:inherit;font:400 18px/1.3 var(--body);outline:0}
-.slip input:focus{border-bottom-width:2.5px}
-.slip input::placeholder{color:#8a827b}
-.wrong{color:var(--red);font-size:15px}.wrong:empty{display:none}
-.ends{display:flex;justify-content:space-between}.ends button{height:46px;font-weight:700}
-.ends [type=submit]{text-decoration:underline 1.5px;text-underline-offset:6px}
-.undo,.folder-acts{display:flex;gap:18px;align-items:center;font-weight:700}
-.undo button,.folder-acts button{height:44px;font-weight:700;text-decoration:underline;text-underline-offset:5px}
-/* tidying: the slips are straightened, and a tap picks one */
-.clip{position:relative;transition:transform .35s var(--go),opacity .25s}
-.sorting{padding-bottom:150px}
-.sorting .clip{transform:none!important}
-.sorting .clip:not(.picked){opacity:.72}
-.choose{position:absolute;inset:0;width:100%;display:block}
-.choose svg{position:absolute;top:10px;right:10px;width:32px;height:32px;padding:5px;border-radius:50%;background:var(--sheet);fill:none;stroke:transparent;stroke-width:3;box-shadow:0 0 0 1.5px var(--ink)}
-.picked .choose svg{background:var(--ink);stroke:#fff}
-.bar{position:fixed;z-index:2;inset:auto 0 calc(var(--nav) + var(--low));padding:6px var(--side) 8px;background:var(--sheet);box-shadow:0 -1px 0 rgba(50,28,10,.14),0 -8px 20px rgba(50,28,10,.12)}
-.bar>div{display:flex;align-items:center;gap:4px 18px;max-width:820px;margin:0 auto}
-.bar button{height:44px;font-weight:700;white-space:nowrap;text-decoration:underline;text-underline-offset:5px}
-.bar>div:first-child button{margin-left:auto}
-.to{overflow-x:auto;scrollbar-width:none}.to::-webkit-scrollbar{display:none}.to>*{flex:none}.to span{font-size:14px;color:var(--grey)}
-.bar .red{color:var(--red);margin-left:0!important}
-.sorting .clip a:first-child{padding-right:36px;min-height:34px}
+.clip button{height:44px;color:var(--red);font-weight:700;margin-bottom:-10px}
 
 /* short phones */
 @media (max-height:700px) and (max-width:899px){.say{font-size:16px;line-height:1.45}.headline{padding-top:2px}.text{padding-top:8px}.by{font-size:15px;margin-top:3px}.end h2{font-size:32px}}
@@ -191,6 +163,7 @@ em.ko>span{background-position:0 97%}
 :root{--nav:56px;--side:40px;--low:0px}
 #nav{inset:0 0 auto;height:var(--nav);padding:0 var(--side);gap:28px;align-items:center}#nav::before{inset:auto 0 -5px}
 #nav a{flex:none;height:44px;font-size:16px}#nav svg{display:none}#nav a span{position:static;width:auto;height:auto;overflow:visible;clip-path:none}#nav a[aria-current]{text-decoration:underline 1.5px;text-underline-offset:6px}
+#nav .plus{flex:none;height:44px;font-size:16px}#nav .plus svg{display:block;width:28px;height:28px;padding:5px}#nav .plus span{position:static;width:auto;height:auto;clip-path:none}.slip{bottom:32px}
 #nav .logo{display:flex;font:italic 400 28px/1 "IM Fell English",Georgia,serif;color:var(--ink);margin-right:12px}
 #nav .langs{display:flex;margin-left:auto;font-size:16px}
 #reel,#page{margin-top:var(--nav)}
@@ -214,7 +187,6 @@ em.ko>span{background-position:0 97%}
 .sheet .pic{grid-area:1/2/3/3;margin:0 -40px 0 0;mask-image:url(assets/paper/fade-x.webp)}
 
 .end h2{font-size:56px}
-.bar{bottom:0}
 #page{padding-top:28px}#page h2{font-size:40px}
 .clips{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:30px 26px}
 }

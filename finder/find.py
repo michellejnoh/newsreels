@@ -287,7 +287,7 @@ def main():
     cfg = json.loads((ROOT / "finder/sources.json").read_text("utf-8"))["categories"]
     today = NOW.astimezone(KST).date()
     seen = set()  # nothing shown on the site in the last 45 days comes back
-    for p in (ROOT / "editions").glob("20??-??-??.json"):
+    for p in (ROOT / "editions").glob("20??-??-??*.json"):
         if p.stem != today.isoformat() and (today - dt.date.fromisoformat(p.stem)).days <= 45:
             seen |= {i["url"] for i in json.loads(p.read_text("utf-8"))["items"]}
     log = {"feeds": [], "found": {}, "signals": {}}
