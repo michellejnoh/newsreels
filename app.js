@@ -1,8 +1,8 @@
 'use strict';
 const CATS = ['linguistics', 'music', 'society', 'math', 'literature'];
 const T = {
-  en: { all: 'All', linguistics: 'Linguistics', music: 'Music', society: 'Society', math: 'Math', literature: 'Literature', deeper: 'Read on', save: 'Clip', saved: 'Clipped', orig: 'Original', back: 'Back', word: 'Word of the day', facts: 'In brief', read: 'Read the original', end: 'That’s all for today', endPast: 'End of this issue', next: 'You’ve reached the back page. The next issue arrives tomorrow morning.', nextPast: 'You are reading a back issue.', top: 'Start again', older: 'Previous issue', home: 'Home', feed: 'Feed', every: 'All sections', issueOf: (d) => `Issue of ${d}`, count: (n) => `${n} stories`, today: 'Today’s paper', issues: 'Back issues', issuesNote: 'Every issue is kept here by date.', clips: 'Clippings', none: 'Nothing clipped yet. Press Clip on an article and it stays here, on this device.', remove: 'Remove', more: 'Show older issues', nothing: 'No article in this section that day.', fail: 'The paper could not be loaded. Check the connection and try again.', retry: 'Try again', cats: 'Sections', nav: 'Pages' },
-  ko: { all: '전체', linguistics: '언어학', music: '음악', society: '사회', math: '수학', literature: '문학', deeper: '더 읽기', save: '스크랩', saved: '스크랩함', orig: '원문', back: '돌아가기', word: '오늘의 단어', facts: '간추린 소식', read: '원문 읽기', end: '오늘은 여기까지', endPast: '이 호는 여기까지', next: '마지막 면이에요. 다음 호는 내일 아침에 나옵니다.', nextPast: '지난 호를 읽고 있어요.', top: '처음부터', older: '이전 호', home: '홈', feed: '피드', every: '전체 보기', issueOf: (d) => `${d} 호`, count: (n) => `기사 ${n}편`, today: '오늘 신문', issues: '지난 호', issuesNote: '모든 호를 날짜별로 모아 두었어요.', clips: '스크랩', none: '아직 스크랩한 기사가 없어요. 기사에서 스크랩을 누르면 이 기기에 남습니다.', remove: '지우기', more: '더 오래된 호 보기', nothing: '이날은 이 분야 기사가 없어요.', fail: '신문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', retry: '다시 시도', cats: '분야', nav: '화면' }
+  en: { all: 'All', linguistics: 'Linguistics', music: 'Music', society: 'Society', math: 'Math', literature: 'Literature', deeper: 'Read on', save: 'Clip', saved: 'Clipped', orig: 'Original', back: 'Back', word: 'Word of the day', facts: 'In brief', read: 'Read the original', end: 'That’s all for today', endPast: 'End of this issue', next: 'You’ve reached the back page. The next issue arrives tomorrow morning.', nextPast: 'You are reading a back issue.', top: 'Start again', older: 'Previous issue', home: 'Home', feed: 'Feed', every: 'All sections', issueOf: (d) => `Issue of ${d}`, count: (n) => `${n} stories`, today: 'Today’s paper', issues: 'Back issues', issuesNote: 'Every issue is kept here by date.', clips: 'Clippings', none: 'Nothing clipped yet. Press Clip on an article and it stays here, on this device.', remove: 'Remove', more: 'Show older issues', nothing: 'No article in this section that day.', fail: 'The paper could not be loaded. Check the connection and try again.', retry: 'Try again', cats: 'Sections', nav: 'Pages', add: 'Add', tidy: 'Tidy', done: 'Done', newFolder: 'New folder', addLink: 'Add an article', folderName: 'Folder name', link: 'Link', linkTitle: 'Title', make: 'Make', put: 'Add', close: 'Close', loose: 'No folder', moveTo: 'Move to', pickAll: 'Select all', pickNone: 'Clear', tap: 'Tap the clippings you want to sort.', picked: (n) => `${n} selected`, gone: (n) => `${n} removed`, undo: 'Undo', rename: 'Rename folder', drop: 'Delete folder', badLink: 'This link does not look right. Copy the whole address.', twice: 'This article is already in your clippings.', bare: 'This folder is empty. Press Tidy to move clippings here.', mine: 'Added by you', keep: 'Save' },
+  ko: { all: '전체', linguistics: '언어학', music: '음악', society: '사회', math: '수학', literature: '문학', deeper: '더 읽기', save: '스크랩', saved: '스크랩함', orig: '원문', back: '돌아가기', word: '오늘의 단어', facts: '간추린 소식', read: '원문 읽기', end: '오늘은 여기까지', endPast: '이 호는 여기까지', next: '마지막 면이에요. 다음 호는 내일 아침에 나옵니다.', nextPast: '지난 호를 읽고 있어요.', top: '처음부터', older: '이전 호', home: '홈', feed: '피드', every: '전체 보기', issueOf: (d) => `${d} 호`, count: (n) => `기사 ${n}편`, today: '오늘 신문', issues: '지난 호', issuesNote: '모든 호를 날짜별로 모아 두었어요.', clips: '스크랩', none: '아직 스크랩한 기사가 없어요. 기사에서 스크랩을 누르면 이 기기에 남습니다.', remove: '지우기', more: '더 오래된 호 보기', nothing: '이날은 이 분야 기사가 없어요.', fail: '신문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', retry: '다시 시도', cats: '분야', nav: '화면', add: '추가', tidy: '정리', done: '완료', newFolder: '새 묶음', addLink: '기사 추가', folderName: '묶음 이름', link: '기사 주소', linkTitle: '제목', make: '만들기', put: '추가', close: '닫기', loose: '묶음 없음', moveTo: '옮길 곳', pickAll: '모두 고르기', pickNone: '고르기 취소', tap: '정리할 기사를 눌러 고르세요.', picked: (n) => `${n}개 고름`, gone: (n) => `${n}개 지움`, undo: '되돌리기', rename: '묶음 이름 바꾸기', drop: '묶음 없애기', badLink: '주소가 올바르지 않아요. 전체 주소를 복사해 붙여 넣어 주세요.', twice: '이미 스크랩에 있는 기사예요.', bare: '아직 빈 묶음이에요. 정리를 눌러 기사를 옮겨 보세요.', mine: '직접 추가', keep: '저장' }
 };
 const PAPER = '#f4e3da'; // newsprint pink for the pages; each section has its own paper in the feed
 const TONE = { society: '#ead7a4', math: '#c3d3df', linguistics: '#d5cbe0', music: '#e8c0b9', literature: '#c9d5bd' };
@@ -268,11 +268,89 @@ function backIssues() {
   if (dates.length > shown) box.append(el('button', { type: 'button', className: 'more', textContent: t('more'), onclick: () => { shown += 30; route(true); } }));
   return box;
 }
+// Clippings: kept on this device, in folders that you make. "+" adds a folder or an article of your own, Tidy sorts many at once.
+let folders = store.get('folders', []);
+const desk = { folder: 'all', tidy: false, picked: new Set(), form: '', gone: null, timer: 0 };
+const keep = () => { store.set('saved', saved); store.set('folders', folders); reelKey = ''; };
+const inFolder = (id) => saved.filter((a) => id === 'all' || (id === 'loose' ? !folders.some((f) => f.id === a.folder) : a.folder === id));
+// draws the screen again; every slip slides from where it was to its new place
+function shuffle(focus) {
+  if (now.view !== 'clips' || $('page').hidden) return;
+  const p = $('page'), top = p.scrollTop, was = new Map([...p.querySelectorAll('.clip')].map((c) => [c.dataset.url, c.getBoundingClientRect()]));
+  p.replaceChildren(clippings()); p.scrollTop = top;
+  if (focus) p.querySelector(focus)?.focus({ preventScroll: true });
+  if (calm()) return;
+  p.querySelectorAll('.clip').forEach((c) => {
+    const a = was.get(c.dataset.url), b = c.getBoundingClientRect();
+    if (!a) c.animate([{ opacity: 0, translate: '0 -26px' }, { opacity: 1, translate: '0 0' }], { duration: 380, easing: 'cubic-bezier(.16,1,.3,1)' });
+    else if (Math.abs(a.left - b.left) + Math.abs(a.top - b.top) > 2) c.animate([{ translate: `${a.left - b.left}px ${a.top - b.top}px` }, { translate: '0 0' }], { duration: 480, easing: 'cubic-bezier(.16,1,.3,1)' });
+  });
+}
+function discard(rows) {
+  const urls = new Set(rows.map((a) => a.url)); if (!urls.size) return;
+  clearTimeout(desk.timer); desk.gone = { before: saved, count: urls.size };
+  saved = saved.filter((a) => !urls.has(a.url)); desk.picked.clear(); keep(); shuffle('.undo button');
+  desk.timer = setTimeout(() => { desk.gone = null; $('page').querySelector('.undo')?.remove(); }, 8000);
+}
+function moveTo(id) { saved = saved.map((a) => desk.picked.has(a.url) ? { ...a, folder: id === 'loose' ? '' : id } : a); desk.picked.clear(); keep(); shuffle('.tidy'); }
+const openForm = (name) => { desk.form = desk.form === name ? '' : name; shuffle(desk.form ? '.slip input' : '.plus'); };
+function slip() {
+  const button = (label, fn, cls = '') => el('button', { type: 'button', className: cls, textContent: label, onclick: fn }), note = el('p', { className: 'wrong', role: 'alert' });
+  const field = (label, props) => { const i = el('input', { autocomplete: 'off', ...props }); return [el('label', {}, el('span', { textContent: label }), i), i]; };
+  const renaming = desk.form === 'rename' && folders.find((f) => f.id === desk.folder), link = desk.form === 'link';
+  const tabs = renaming ? el('b', { textContent: t('rename') }) : el('div', { className: 'tabs' }, ...[['folder', 'newFolder'], ['link', 'addLink']].map(([k, label]) => { const b = button(t(label), () => { desk.form = k; shuffle('.slip input'); }); b.setAttribute('aria-pressed', k === desk.form); return b; }));
+  const [l1, i1] = link ? field(t('link'), { type: 'url', inputMode: 'url', placeholder: 'https://', autocapitalize: 'off', spellcheck: false }) : field(t('folderName'), { type: 'text', maxLength: 24, value: renaming ? renaming.name : '' });
+  const [l2, i2] = link ? field(t('linkTitle'), { type: 'text', maxLength: 120 }) : [];
+  return el('form', { className: 'slip', noValidate: true, oninput: () => { note.textContent = ''; }, onsubmit: (e) => {
+    e.preventDefault(); const v = i1.value.trim();
+    if (!v) return i1.focus();
+    if (!link) {
+      if (renaming) folders = folders.map((f) => f === renaming ? { ...f, name: v } : f);
+      else {
+        const id = 'f' + Date.now().toString(36); folders = [...folders, { id, name: v }];
+        if (desk.picked.size) { saved = saved.map((a) => desk.picked.has(a.url) ? { ...a, folder: id } : a); desk.picked.clear(); }
+        desk.folder = id;
+      }
+    } else {
+      let u; try { u = new URL(/^[a-z]+:/i.test(v) ? v : 'https://' + v); } catch { /* checked below */ }
+      if (!u || !/^https?:$/.test(u.protocol) || !u.hostname.includes('.')) { note.textContent = t('badLink'); return i1.focus(); }
+      if (saved.some((a) => a.url === u.href)) { note.textContent = t('twice'); return i1.focus(); }
+      const source = u.hostname.replace(/^www\./, ''), title = i2.value.trim() || source, d = new Date();
+      saved = [{ url: u.href, source, mine: true, date: [d.getFullYear(), d.getMonth() + 1, d.getDate()].map((x) => String(x).padStart(2, '0')).join('-'), en: { title }, ko: { title }, folder: folders.some((f) => f.id === desk.folder) ? desk.folder : '' }, ...saved];
+      if (desk.folder === 'loose') desk.folder = 'all';
+    }
+    desk.form = ''; keep(); shuffle('.plus');
+  } }, tabs, l1, l2, note, el('div', { className: 'ends' }, button(t('close'), () => openForm(desk.form)), el('button', { type: 'submit', textContent: t(link ? 'put' : renaming ? 'keep' : 'make') })));
+}
 function clippings() {
-  const box = el('div', {}, el('h2', { textContent: t('clips') })), rows = saved;
-  if (!rows.length) box.append(el('p', { textContent: t('none') }));
-  else box.append(el('div', { className: 'clips' }, ...rows.map((a) => el('article', { className: 'clip' }, el('div', {}, pic(a, false), el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: a[lang].title }), el('span', { textContent: `${t(a.cat)}, ${a.source}, ${day(a.date)}` }),
-    el('div', { className: 'w' }, a.word, el('span', { className: 'ipa', textContent: a.ipa }), el('p', { textContent: a[lang].def })), el('button', { type: 'button', textContent: t('remove'), onclick: () => { toggle(a); route(true); } })))) ));
+  if (!['all', 'loose'].includes(desk.folder) && !folders.some((f) => f.id === desk.folder)) desk.folder = 'all';
+  if (desk.folder === 'loose' && !folders.length) desk.folder = 'all';
+  const rows = inFolder(desk.folder), own = folders.find((f) => f.id === desk.folder);
+  const button = (label, fn, cls = '') => el('button', { type: 'button', className: cls, textContent: label, onclick: fn });
+  const plus = el('button', { type: 'button', className: 'plus', title: t('add'), onclick: () => openForm(desk.form || 'folder') }, svg('0 0 24 24', '<path d="M12 4.500v15M4.500 12h15"/>'));
+  plus.setAttribute('aria-label', t('add')); plus.setAttribute('aria-expanded', !!desk.form);
+  const tidy = button(t(desk.tidy ? 'done' : 'tidy'), () => { desk.tidy = !desk.tidy; if (desk.tidy && !rows.length) desk.folder = 'all'; desk.picked.clear(); if (desk.form === 'rename') desk.form = ''; shuffle('.tidy'); }, 'tidy'); tidy.setAttribute('aria-pressed', desk.tidy);
+  const box = el('div', { className: 'desk' + (desk.tidy ? ' sorting' : '') }, el('div', { className: 'head' }, el('h2', { textContent: t('clips') }), plus, saved.length || folders.length ? tidy : null));
+  if (desk.form) box.append(slip());
+  if (folders.length) box.append(el('div', { className: 'pick' }, ...[['all', t('all')], ...folders.map((f) => [f.id, f.name]), ['loose', t('loose')]].map(([id, name]) => { const b = el('button', { type: 'button', onclick: () => { desk.folder = id; desk.picked.clear(); if (desk.form === 'rename') desk.form = ''; shuffle('.pick [aria-pressed=true]'); } }, name, el('i', { textContent: inFolder(id).length })); b.setAttribute('aria-pressed', id === desk.folder); return b; })));
+  if (desk.gone) box.append(el('p', { className: 'undo', role: 'status' }, T[lang].gone(desk.gone.count), button(t('undo'), () => { clearTimeout(desk.timer); saved = desk.gone.before; desk.gone = null; keep(); shuffle('.plus'); })));
+  if (desk.tidy && own) box.append(el('p', { className: 'folder-acts' }, button(t('rename'), () => openForm('rename')), button(t('drop'), () => { saved = saved.map((a) => a.folder === own.id ? { ...a, folder: '' } : a); folders = folders.filter((f) => f !== own); desk.folder = 'all'; desk.form = ''; keep(); shuffle('.plus'); })));
+  if (!rows.length) box.append(el('p', { textContent: t(saved.length || folders.length ? 'bare' : 'none') }));
+  else box.append(el('div', { className: 'clips' }, ...rows.map((a) => {
+    const on = desk.picked.has(a.url), words = a[lang] || a.en;
+    const c = el('article', { className: 'clip' + (on ? ' picked' : ''), 'data-url': a.url }, el('div', { inert: desk.tidy }, a.pic ? pic(a, false) : null, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: words.title }), el('span', { textContent: [a.mine ? t('mine') : t(a.cat), a.source, day(a.date)].join(', ') }),
+      a.word ? el('div', { className: 'w' }, a.word, el('span', { className: 'ipa', textContent: a.ipa }), el('p', { textContent: words.def })) : null, desk.tidy ? null : button(t('remove'), () => discard([a]))));
+    if (desk.tidy) {
+      const b = el('button', { type: 'button', className: 'choose', onclick: () => { on ? desk.picked.delete(a.url) : desk.picked.add(a.url); shuffle(`[data-url="${CSS.escape(a.url)}"] .choose`); } }, svg('0 0 24 24', '<path d="M5 12.500 10 17.500 19.500 6.500"/>'));
+      b.setAttribute('aria-pressed', on); b.setAttribute('aria-label', words.title); c.append(b);
+    }
+    return c;
+  })));
+  if (desk.tidy && rows.length) {
+    const n = desk.picked.size, all = n === rows.length;
+    box.append(el('div', { className: 'bar' }, el('div', {}, el('b', { textContent: n ? T[lang].picked(n) : t('tap') }), button(t(all ? 'pickNone' : 'pickAll'), () => { desk.picked = new Set(all ? [] : rows.map((a) => a.url)); shuffle('.bar button'); }), n ? button(t('remove'), () => discard(rows.filter((a) => desk.picked.has(a.url))), 'red') : null),
+      n ? el('div', { className: 'to' }, el('span', { textContent: t('moveTo') }), ...folders.filter((f) => f !== own).map((f) => button(f.name, () => moveTo(f.id))), own ? button(t('loose'), () => moveTo('loose')) : null, button('+ ' + t('newFolder'), () => { desk.form = 'folder'; shuffle(); $('page').scrollTop = 0; $('page').querySelector('.slip input').focus(); })) : null));
+  }
   return box;
 }
 const at = () => Math.round($('reel').scrollTop / ($('reel').clientHeight || 1));
@@ -326,6 +404,7 @@ async function route(again) {
   stopTear(); now = next; document.documentElement.lang = lang; nav(); watch.disconnect();
   $('reel').hidden = !inFeed; p.hidden = inFeed;
   if (inFeed) { feed(d, again); $('reel').focus({ preventScroll: true }); return; }
+  if (now.view !== 'clips') { desk.tidy = false; desk.form = ''; desk.gone = null; desk.picked.clear(); }
   if (again) reelKey = ''; // the language or the clippings changed: the feed is drawn afresh next time
   p.replaceChildren(now.view === 'home' ? front(d) : now.view === 'issues' ? backIssues() : clippings());
   paint(PAPER); $('nav').style.setProperty('--done', 0); lift(p);
