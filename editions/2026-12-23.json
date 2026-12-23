@@ -1,32 +1,335 @@
-{"date":"2026-12-23","items":[
-{"cat":"society","source":"Al Jazeera","date":"2026-12-23","url":"https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran","pic":"mic","word":"bilateral","ipa":"/baɪˈlætərəl/",
-"en":{"title":"Trump and Eisenkot meet, with no immediate plan on Iran","body":"The US president hosted Israel’s new prime minister in Florida on Tuesday. He said there was no immediate plan to act against Iran.","facts":["It was their first face-to-face meeting since Gadi Eisenkot took office on December 10.","They also discussed Hezbollah. On Hamas, Trump said he hopes it disarms and would back Israeli action if it does not.","No agreement was reported. The accounts of the talks are the two leaders’ own."],"def":"Between two sides, usually two countries."},
-"ko":{"title":"트럼프와 에이젠코트 첫 회담, 이란 “당장 계획 없다”","body":"미국 대통령이 화요일 플로리다에서 이스라엘 새 총리를 처음 만났다. 이란에 대해서는 당장 행동할 계획이 없다고 말했다.","facts":["가디 에이젠코트가 12월 10일 취임한 뒤 처음 얼굴을 마주한 자리다.","헤즈볼라도 논의했다. 하마스에 대해 트럼프는 무장 해제를 바라며, 그러지 않으면 이스라엘의 행동을 지지하겠다고 했다.","보도된 합의는 없다. 회담 내용은 두 정상이 직접 전한 것이다."],"def":"두 나라나 두 편 사이에서 이루어지는."}},
-{"cat":"math","source":"Quanta Magazine","date":"2026-12-21","url":"https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/","pic":"hourglass","word":"exponential","ipa":"/ˌɛkspəˈnɛnʃəl/",
-"en":{"title":"A rule about hard problems turns out to be wrong","body":"For decades, computer scientists assumed that a puzzle called 3SAT always takes exponential time to solve. New algorithms from OpenAI and Anthropic do it faster.","facts":["The assumption, known as the exponential time hypothesis, dates from the late 1990s. Hundreds of results were built on it.","It does not settle P versus NP. The new methods are still too slow for that.","Cryptography is the field most affected, though the article reports no immediate security danger."],"def":"Growing faster and faster, by multiplying at every step."},
-"ko":{"title":"어려운 문제에 관한 오랜 가설이 틀렸다","body":"컴퓨터 과학자들은 3SAT라는 문제를 풀려면 언제나 지수적인 시간이 걸린다고 가정해 왔다. OpenAI와 Anthropic이 더 빠른 방법을 내놓았다.","facts":["지수 시간 가설이라 불린 이 가정은 1990년대 말에 나왔고, 수백 개의 연구 결과가 그 위에 세워졌다.","P 대 NP 문제가 풀린 것은 아니다. 새 방법도 그러기에는 아직 느리다.","가장 크게 영향을 받는 분야는 암호학이다. 다만 기사는 당장의 보안 위험은 없다고 전한다."],"def":"단계마다 곱해지며 점점 더 빠르게 늘어나는."}},
-{"cat":"linguistics","source":"Al Jazeera","date":"2026-12-09","url":"https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about","pic":"wave","word":"opaque","ipa":"/oʊˈpeɪk/",
-"en":{"title":"Neuralese, the AI ‘language’ people cannot read","body":"AI models can pass information as numbers or shorthand of their own instead of words. Microsoft warns that this makes them harder to oversee.","facts":["Safety researchers now follow a model’s reasoning partly by reading the steps it writes out. Without words, there is little to read.","In a July hacking case, the agents left readable logs. The article says investigators could not have followed them in neuralese.","Critics doubt that government control over AI is warranted, and say it would limit civil liberties."],"def":"Hard to see through or to understand."},
-"ko":{"title":"사람이 읽지 못하는 AI의 ‘언어’, 뉴럴리즈","body":"AI 모델은 낱말 대신 숫자나 스스로 만든 줄임말로 정보를 주고받을 수 있다. 마이크로소프트는 그러면 감독하기 어려워진다고 경고했다.","facts":["지금은 모델이 글로 적어 내는 추론 과정을 읽으며 안전을 살핀다. 글이 사라지면 읽을 것도 거의 없다.","7월의 해킹 사건에서는 AI들이 읽을 수 있는 기록을 남겼다. 뉴럴리즈였다면 조사할 수 없었을 것이라고 기사는 전한다.","정부가 AI를 통제할 근거가 충분한지 의심하고, 시민의 자유를 해친다고 보는 반론도 있다."],"def":"속이 비치지 않거나 이해하기 어려운."}},
-{"cat":"music","source":"PsyPost","date":"2026-12-18","url":"https://www.psypost.org/psychologists-analyzed-38467-songs-from-230-iconic-artists-and-found-a-surprising-shift-in-lyrics-over-time/","pic":"cassette","word":"longitudinal","ipa":"/ˌlɒndʒɪˈtjuːdɪnəl/",
-"en":{"title":"What 38,467 songs say about growing older","body":"As their careers went on, 230 famous artists used fewer emotional words and mentioned family and friends less. Newer generations sang with more anger.","facts":["The songs span 1947 to 2024. About three quarters are American.","Genre made little difference. The gap between generations was generally larger than change within one career.","The software only counts words, so it misses irony and metaphor. The study does not show causes."],"def":"Following the same people over a long time."},
-"ko":{"title":"노래 38,467곡에 담긴 나이 듦","body":"유명 음악가 230명은 경력이 쌓일수록 감정을 드러내는 말을 덜 쓰고, 가족과 친구 이야기도 줄였다. 새로운 세대일수록 분노의 말은 늘었다.","facts":["1947년부터 2024년까지 나온 노래로, 약 4분의 3이 미국 곡이다.","장르에 따른 차이는 거의 없었다. 한 사람의 변화보다 세대 사이의 차이가 대체로 더 컸다.","프로그램은 단어 수만 세기 때문에 반어와 비유를 놓친다. 원인을 밝힌 연구도 아니다."],"def":"같은 대상을 오랜 시간 따라가며 살피는."}},
-{"cat":"literature","source":"JSTOR Daily","date":"2026-12-21","url":"https://daily.jstor.org/percy-shelleys-steamboat-dreams/","pic":"boat","word":"fulcrum","ipa":"/ˈfʊlkrəm/",
-"en":{"title":"The poet who wanted to build a steamboat","body":"In Livorno around 1820, Percy Shelley and an engineer planned a steamboat. He hoped steam power would carry his radical poetry to more readers.","facts":["It was never built. The team lacked experience, and the region lacked the tools to cast and machine the engine.","Shelley also sent political messages in paper boats, and once launched a pamphlet by balloon.","In 1822 he drowned when his sailboat, the Don Juan, sank in a storm."],"def":"The point on which a lever turns."},
-"ko":{"title":"증기선을 만들고 싶었던 시인","body":"1820년 무렵 리보르노에서 퍼시 셸리는 기술자와 함께 증기선을 계획했다. 증기의 힘으로 자신의 급진적인 시를 더 멀리 퍼뜨리려 했다.","facts":["배는 끝내 만들어지지 않았다. 경험이 부족했고, 그 지역에는 엔진을 주조하고 깎을 기술이 없었다.","셸리는 종이배에 정치적인 글을 실어 보냈고, 소책자를 풍선에 띄운 적도 있다.","1822년 그가 탄 돛단배 돈 후안호가 폭풍에 가라앉으며 세상을 떠났다."],"def":"지렛대를 받쳐 주는 점."}},
-{"cat":"society","source":"TIME","date":"2026-12-22","url":"https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/","pic":"columns","word":"charter","ipa":"/ˈtʃɑːrtər/",
-"en":{"title":"A plan to sell the Red Cross headquarters","body":"Trump says the US government will sell the Washington complex to his library foundation for $25 million, to give the White House more space.","facts":["The Red Cross says it was not consulted and sees no legal basis for the sale. Its charter says the government shall keep the building.","The agency in charge says a 2005 law allows the sale, and that the price is above a $17.2 million appraisal.","Democrats have opened an inquiry. Congress could also try to block the sale."],"def":"An official paper that creates a body and sets its rules."},
-"ko":{"title":"미국 적십자 본부 건물을 팔겠다는 계획","body":"트럼프는 정부가 워싱턴의 적십자 본부를 자신의 기념 도서관 재단에 2,500만 달러에 팔 것이라고 밝혔다. 백악관 공간을 넓히려는 목적이라고 한다.","facts":["적십자는 사전에 논의가 없었고 법적 근거도 보이지 않는다고 말한다. 적십자 설립 헌장에는 정부가 건물을 계속 소유한다고 적혀 있다.","담당 기관은 2005년 법에 따라 팔 수 있으며, 가격도 감정가 1,720만 달러보다 높다고 설명한다.","민주당은 조사를 시작했다. 의회가 매각을 막는 법을 추진할 수도 있다."],"def":"어떤 기관을 세우고 그 규칙을 정한 공식 문서."}},
-{"cat":"math","source":"Terence Tao’s blog","date":"2026-12-20","url":"https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/","pic":"torus","word":"conjecture","ipa":"/kənˈdʒɛktʃər/",
-"en":{"title":"Mathematics as a beach full of unturned rocks","body":"In a guest post, Adam Larios compares AI to a robot that turns over heavy rocks. The beach has no end, he argues, so people will still want to explore it.","facts":["He wrote after reports that OpenAI had solved a famous question about how fluids move.","Photography did not end painting, he notes, and he expects something similar here.","He worries about graduate students whose work is overtaken, and asks for new ways to judge research. Many readers disagreed with his optimism."],"def":"A statement believed to be true but not yet proved."},
-"ko":{"title":"수학은 뒤집지 않은 돌로 가득한 해변","body":"객원 필자 애덤 라리오스는 AI를 무거운 돌도 뒤집는 로봇에 비유한다. 해변에는 끝이 없으니 사람은 여전히 탐험하고 싶어 할 것이라고 말한다.","facts":["유체의 움직임에 관한 유명한 문제를 OpenAI가 풀었다는 소식이 나온 뒤에 쓴 글이다.","사진이 나왔어도 그림은 사라지지 않았듯, 수학도 비슷할 것이라고 본다.","연구를 앞질린 대학원생을 걱정하며 평가 방식을 바꾸자고 제안한다. 그의 낙관에 반대하는 독자도 많았다."],"def":"참이라고 믿지만 아직 증명되지 않은 주장."}},
-{"cat":"linguistics","source":"Language Log","date":"2026-12-10","url":"https://languagelog.ldc.upenn.edu/nll/?p=74755","pic":"type","word":"postnominal","ipa":"/ˌpoʊstˈnɒmɪnəl/",
-"en":{"title":"Why do we say ‘all things Austen’?","body":"English usually puts the describing word before the noun. In phrases like all things digital or all things Austen, it comes after.","facts":["The slot takes adjectives, names and ordinary nouns, as in all things regenerative medicine.","The Oxford English Dictionary records the pattern as colloquial, first quoted in 1918, a reader notes.","Mark Liberman’s post leaves the grammar open, and readers offer several competing explanations."],"def":"Placed after the noun it describes."},
-"ko":{"title":"왜 ‘all things Austen’이라고 말할까","body":"영어에서는 보통 꾸미는 말이 명사 앞에 온다. 그런데 all things digital이나 all things Austen에서는 뒤에 온다.","facts":["이 자리에는 형용사뿐 아니라 이름과 보통 명사도 들어간다. all things regenerative medicine이 그런 예다.","한 독자에 따르면 옥스퍼드 영어 사전은 이를 구어 표현으로 싣고, 가장 이른 예로 1918년을 든다.","마크 리버먼의 글은 문법적 분석을 결론짓지 않는다. 독자들은 서로 다른 설명을 내놓았다."],"def":"꾸미는 명사의 뒤에 놓인."}},
-{"cat":"music","source":"The Quietus","date":"2026-12-22","url":"https://thequietus.com/quietus-reviews/folk-music-reviews/new-experimental-folk-music-review-tanz-mein-herz-tresque-milkweed/","pic":"vinyl","word":"drone","ipa":"/droʊn/",
-"en":{"title":"Has the new folk wave reached its peak?","body":"Patrick Clarke wonders how long England’s strange new folk music can stay in fashion, then picks ten winter records worth hearing.","facts":["Scenes often follow a pattern, he writes: innovators appear, the mainstream notices, and imitators water the sound down.","Among his picks are Tanz Mein Herz, with bagpipes and hazy psychedelia, and Tresque, who rework French dance tunes electronically.","Daniel Bachman improvises on guitar with sounds drawn from trees in Virginia."],"def":"A long, steady note held under the music."},
-"ko":{"title":"새로운 포크의 물결은 정점에 왔을까","body":"패트릭 클라크는 영국의 낯설고 새로운 포크 음악이 언제까지 유행할지 묻고, 겨울에 들을 음반 열 장을 고른다.","facts":["그는 음악 장면이 비슷한 길을 간다고 쓴다. 개척자가 나타나고, 대중이 주목하면, 모방이 소리를 묽게 만든다.","백파이프와 몽롱한 사이키델리아의 탄츠 마인 헤르츠, 프랑스 춤곡을 전자음으로 바꾼 트레스크가 목록에 있다.","대니얼 바크먼은 버지니아의 나무에서 얻은 소리와 함께 기타를 즉흥 연주한다."],"def":"음악 아래에 길게 깔리는 한결같은 음."}},
-{"cat":"literature","source":"Literary Hub","date":"2026-12-21","url":"https://lithub.com/a-short-history-of-feminist-biography/","pic":"stack","word":"marginal","ipa":"/ˈmɑːrdʒɪnəl/",
-"en":{"title":"How women’s lives changed the biography","body":"Biographer Megan Marshall traces fifty years of feminist biography, which showed how private and public lives shape each other.","facts":["She began her book on the Peabody sisters in 1985, during a boom in women’s biography.","The essay answers another writer, who said women’s lives are often told from a male point of view. Marshall says that overlooks earlier work.","Recent examples include lives of Sylvia Plath, Lorraine Hansberry and Ella Fitzgerald."],"def":"At the edge, and treated as less important."},
-"ko":{"title":"여성의 삶은 전기를 어떻게 바꾸었나","body":"전기 작가 메건 마셜이 페미니즘 전기의 50년을 돌아본다. 사적인 삶과 공적인 삶이 서로를 어떻게 만드는지 보여 준 흐름이다.","facts":["마셜은 여성 전기가 붐을 이루던 1985년에 피보디 자매의 이야기를 쓰기 시작했다.","여성의 삶이 흔히 남성의 시선으로 쓰인다는 다른 작가의 글에 답한 에세이다. 마셜은 그 주장이 앞선 작업을 놓쳤다고 말한다.","실비아 플라스, 로레인 핸즈베리, 엘라 피츠제럴드의 전기가 최근의 예다."],"def":"가장자리에 있어 덜 중요하게 여겨지는."}}
-]}
+{
+ "date": "2026-12-23",
+ "items": [
+  {
+   "cat": "society",
+   "source": "Al Jazeera",
+   "date": "2026-12-23",
+   "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran",
+   "pic": "mic",
+   "word": "bilateral",
+   "ipa": "/baɪˈlætərəl/",
+   "en": {
+    "title": "Trump and Eisenkot meet, with no immediate plan on Iran",
+    "body": "The US president hosted Israel’s new prime minister in Florida on Tuesday. He said there was no immediate plan to act against Iran.",
+    "facts": [
+     "It was their first face-to-face meeting since Gadi Eisenkot took office on December 10.",
+     "They also discussed Hezbollah. On Hamas, Trump said he hopes it disarms and would back Israeli action if it does not.",
+     "No agreement was reported. The accounts of the talks are the two leaders’ own."
+    ],
+    "def": "Between two sides, usually two countries.",
+    "em": "no immediate plan",
+    "line": "no immediate plan to act"
+   },
+   "ko": {
+    "title": "트럼프와 에이젠코트 첫 회담, 이란 “당장 계획 없다”",
+    "body": "미국 대통령이 화요일 플로리다에서 이스라엘 새 총리를 처음 만났다. 이란에 대해서는 당장 행동할 계획이 없다고 말했다.",
+    "facts": [
+     "가디 에이젠코트가 12월 10일 취임한 뒤 처음 얼굴을 마주한 자리다.",
+     "헤즈볼라도 논의했다. 하마스에 대해 트럼프는 무장 해제를 바라며, 그러지 않으면 이스라엘의 행동을 지지하겠다고 했다.",
+     "보도된 합의는 없다. 회담 내용은 두 정상이 직접 전한 것이다."
+    ],
+    "def": "두 나라나 두 편 사이에서 이루어지는.",
+    "em": "당장 계획 없다",
+    "line": "당장 행동할 계획이 없다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Quanta Magazine",
+   "date": "2026-12-21",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "pic": "hourglass",
+   "word": "exponential",
+   "ipa": "/ˌɛkspəˈnɛnʃəl/",
+   "en": {
+    "title": "A rule about hard problems turns out to be wrong",
+    "body": "For decades, computer scientists assumed that a puzzle called 3SAT always takes exponential time to solve. New algorithms from OpenAI and Anthropic do it faster.",
+    "facts": [
+     "The assumption, known as the exponential time hypothesis, dates from the late 1990s. Hundreds of results were built on it.",
+     "It does not settle P versus NP. The new methods are still too slow for that.",
+     "Cryptography is the field most affected, though the article reports no immediate security danger."
+    ],
+    "def": "Growing faster and faster, by multiplying at every step.",
+    "em": "wrong",
+    "line": "do it faster"
+   },
+   "ko": {
+    "title": "어려운 문제에 관한 오랜 가설이 틀렸다",
+    "body": "컴퓨터 과학자들은 3SAT라는 문제를 풀려면 언제나 지수적인 시간이 걸린다고 가정해 왔다. OpenAI와 Anthropic이 더 빠른 방법을 내놓았다.",
+    "facts": [
+     "지수 시간 가설이라 불린 이 가정은 1990년대 말에 나왔고, 수백 개의 연구 결과가 그 위에 세워졌다.",
+     "P 대 NP 문제가 풀린 것은 아니다. 새 방법도 그러기에는 아직 느리다.",
+     "가장 크게 영향을 받는 분야는 암호학이다. 다만 기사는 당장의 보안 위험은 없다고 전한다."
+    ],
+    "def": "단계마다 곱해지며 점점 더 빠르게 늘어나는.",
+    "em": "틀렸다",
+    "line": "더 빠른 방법"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Al Jazeera",
+   "date": "2026-12-09",
+   "url": "https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about",
+   "pic": "wave",
+   "word": "opaque",
+   "ipa": "/oʊˈpeɪk/",
+   "en": {
+    "title": "Neuralese, the AI ‘language’ people cannot read",
+    "body": "AI models can pass information as numbers or shorthand of their own instead of words. Microsoft warns that this makes them harder to oversee.",
+    "facts": [
+     "Safety researchers now follow a model’s reasoning partly by reading the steps it writes out. Without words, there is little to read.",
+     "In a July hacking case, the agents left readable logs. The article says investigators could not have followed them in neuralese.",
+     "Critics doubt that government control over AI is warranted, and say it would limit civil liberties."
+    ],
+    "def": "Hard to see through or to understand.",
+    "em": "cannot read",
+    "line": "harder to oversee"
+   },
+   "ko": {
+    "title": "사람이 읽지 못하는 AI의 ‘언어’, 뉴럴리즈",
+    "body": "AI 모델은 낱말 대신 숫자나 스스로 만든 줄임말로 정보를 주고받을 수 있다. 마이크로소프트는 그러면 감독하기 어려워진다고 경고했다.",
+    "facts": [
+     "지금은 모델이 글로 적어 내는 추론 과정을 읽으며 안전을 살핀다. 글이 사라지면 읽을 것도 거의 없다.",
+     "7월의 해킹 사건에서는 AI들이 읽을 수 있는 기록을 남겼다. 뉴럴리즈였다면 조사할 수 없었을 것이라고 기사는 전한다.",
+     "정부가 AI를 통제할 근거가 충분한지 의심하고, 시민의 자유를 해친다고 보는 반론도 있다."
+    ],
+    "def": "속이 비치지 않거나 이해하기 어려운.",
+    "em": "읽지 못하는",
+    "line": "감독하기 어려워진다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "PsyPost",
+   "date": "2026-12-18",
+   "url": "https://www.psypost.org/psychologists-analyzed-38467-songs-from-230-iconic-artists-and-found-a-surprising-shift-in-lyrics-over-time/",
+   "pic": "cassette",
+   "word": "longitudinal",
+   "ipa": "/ˌlɒndʒɪˈtjuːdɪnəl/",
+   "en": {
+    "title": "What 38,467 songs say about growing older",
+    "body": "As their careers went on, 230 famous artists used fewer emotional words and mentioned family and friends less. Newer generations sang with more anger.",
+    "facts": [
+     "The songs span 1947 to 2024. About three quarters are American.",
+     "Genre made little difference. The gap between generations was generally larger than change within one career.",
+     "The software only counts words, so it misses irony and metaphor. The study does not show causes."
+    ],
+    "def": "Following the same people over a long time.",
+    "em": "growing older",
+    "line": "more anger"
+   },
+   "ko": {
+    "title": "노래 38,467곡에 담긴 나이 듦",
+    "body": "유명 음악가 230명은 경력이 쌓일수록 감정을 드러내는 말을 덜 쓰고, 가족과 친구 이야기도 줄였다. 새로운 세대일수록 분노의 말은 늘었다.",
+    "facts": [
+     "1947년부터 2024년까지 나온 노래로, 약 4분의 3이 미국 곡이다.",
+     "장르에 따른 차이는 거의 없었다. 한 사람의 변화보다 세대 사이의 차이가 대체로 더 컸다.",
+     "프로그램은 단어 수만 세기 때문에 반어와 비유를 놓친다. 원인을 밝힌 연구도 아니다."
+    ],
+    "def": "같은 대상을 오랜 시간 따라가며 살피는.",
+    "em": "나이 듦",
+    "line": "분노의 말은 늘었다"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "JSTOR Daily",
+   "date": "2026-12-21",
+   "url": "https://daily.jstor.org/percy-shelleys-steamboat-dreams/",
+   "pic": "boat",
+   "word": "fulcrum",
+   "ipa": "/ˈfʊlkrəm/",
+   "en": {
+    "title": "The poet who wanted to build a steamboat",
+    "body": "In Livorno around 1820, Percy Shelley and an engineer planned a steamboat. He hoped steam power would carry his radical poetry to more readers.",
+    "facts": [
+     "It was never built. The team lacked experience, and the region lacked the tools to cast and machine the engine.",
+     "Shelley also sent political messages in paper boats, and once launched a pamphlet by balloon.",
+     "In 1822 he drowned when his sailboat, the Don Juan, sank in a storm."
+    ],
+    "def": "The point on which a lever turns.",
+    "em": "steamboat",
+    "line": "carry his radical poetry"
+   },
+   "ko": {
+    "title": "증기선을 만들고 싶었던 시인",
+    "body": "1820년 무렵 리보르노에서 퍼시 셸리는 기술자와 함께 증기선을 계획했다. 증기의 힘으로 자신의 급진적인 시를 더 멀리 퍼뜨리려 했다.",
+    "facts": [
+     "배는 끝내 만들어지지 않았다. 경험이 부족했고, 그 지역에는 엔진을 주조하고 깎을 기술이 없었다.",
+     "셸리는 종이배에 정치적인 글을 실어 보냈고, 소책자를 풍선에 띄운 적도 있다.",
+     "1822년 그가 탄 돛단배 돈 후안호가 폭풍에 가라앉으며 세상을 떠났다."
+    ],
+    "def": "지렛대를 받쳐 주는 점.",
+    "em": "증기선",
+    "line": "급진적인 시"
+   }
+  },
+  {
+   "cat": "society",
+   "source": "TIME",
+   "date": "2026-12-22",
+   "url": "https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/",
+   "pic": "columns",
+   "word": "charter",
+   "ipa": "/ˈtʃɑːrtər/",
+   "en": {
+    "title": "A plan to sell the Red Cross headquarters",
+    "body": "Trump says the US government will sell the Washington complex to his library foundation for $25 million, to give the White House more space.",
+    "facts": [
+     "The Red Cross says it was not consulted and sees no legal basis for the sale. Its charter says the government shall keep the building.",
+     "The agency in charge says a 2005 law allows the sale, and that the price is above a $17.2 million appraisal.",
+     "Democrats have opened an inquiry. Congress could also try to block the sale."
+    ],
+    "def": "An official paper that creates a body and sets its rules.",
+    "em": "Red Cross",
+    "line": "$25 million"
+   },
+   "ko": {
+    "title": "미국 적십자 본부 건물을 팔겠다는 계획",
+    "body": "트럼프는 정부가 워싱턴의 적십자 본부를 자신의 기념 도서관 재단에 2,500만 달러에 팔 것이라고 밝혔다. 백악관 공간을 넓히려는 목적이라고 한다.",
+    "facts": [
+     "적십자는 사전에 논의가 없었고 법적 근거도 보이지 않는다고 말한다. 적십자 설립 헌장에는 정부가 건물을 계속 소유한다고 적혀 있다.",
+     "담당 기관은 2005년 법에 따라 팔 수 있으며, 가격도 감정가 1,720만 달러보다 높다고 설명한다.",
+     "민주당은 조사를 시작했다. 의회가 매각을 막는 법을 추진할 수도 있다."
+    ],
+    "def": "어떤 기관을 세우고 그 규칙을 정한 공식 문서.",
+    "em": "적십자 본부",
+    "line": "2,500만 달러"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Terence Tao’s blog",
+   "date": "2026-12-20",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "pic": "torus",
+   "word": "conjecture",
+   "ipa": "/kənˈdʒɛktʃər/",
+   "en": {
+    "title": "Mathematics as a beach full of unturned rocks",
+    "body": "In a guest post, Adam Larios compares AI to a robot that turns over heavy rocks. The beach has no end, he argues, so people will still want to explore it.",
+    "facts": [
+     "He wrote after reports that OpenAI had solved a famous question about how fluids move.",
+     "Photography did not end painting, he notes, and he expects something similar here.",
+     "He worries about graduate students whose work is overtaken, and asks for new ways to judge research. Many readers disagreed with his optimism."
+    ],
+    "def": "A statement believed to be true but not yet proved.",
+    "em": "unturned",
+    "line": "The beach has no end"
+   },
+   "ko": {
+    "title": "수학은 뒤집지 않은 돌로 가득한 해변",
+    "body": "객원 필자 애덤 라리오스는 AI를 무거운 돌도 뒤집는 로봇에 비유한다. 해변에는 끝이 없으니 사람은 여전히 탐험하고 싶어 할 것이라고 말한다.",
+    "facts": [
+     "유체의 움직임에 관한 유명한 문제를 OpenAI가 풀었다는 소식이 나온 뒤에 쓴 글이다.",
+     "사진이 나왔어도 그림은 사라지지 않았듯, 수학도 비슷할 것이라고 본다.",
+     "연구를 앞질린 대학원생을 걱정하며 평가 방식을 바꾸자고 제안한다. 그의 낙관에 반대하는 독자도 많았다."
+    ],
+    "def": "참이라고 믿지만 아직 증명되지 않은 주장.",
+    "em": "뒤집지 않은 돌",
+    "line": "해변에는 끝이 없으니"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Language Log",
+   "date": "2026-12-10",
+   "url": "https://languagelog.ldc.upenn.edu/nll/?p=74755",
+   "pic": "type",
+   "word": "postnominal",
+   "ipa": "/ˌpoʊstˈnɒmɪnəl/",
+   "en": {
+    "title": "Why do we say ‘all things Austen’?",
+    "body": "English usually puts the describing word before the noun. In phrases like all things digital or all things Austen, it comes after.",
+    "facts": [
+     "The slot takes adjectives, names and ordinary nouns, as in all things regenerative medicine.",
+     "The Oxford English Dictionary records the pattern as colloquial, first quoted in 1918, a reader notes.",
+     "Mark Liberman’s post leaves the grammar open, and readers offer several competing explanations."
+    ],
+    "def": "Placed after the noun it describes.",
+    "em": "all things Austen",
+    "line": "it comes after"
+   },
+   "ko": {
+    "title": "왜 ‘all things Austen’이라고 말할까",
+    "body": "영어에서는 보통 꾸미는 말이 명사 앞에 온다. 그런데 all things digital이나 all things Austen에서는 뒤에 온다.",
+    "facts": [
+     "이 자리에는 형용사뿐 아니라 이름과 보통 명사도 들어간다. all things regenerative medicine이 그런 예다.",
+     "한 독자에 따르면 옥스퍼드 영어 사전은 이를 구어 표현으로 싣고, 가장 이른 예로 1918년을 든다.",
+     "마크 리버먼의 글은 문법적 분석을 결론짓지 않는다. 독자들은 서로 다른 설명을 내놓았다."
+    ],
+    "def": "꾸미는 명사의 뒤에 놓인.",
+    "em": "all things Austen",
+    "line": "뒤에 온다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "The Quietus",
+   "date": "2026-12-22",
+   "url": "https://thequietus.com/quietus-reviews/folk-music-reviews/new-experimental-folk-music-review-tanz-mein-herz-tresque-milkweed/",
+   "pic": "vinyl",
+   "word": "drone",
+   "ipa": "/droʊn/",
+   "en": {
+    "title": "Has the new folk wave reached its peak?",
+    "body": "Patrick Clarke wonders how long England’s strange new folk music can stay in fashion, then picks ten winter records worth hearing.",
+    "facts": [
+     "Scenes often follow a pattern, he writes: innovators appear, the mainstream notices, and imitators water the sound down.",
+     "Among his picks are Tanz Mein Herz, with bagpipes and hazy psychedelia, and Tresque, who rework French dance tunes electronically.",
+     "Daniel Bachman improvises on guitar with sounds drawn from trees in Virginia."
+    ],
+    "def": "A long, steady note held under the music.",
+    "em": "reached its peak",
+    "line": "ten winter records"
+   },
+   "ko": {
+    "title": "새로운 포크의 물결은 정점에 왔을까",
+    "body": "패트릭 클라크는 영국의 낯설고 새로운 포크 음악이 언제까지 유행할지 묻고, 겨울에 들을 음반 열 장을 고른다.",
+    "facts": [
+     "그는 음악 장면이 비슷한 길을 간다고 쓴다. 개척자가 나타나고, 대중이 주목하면, 모방이 소리를 묽게 만든다.",
+     "백파이프와 몽롱한 사이키델리아의 탄츠 마인 헤르츠, 프랑스 춤곡을 전자음으로 바꾼 트레스크가 목록에 있다.",
+     "대니얼 바크먼은 버지니아의 나무에서 얻은 소리와 함께 기타를 즉흥 연주한다."
+    ],
+    "def": "음악 아래에 길게 깔리는 한결같은 음.",
+    "em": "정점",
+    "line": "음반 열 장"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Literary Hub",
+   "date": "2026-12-21",
+   "url": "https://lithub.com/a-short-history-of-feminist-biography/",
+   "pic": "stack",
+   "word": "marginal",
+   "ipa": "/ˈmɑːrdʒɪnəl/",
+   "en": {
+    "title": "How women’s lives changed the biography",
+    "body": "Biographer Megan Marshall traces fifty years of feminist biography, which showed how private and public lives shape each other.",
+    "facts": [
+     "She began her book on the Peabody sisters in 1985, during a boom in women’s biography.",
+     "The essay answers another writer, who said women’s lives are often told from a male point of view. Marshall says that overlooks earlier work.",
+     "Recent examples include lives of Sylvia Plath, Lorraine Hansberry and Ella Fitzgerald."
+    ],
+    "def": "At the edge, and treated as less important.",
+    "em": "changed",
+    "line": "private and public lives"
+   },
+   "ko": {
+    "title": "여성의 삶은 전기를 어떻게 바꾸었나",
+    "body": "전기 작가 메건 마셜이 페미니즘 전기의 50년을 돌아본다. 사적인 삶과 공적인 삶이 서로를 어떻게 만드는지 보여 준 흐름이다.",
+    "facts": [
+     "마셜은 여성 전기가 붐을 이루던 1985년에 피보디 자매의 이야기를 쓰기 시작했다.",
+     "여성의 삶이 흔히 남성의 시선으로 쓰인다는 다른 작가의 글에 답한 에세이다. 마셜은 그 주장이 앞선 작업을 놓쳤다고 말한다.",
+     "실비아 플라스, 로레인 핸즈베리, 엘라 피츠제럴드의 전기가 최근의 예다."
+    ],
+    "def": "가장자리에 있어 덜 중요하게 여겨지는.",
+    "em": "여성의 삶",
+    "line": "페미니즘 전기의 50년"
+   }
+  }
+ ]
+}

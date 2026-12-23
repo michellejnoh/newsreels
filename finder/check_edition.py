@@ -46,6 +46,10 @@ def problems(d, name):
                     bad(f"{lang} {part}: {len(text)} characters, {lim[part]} at most")
                 if re.search(r"<[a-z/]|\*\*|https?:", text):
                     bad(f"{lang} {part}: plain text only")
+            for mark, part, most in (("em", "title", 28), ("line", "body", 60)):
+                m = t.get(mark, "")
+                if not m or m not in t.get(part, "") or len(m) > most or m == t.get(part):
+                    bad(f"{lang} {mark}: a short phrase copied exactly from the {part}")
             if lang == "ko" and not re.search("[가-힣]", t.get("title", "")):
                 bad("ko title is not Korean")
     return out
