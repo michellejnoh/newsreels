@@ -1,10 +1,17 @@
 # Newsreels
 
-매일 새벽 4시 43분(서울)에 다섯 분야의 새 기사를 모으고 점수를 매겨, 분야마다 두 편씩 고릅니다.
+하루 열 편, 다섯 분야(언어학, 음악, 사회, 수학, 문학)의 기사를 릴스처럼 넘겨 보는 사이트.
 
-- 결과: `data/latest.json` (그날의 목록), `data/2026-12-23.json` 같은 날짜별 기록
-- 보기 좋은 화면: `finder.html`
-- 출처 바꾸기: `finder/sources.json`
-- 바로 다시 찾기: GitHub의 Actions 탭, Find articles, Run workflow
+- 사이트: https://michellejnoh.github.io/newsreels/
+- 기사 후보와 점수: https://michellejnoh.github.io/newsreels/finder.html
 
-점수는 화제성 55점(최신성 20, 여러 언론의 보도 15, Hacker News 10, 위키백과 조회 7, Mastodon 3)과 품질 45점(출처 신뢰도 18, 글의 깊이 12, 근거 8, 주제 적합도 7)을 더한 값입니다. 기사 본문은 저장하지 않습니다.
+## 매일 일어나는 일
+1. 새벽 4시 43분쯤 GitHub가 새 기사를 모아 점수를 매긴다 (`finder/find.py`, 결과는 `data/latest.json`).
+2. 아침에 Claude 예약 작업이 그중 열 편을 읽고 영어와 한국어로 요약해 올린다 (`GUIDE.md`, 결과는 `editions/`).
+
+## 바꾸고 싶을 때
+- 출처: `finder/sources.json`
+- 요약 방식: `GUIDE.md`
+- 색과 글자: `style.css` 맨 위
+
+점수는 화제성 55점(최신성 20, 여러 언론의 보도 15, Hacker News 10, 위키백과 조회 7, Mastodon 3)과 품질 45점(출처 신뢰도 18, 글의 깊이 12, 근거 8, 주제 적합도 7)을 더한 값이다. 기사 본문과 사진은 저장하지 않는다. 그림은 이 사이트를 위해 직접 그린 것이다.

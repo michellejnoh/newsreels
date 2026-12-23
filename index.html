@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Newsreels</title>
+<meta name="description" content="Ten stories a day in linguistics, music, society, math and literature.">
+<meta name="theme-color" content="#f0ece2">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IM+Fell+English:ital@1&family=Nanum+Myeongjo:wght@800&family=Nanum+Pen+Script&family=Special+Elite&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<filter id="ink" x="-2%" y="-5%" width="104%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.7"/></filter>
+<filter id="wax" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 4.6" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+</defs></svg>
+<header id="top">
+  <h1><button type="button" id="home">Newsreels</button></h1>
+  <nav id="tabs"></nav>
+  <div id="tools"></div>
+</header>
+<main id="reel" tabindex="-1"><p class="note" id="note">Loading today’s reel.</p></main>
+<section id="sheet" hidden></section>
+<script src="app.js"></script>
+</body>
+</html>

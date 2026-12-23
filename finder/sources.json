@@ -115,7 +115,8 @@
         {
           "name": "Live Science",
           "url": "https://www.livescience.com/feeds/all",
-          "trust": 7
+          "trust": 7,
+          "read": true
         },
         {
           "name": "Phys.org",
@@ -332,7 +333,8 @@
         {
           "name": "France 24",
           "url": "https://www.france24.com/en/rss",
-          "trust": 8
+          "trust": 8,
+          "read": false
         },
         {
           "name": "Yonhap News",
