@@ -29,7 +29,6 @@ function el(tag, props = {}, ...kids) {
 }
 const svg = (box, inner, cls) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', box); s.setAttribute('aria-hidden', 'true'); if (cls) s.setAttribute('class', cls); s.innerHTML = inner; return s; };
 const arrow = (left) => { const a = svg('0 0 16 16', '<path d="M2 8.300c4-.6 7-.4 11-.2M9.200 4.200c1.400 1.500 2.600 2.700 4 3.900-1.500 1-2.900 2.300-4.100 3.800" fill="none" stroke="currentColor" stroke-width="1.700"/>'); a.setAttribute('width', 16); a.setAttribute('height', 16); if (left) a.style.transform = 'scaleX(-1)'; return a; };
-const loop = (draw) => { const s = svg('0 0 100 100', '<path vector-effect="non-scaling-stroke" d="M9 55C4 22 32 5 58 5c30 0 41 21 38 47-3 30-30 44-57 42C14 92 1 72 8 43c4-17 15-28 31-35"/>', 'loop' + (draw ? ' draw' : '')); s.setAttribute('preserveAspectRatio', 'none'); return s; };
 const web = (u) => /^https?:\/\//.test(u) ? u : '#';
 const pic = (a, eager) => el('img', { src: `assets/pics/${String(a.pic).replace(/[^a-z]/g, '')}.webp?v=6`, alt: '', loading: eager ? 'eager' : 'lazy', decoding: 'async' });
 const day = (iso) => { const [y, m, d] = iso.split('-').map(Number); return lang === 'ko' ? `${m}월 ${d}일` : new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
@@ -69,7 +68,7 @@ function moving(name, eager) {
   const stage = el('div', { className: 'stage' + (s.size ? ' free' : ''), style: `--size:${s.size || 1};--y:${s.y / 100};--zoom:${s.zoom || 1}` }, ...(s.strips || []).map(([x, w, secs, wait]) => el('div', { className: 'strip pulse', style: `left:${x.toFixed(2)}%;width:${w}%;animation-duration:${secs}s;animation-delay:${wait}s` }, el('img', { src, alt: '', style: `width:${10000 / w}%;left:${-100 * x / w}%` }))),
     ...(s.parts || []).map(([shape, go, at, secs, wait]) =>
     el('img', { src, alt: '', loading: eager ? 'eager' : 'lazy', decoding: 'async', className: go || '', style: `${shape ? `clip-path:${shape};` : ''}${at ? `transform-origin:${at};` : ''}${secs ? `animation-duration:${secs}s;animation-delay:${wait || 0}s` : ''}` })));
-  return el('div', { className: 'pic' }, el('div', { className: 'enter' }, stage));
+  return el('div', { className: 'pic' + (s.size ? ' whole' : '') }, el('div', { className: 'enter' }, stage));
 }
 
 function wordCard(a) {
@@ -109,16 +108,16 @@ function poster(h) {
   // the drawn width has the last word
   h.querySelectorAll('.ln').forEach((l) => { const w = l.firstChild.offsetWidth; if (w > W) l.style.fontSize = (parseFloat(l.style.fontSize) * W / w * .998).toFixed(2) + 'px'; });
 }
-const posters = () => document.querySelectorAll('#reel h2[data-text]').forEach(poster);
+const posters = () => { document.querySelectorAll('#reel h2[data-text]').forEach(poster); document.querySelectorAll('#reel .card').forEach(outline); };
 
 function card(a, n, all) {
   const c = el('article', { className: 'card', style: `--tone:${TONE[a.cat]}` }), frame = moving(a.pic, n < 2);
-  c.tone = TONE[a.cat];
+  c.tone = TONE[a.cat]; c.story = a;
   const save = el('button', { type: 'button', onclick: () => { toggle(a); mark(true); } });
-  const mark = (draw) => { const on = isSaved(a); save.textContent = t(on ? 'saved' : 'save'); save.className = on ? 'saved' : ''; save.setAttribute('aria-pressed', on); frame.querySelector('.loop')?.remove(); if (on) frame.append(loop(draw)); if (on && draw) snip(c); };
+  const mark = (draw) => { const on = isSaved(a); save.textContent = t(on ? 'saved' : 'save'); save.className = on ? 'saved' : ''; save.setAttribute('aria-pressed', on); if (on && draw) cutOut(c); else { stopCut(); outline(c); } };
   mark(false);
   const deep = el('div', { className: 'deep', inert: true });
-  const move = (on) => { c.classList.toggle('open', on); deep.inert = !on; (on ? deep.firstChild : more).focus({ preventScroll: true }); };
+  const move = (on) => { stopCut(); c.classList.toggle('open', on); deep.inert = !on; (on ? deep.firstChild : more).focus({ preventScroll: true }); };
   const more = el('button', { type: 'button', className: 'more-btn', onclick: () => move(true) }, t('deeper'), arrow());
   deep.append(el('button', { type: 'button', className: 'back', onclick: () => move(false) }, arrow(true), t('back')), el('h3', {}, ...title(a)),
     el('div', { className: 'facts' }, ...a[lang].facts.map((f) => el('p', { textContent: f }))), wordCard(a), el('a', { className: 'go', href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('read') }));
@@ -130,15 +129,75 @@ function card(a, n, all) {
   let x, y, last = 0;
   c.addEventListener('touchstart', (e) => { [x, y] = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : []; }, { passive: true });
   c.addEventListener('touchend', (e) => { if (x == null) return; const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.6 && x > 24) move(dx < 0); }, { passive: true });
-  c.addEventListener('click', (e) => { if (e.target.closest('a,button,.deep')) return; if (e.timeStamp - last < 340) { last = 0; if (isSaved(a)) snip(c); else { toggle(a); mark(true); } } else last = e.timeStamp; });
+  c.addEventListener('click', (e) => { if (e.target.closest('a,button,.deep')) return; if (e.timeStamp - last < 420) { last = 0; if (isSaved(a)) cutOut(c); else { toggle(a); mark(true); } } else last = e.timeStamp; });
   return c;
 }
-// scissors cut across the page when a story is clipped
-function snip(c) {
-  c.querySelector('.snip')?.remove(); if (calm()) return;
-  const s = el('div', { className: 'snip' }, svg('0 0 24 24', '<g class="u"><circle cx="5" cy="17" r="2.600"/><path d="M7.200 15.600 21 7.500"/></g><g class="d"><circle cx="5" cy="7" r="2.600"/><path d="M7.200 8.400 21 16.500"/></g>'));
-  c.append(s); setTimeout(() => s.remove(), 1100);
-  $('nav').querySelector('[href="#clips"]')?.animate([{ transform: 'none' }, { transform: 'translateY(-9px) rotate(-14deg)' }, { transform: 'none' }], { duration: 420, delay: 620, easing: 'ease-out' });
+// Clipping: scissors cut around the article by hand, and the piece goes to the clippings.
+// The line around an article: a rectangle cut by eye, a little crooked, always the same for the same article.
+function edge(c) {
+  let s = [...c.story.url].reduce((h, x) => (h * 31 + x.charCodeAt(0)) >>> 0, 7);
+  const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1, big = innerWidth >= 900, m = big ? 18 : 7, skew = big ? 9 : 5;
+  const x0 = m, x1 = c.clientWidth - m, y0 = big ? 44 : c.querySelector('.headline').offsetTop + 2, y1 = c.querySelector('.acts').offsetTop - 1;
+  const k = [[x0, y1], [x1, y1], [x1, y0], [x0, y0]].map(([x, y]) => [x + rnd() * skew * .6, y + (y === y1 ? -Math.abs(rnd()) * skew : rnd() * skew)]), pts = [], round = 7;
+  k.forEach((p, n) => { // along the foot, up, back along the head, down
+    const q = k[(n + 1) % 4], z = k[(n + 2) % 4], L = Math.hypot(q[0] - p[0], q[1] - p[1]), u = [(q[0] - p[0]) / L, (q[1] - p[1]) / L], M = Math.hypot(z[0] - q[0], z[1] - q[1]), v = [(z[0] - q[0]) / M, (z[1] - q[1]) / M];
+    const w1 = 1.5 + Math.abs(rnd()) * 1.6, w2 = .7 + Math.abs(rnd()) * .8, f1 = 2 + Math.abs(rnd()) * 2, f2 = 7 + Math.abs(rnd()) * 5, ph = rnd() * 3;
+    for (let d = round; d < L - round; d += 7) { const e = Math.min(1, (d - round) / 40, (L - round - d) / 40), o = (Math.sin(d / L * f1 * Math.PI + ph) * w1 + Math.sin(d / L * f2 * Math.PI + ph * 2) * w2) * e; pts.push([p[0] + u[0] * d - u[1] * o, p[1] + u[1] * d + u[0] * o]); }
+    for (let t = 0; t <= 1; t += .2) { const a1 = [q[0] - u[0] * round, q[1] - u[1] * round], b1 = [q[0] + v[0] * round, q[1] + v[1] * round]; pts.push([0, 1].map((i) => (1 - t) ** 2 * a1[i] + 2 * t * (1 - t) * q[i] + t * t * b1[i])); }
+  });
+  pts.push(pts[0]);
+  const at = [0]; for (let n = 1; n < pts.length; n++) at.push(at[n - 1] + Math.hypot(pts[n][0] - pts[n - 1][0], pts[n][1] - pts[n - 1][1]));
+  return { pts, at, length: at[at.length - 1] };
+}
+const draw = (pts) => 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L');
+const cutLine = (c, d) => { const s = svg(`0 0 ${c.clientWidth} ${c.clientHeight}`, '<path class="dark"/><path class="light"/>', 'cut'); s.lay = (x) => [...s.children].forEach((p) => p.setAttribute('d', x)); s.lay(d); return s; };
+// a clipped article keeps the line where it was cut
+function outline(c) { c.querySelector(':scope>.cut')?.remove(); if (c.isConnected && c.story && isSaved(c.story)) c.append(cutLine(c, draw(edge(c).pts))); }
+let cutting = null;
+function stopCut() { if (!cutting) return; cancelAnimationFrame(cutting.id); clearTimeout(cutting.id); cutting.box.remove(); const c = cutting.c; cutting = null; outline(c); }
+function cutOut(c) {
+  stopCut(); if (calm()) return outline(c);
+  c.querySelector(':scope>.cut')?.remove();
+  const { pts, at, length } = edge(c), frame = $('reel').getBoundingClientRect(), shape = `polygon(${pts.map((p) => `${p[0].toFixed(1)}px ${p[1].toFixed(1)}px`).join(',')})`;
+  const line = cutLine(c, 'M0 0'), tool = svg('-60 -40 120 80', '<g class="low"><path class="steel" d="M-9-3 58-1.500Q60 0 57 .8L-6 5Z"/><path class="arm" d="M-4 1C-15 2-20 9-27 12"/><ellipse class="arm" cx="-40" cy="17" rx="14" ry="9.500" transform="rotate(-18 -40 17)"/></g><g class="high"><path class="steel" d="M-9 3 58 1.500Q60 0 57-.8L-6-5Z"/><path class="arm" d="M-4-1C-15-2-20-9-27-12"/><ellipse class="arm" cx="-40" cy="-17" rx="14" ry="9.500" transform="rotate(18 -40 -17)"/></g><circle r="2.600" class="pin"/>', 'scissors');
+  const box = el('div', { className: 'cutting', style: `left:${frame.left}px;top:${frame.top}px;width:${c.clientWidth}px;height:${c.clientHeight}px;--tone:${c.tone}`, 'aria-hidden': 'true' }, line, tool);
+  document.body.append(box); cutting = { box, c, id: 0 };
+  const place = (s) => { s = Math.max(0, Math.min(length, s)); let n = 1; while (n < at.length - 1 && at[n] < s) n++; const f = (s - at[n - 1]) / (at[n] - at[n - 1] || 1), p = pts[n - 1], q = pts[n]; return [p[0] + (q[0] - p[0]) * f, p[1] + (q[1] - p[1]) * f, n]; };
+  const snips = Math.max(12, Math.round(length / (innerWidth < 900 ? 84 : 140))), step = length / snips, beat = innerWidth < 900 ? 165 : 160, soft = (x) => x * x * (3 - 2 * x), [low, high] = tool.children, size = step / 50;
+  let began = 0, turn = null;
+  const tick = (now) => {
+    began ||= now; const u = (now - began) / beat - 1.2, k = Math.floor(u), f = u - k;
+    if (u >= snips) return away();
+    // each snip: the blades open while the hand moves on, then close, and only then is the paper cut
+    const hand = u < 0 ? 0 : (k + soft(Math.min(1, f / .45))) * step - step * .92 * (k > 0 || f > .45 ? 1 : f / .45), shut = soft(Math.max(0, (f - .4) / .6)), done = u < 0 ? 0 : (k + shut) * step;
+    const [x, y] = place(hand), [ax, ay] = place(hand + step * .7), way = Math.atan2(ay - y, ax - x) * 180 / Math.PI;
+    turn = turn === null ? way : turn + (((way - turn + 540) % 360) - 180) * .3;
+    const open = 3 + 17 * (1 - shut) * (u < 0 ? 1 : Math.min(1, .25 + f / .4)), come = u < 0 ? -u * 70 : 0;
+    tool.setAttribute('style', `transform:translate(${(x - come).toFixed(1)}px,${(y + come * .5).toFixed(1)}px) rotate(${(turn + Math.sin(u * 1.7) * 1.5).toFixed(1)}deg) scale(${size.toFixed(2)});opacity:${u < 0 ? 1 + u / 1.2 : 1}`);
+    low.setAttribute('transform', `rotate(${open.toFixed(1)})`); high.setAttribute('transform', `rotate(${-open.toFixed(1)})`);
+    const end = place(done); line.lay(draw([...pts.slice(0, end[2]), end]));
+    cutting.id = requestAnimationFrame(tick);
+  };
+  // the piece comes loose, tilts and drops into the clippings
+  const away = () => {
+    const copy = c.cloneNode(true); copy.querySelectorAll('.deep,.cut').forEach((x) => x.remove()); copy.className = 'card on'; copy.inert = true; copy.style.clipPath = shape;
+    const piece = el('div', { className: 'piece' }, copy), hole = el('div', { className: 'hole', style: `clip-path:${shape}` });
+    line.lay(draw(pts)); box.prepend(hole); box.append(piece);
+    tool.animate([{ opacity: 1 }, { opacity: 0, translate: '-40px 50px' }], { duration: 420, easing: 'ease-in', fill: 'forwards' });
+    const goal = [...$('nav').querySelectorAll('a')].find((x) => x.getAttribute('href') === '#clips'), g = goal.getBoundingClientRect(), dx = g.left + g.width / 2 - frame.left - c.clientWidth / 2, dy = g.top + g.height / 2 - frame.top - c.clientHeight / 2;
+    piece.animate([
+      { transform: 'none', easing: 'cubic-bezier(.3,0,.3,1)' },
+      { transform: 'translate(-5px,-12px) rotate(-2.4deg) scale(.985)', offset: .3, easing: 'ease-in-out' },
+      { transform: 'translate(3px,-16px) rotate(1.3deg) scale(.96)', offset: .52, easing: 'cubic-bezier(.6,0,.75,.5)' },
+      { transform: `translate(${dx}px,${dy}px) rotate(13deg) scale(.04)`, opacity: 1, offset: .99 }, { transform: `translate(${dx}px,${dy}px) scale(.03)`, opacity: 0 }], { duration: 1750, fill: 'forwards' })
+      .onfinish = () => {
+        if (cutting?.box !== box) return;
+        goal.firstElementChild.animate([{ transform: 'none' }, { transform: 'translateY(4px) scale(1.25,.8)' }, { transform: 'translateY(-5px)' }, { transform: 'none' }], { duration: 420, easing: 'ease-out' });
+        piece.remove(); outline(c);
+        box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 650, fill: 'forwards' }).onfinish = () => { if (cutting?.box === box) { box.remove(); cutting = null; } };
+      };
+  };
+  cutting.id = requestAnimationFrame(tick);
 }
 function endCard() {
   const past = now.date !== fresh, older = dates[dates.indexOf(now.date) + 1];
@@ -264,7 +323,7 @@ async function route(again) {
   try { d = await read(next.date); } catch { return fail(); }
   if (mine !== turn) return; // a newer tap came first
   const p = $('page'), inFeed = next.view === 'feed';
-  now = next; document.documentElement.lang = lang; nav(); watch.disconnect();
+  stopCut(); now = next; document.documentElement.lang = lang; nav(); watch.disconnect();
   $('reel').hidden = !inFeed; p.hidden = inFeed;
   if (inFeed) { feed(d, again); $('reel').focus({ preventScroll: true }); return; }
   if (again) reelKey = ''; // the language or the clippings changed: the feed is drawn afresh next time
@@ -295,10 +354,10 @@ addEventListener('keydown', (e) => {
   if (c?.move && e.key === 'ArrowRight') c.move(true);
   if (c?.move && (e.key === 'ArrowLeft' || e.key === 'Escape') && c.classList.contains('open')) c.move(false);
 });
-$('reel').addEventListener('scroll', () => { if (now.view === 'feed' && !$('reel').hidden) places[reelKey] = at(); if (!hinted && $('reel').scrollTop > 60) store.set('swiped', hinted = true); frameId ||= requestAnimationFrame(sweep); }, { passive: true });
+$('reel').addEventListener('scroll', () => { if (now.view === 'feed' && !$('reel').hidden) places[reelKey] = at(); if (cutting && Math.abs($('reel').scrollTop - cutting.c.offsetTop + $('reel').offsetTop) > 12 && Math.abs($('reel').scrollTop / $('reel').clientHeight - [...$('reel').children].indexOf(cutting.c)) > .02) stopCut(); if (!hinted && $('reel').scrollTop > 60) store.set('swiped', hinted = true); frameId ||= requestAnimationFrame(sweep); }, { passive: true });
 $('page').addEventListener('scroll', () => { if (!$('page').hidden) heights[location.hash] = $('page').scrollTop; }, { passive: true });
 document.fonts?.addEventListener?.('loadingdone', posters);
-addEventListener('resize', () => { if (now.view === 'feed') posters(); if (now.view === 'feed') $('reel').scrollTop = (places[reelKey] || 0) * $('reel').clientHeight; });
+addEventListener('resize', () => { stopCut(); if (now.view === 'feed') posters(); if (now.view === 'feed') $('reel').scrollTop = (places[reelKey] || 0) * $('reel').clientHeight; });
 // a new issue appears by itself when you come back to the page
 document.addEventListener('visibilitychange', () => { if (!document.hidden) start(); });
 setInterval(() => { if (!document.hidden) start(); }, 15 * 60 * 1000);
