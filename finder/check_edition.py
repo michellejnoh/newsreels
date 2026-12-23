@@ -19,7 +19,7 @@ def problems(d, name):
         out.append("date does not match the file name")
     if not 5 <= len(items) <= 10:
         out.append(f"{len(items)} stories; 10 wanted, 5 at the least")
-    pics = {p.stem for p in (ROOT / "assets/pics").glob("*.webp")}
+    pics = {p.stem for p in (ROOT / "assets/pics").glob("*.webp")} - {"press"}
     for k, n in Counter(i.get("cat") for i in items).items():
         if k not in CATS or n > 2:
             out.append(f"category {k}: {n}")

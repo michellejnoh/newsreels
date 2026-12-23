@@ -1,6 +1,6 @@
 # Newsreels
 
-하루 열 편, 다섯 분야(언어학, 음악, 사회, 수학, 문학)의 기사를 릴스처럼 넘겨 보는 사이트.
+하루 열 편, 다섯 분야(언어학, 음악, 사회, 수학, 문학)의 기사를 릴스처럼 넘겨 보는 작은 신문. 날짜를 누르면 지난 호를 모두 볼 수 있다.
 
 - 사이트: https://michellejnoh.github.io/newsreels/
 - 기사 후보와 점수: https://michellejnoh.github.io/newsreels/finder.html
