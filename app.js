@@ -86,9 +86,9 @@ const title = (a) => rich(a[lang].title, a[lang].em);
 // poster headline: tries every way to break the lines and sets each one as wide as the column
 const pen = document.createElement('canvas').getContext('2d');
 function poster(h) {
-  const text = h.dataset.text, mark = h.dataset.em, W = h.clientWidth, H = h.closest('.card').clientHeight * (innerWidth < 900 ? .235 : .33);
+  const text = h.dataset.text, mark = h.dataset.em, W = h.clientWidth, H = h.closest('.card').clientHeight * (innerWidth < 900 ? .3 : .42);
   if (!W) return;
-  const ko = document.documentElement.lang === 'ko', lh = ko ? 1.2 : 1.07, top = innerWidth < 900 ? 72 : 96, m0 = mark ? text.indexOf(mark) : -1, m1 = m0 + mark.length;
+  const ko = document.documentElement.lang === 'ko', lh = ko ? 1.2 : 1.07, top = innerWidth < 900 ? 92 : 120, m0 = mark ? text.indexOf(mark) : -1, m1 = m0 + mark.length;
   const wide = (s, e) => { // width of text[s, e) at 100px
     let w = 0;
     for (const [x, y, em] of [[s, m0 < 0 ? e : Math.min(e, m0)], [Math.max(s, m0), Math.min(e, m1), true], [m0 < 0 ? e : Math.max(s, m1), e]]) if (y > x && (m0 >= 0 || !em)) { const it = em && !/[가-힣]/.test(mark); pen.font = it ? 'italic 400 108px "IM Fell English"' : '800 100px "Nanum Myeongjo"'; w += pen.measureText(text.slice(x, y)).width - (it ? 0 : 2 * (y - x)); }
@@ -124,7 +124,7 @@ function card(a, n, all) {
     el('div', { className: 'facts' }, ...a[lang].facts.map((f) => el('p', { textContent: f }))), wordCard(a), el('a', { className: 'go', href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('read') }));
   c.move = move;
   c.append(el('div', { className: 'kick' }, el('b', { textContent: t(a.cat) }), now.date !== fresh ? el('span', { textContent: T[lang].issueOf(day(now.date)) }) : null, now.cat !== 'all' ? el('a', { href: link('feed'), textContent: t('every') }) : null, el('i', { textContent: `${n + 1}/${all.length}` })),
-    el('div', { className: 'sheet' }, el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title })), el('div', { className: 'text' }, el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame, el('div', { className: 'shade-of-turn' })),
+    el('div', { className: 'sheet' }, el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title })), el('div', { className: 'text' }, el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame),
     el('div', { className: 'acts' }, more, save, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('orig') })), deep);
   // a sideways swipe opens and closes the second page; two quick taps clip the story
   let x, y, last = 0;
@@ -137,8 +137,8 @@ function card(a, n, all) {
 // The torn line around an article: ragged, a little crooked, always the same for the same article.
 function edge(c, out = 0) {
   let s = [...c.story.url].reduce((h, x) => (h * 31 + x.charCodeAt(0)) >>> 0, 7 + out);
-  const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1, big = innerWidth >= 900, m = big ? 6 : 4, sheet = c.querySelector('.sheet');
-  const box = [sheet.offsetLeft + m, sheet.offsetTop + m, sheet.offsetLeft + sheet.offsetWidth - m, sheet.offsetTop + sheet.offsetHeight - m], [x0, y0, x1, y1] = box;
+  const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1, big = innerWidth >= 900, m = big ? -22 : -11, sheet = c.querySelector('.sheet');
+  const box = [sheet.offsetLeft + m, sheet.offsetTop + 1, sheet.offsetLeft + sheet.offsetWidth - m, sheet.offsetTop + sheet.offsetHeight - 3], [x0, y0, x1, y1] = box;
   const pts = [];
   [[x0, y0, x1, y0], [x1, y0, x1, y1], [x1, y1, x0, y1], [x0, y1, x0, y0]].forEach(([ax, ay, bx, by]) => {
     const L = Math.hypot(bx - ax, by - ay), u = [(bx - ax) / L, (by - ay) / L], waves = [[2.4, 170], [1.5, 61], [1, 23]].map(([h, w]) => [h * (.7 + .3 * rnd()), w * (1 + .2 * rnd()), rnd() * 3]);
@@ -170,21 +170,21 @@ function tearOut(c) {
   document.body.append(box); tearing = { box, c };
   const live = c.querySelectorAll('.stage *'); copy.querySelectorAll('.stage *').forEach((x, i) => { const from = live[i]?.getAnimations()[0], to = x.getAnimations()[0]; if (from && to) { to.currentTime = from.currentTime; to.pause(); } });
   const goal = [...$('nav').querySelectorAll('a')].find((x) => x.getAttribute('href') === '#clips'), g = goal.getBoundingClientRect(), dx = g.left + g.width / 2 - frame.left - w / 2, dy = g.top + g.height / 2 - frame.top - y1, up = dy < 0;
-  const time = 1250, lean = (deg, turn, x = 0, y = 0, size = 1) => `translate(${x}px,${y}px) perspective(5200px) rotateX(${-deg}deg) rotate(${turn}deg) scale(${size})`;
+  const time = 1250, pull = (deg, x = 0, y = 0, size = 1) => `translate(${x}px,${y}px) perspective(5200px) rotateX(${-deg}deg) scale(${size})`;
   // the rip runs down both sides in three pulls while the top comes towards you
   const at = (y) => `inset(-20px -20px ${(h - y0 - (y1 - y0 + 24) * y).toFixed(0)}px -20px)`, rip = [[0, 0], [.07, .1], [.17, .4], [.22, .44], [.33, .78], [.37, .81], [.45, 1], [1, 1]].map(([offset, y]) => ({ offset, clipPath: at(y), easing: 'ease-out' }));
   for (const x of [hole, line, piece.firstChild]) x.animate(rip, { duration: time, fill: 'both' });
   const fly = piece.animate([
-    { transform: lean(0, 0), easing: 'ease-in' },
-    { transform: lean(7, .3, 0, 1), offset: .07, easing: 'cubic-bezier(.3,0,.4,1)' },
-    { transform: lean(23, -.8, -1, 3), offset: .17, easing: 'linear' },
-    { transform: lean(24, -.7, -1, 3), offset: .22, easing: 'cubic-bezier(.3,0,.4,1)' },
-    { transform: lean(36, 1, 2, 6), offset: .33, easing: 'linear' },
-    { transform: lean(37, 1, 2, 6), offset: .37, easing: 'cubic-bezier(.4,0,.7,1)' },
-    { transform: lean(43, -1.2, 0, 12), offset: .45, easing: 'cubic-bezier(.1,.6,.4,1)' }, // the foot gives way
-    { transform: lean(14, -4.5, w * -.02, up ? 4 : -26, .93), offset: .62, easing: 'cubic-bezier(.55,0,.75,.55)' },
-    { transform: lean(0, 9, dx, dy, .05), offset: .985, opacity: 1 },
-    { transform: lean(0, 9, dx, dy, .04), opacity: 0 }], { duration: time, fill: 'both' });
+    { transform: pull(0), easing: 'ease-in' },
+    { transform: pull(7, 0, 1), offset: .07, easing: 'cubic-bezier(.3,0,.4,1)' },
+    { transform: pull(23, 0, 3), offset: .17, easing: 'linear' },
+    { transform: pull(24, 0, 3), offset: .22, easing: 'cubic-bezier(.3,0,.4,1)' },
+    { transform: pull(36, 0, 6), offset: .33, easing: 'linear' },
+    { transform: pull(37, 0, 6), offset: .37, easing: 'cubic-bezier(.4,0,.7,1)' },
+    { transform: pull(43, 0, 12), offset: .45, easing: 'cubic-bezier(.1,.6,.4,1)' }, // the foot gives way
+    { transform: pull(8, 0, up ? 4 : -22, .93), offset: .62, easing: 'cubic-bezier(.55,0,.75,.55)' },
+    { transform: pull(0, dx, dy, .05), offset: .985, opacity: 1 },
+    { transform: pull(0, dx, dy, .04), opacity: 0 }], { duration: time, fill: 'both' });
   // a few crumbs of paper jump off the tear
   for (let i = 0; i < 12; i++) {
     const right = i % 2, k = i / 12, y = y0 + (y1 - y0) * (.06 + k * .9), side = right ? 1 : -1, r = Math.random, s = 2 + r() * 4, b = el('i', { className: 'crumb', style: `left:${(right ? x1 : x0) - s / 2}px;top:${y.toFixed(0)}px;width:${s.toFixed(1)}px;height:${(s * (.5 + r() * .6)).toFixed(1)}px` });
