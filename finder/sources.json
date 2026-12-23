@@ -1,0 +1,434 @@
+{
+  "설명": "출처를 더하거나 빼려면 이 파일만 고치면 됩니다. trust는 출처의 믿을 만한 정도(0~10), only는 그 단어가 있는 글만 받는다는 뜻입니다.",
+  "categories": {
+    "linguistics": {
+      "keywords": [
+        "linguist",
+        "language",
+        "languages",
+        "grammar",
+        "dialect",
+        "phonetic",
+        "phonology",
+        "syntax",
+        "semantics",
+        "bilingual",
+        "multilingual",
+        "vocabulary",
+        "speech",
+        "etymology",
+        "accent",
+        "pronunciation",
+        "slang",
+        "word",
+        "words"
+      ],
+      "fresh_days": 10,
+      "sources": [
+        {
+          "name": "Language Log",
+          "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
+          "trust": 8
+        },
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/rss/topic/linguistics",
+          "trust": 9
+        },
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/rss/topic/language",
+          "trust": 9
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/language/rss",
+          "trust": 8
+        },
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/rss/mind_brain/language_acquisition.xml",
+          "trust": 7
+        },
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/feed/",
+          "trust": 10,
+          "only": [
+            "linguist",
+            "language"
+          ]
+        },
+        {
+          "name": "Aeon",
+          "url": "https://aeon.co/feed.rss",
+          "trust": 9,
+          "only": [
+            "linguist",
+            "language",
+            "grammar",
+            "word"
+          ]
+        },
+        {
+          "name": "JSTOR Daily",
+          "url": "https://daily.jstor.org/feed/",
+          "trust": 9,
+          "only": [
+            "linguist",
+            "language",
+            "grammar",
+            "dialect",
+            "slang"
+          ]
+        },
+        {
+          "name": "Atlas Obscura",
+          "url": "https://www.atlasobscura.com/feeds/latest",
+          "trust": 7,
+          "only": [
+            "linguist",
+            "language",
+            "dialect"
+          ]
+        },
+        {
+          "name": "PsyPost",
+          "url": "https://www.psypost.org/feed/",
+          "trust": 6,
+          "only": [
+            "linguist",
+            "language",
+            "bilingual",
+            "speech"
+          ]
+        }
+      ]
+    },
+    "music": {
+      "keywords": [
+        "music",
+        "song",
+        "songs",
+        "album",
+        "hip-hop",
+        "hip hop",
+        "rap",
+        "rapper",
+        "lyrics",
+        "melody",
+        "rhythm",
+        "musician",
+        "composer",
+        "jazz",
+        "sound",
+        "producer",
+        "singer",
+        "record"
+      ],
+      "fresh_days": 7,
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/music/hip-hop/rss",
+          "trust": 8
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/music/rss",
+          "trust": 8
+        },
+        {
+          "name": "NPR Music",
+          "url": "https://feeds.npr.org/1039/rss.xml",
+          "trust": 9
+        },
+        {
+          "name": "Pitchfork",
+          "url": "https://pitchfork.com/feed/feed-features/rss",
+          "trust": 8
+        },
+        {
+          "name": "The Quietus",
+          "url": "https://thequietus.com/feed/",
+          "trust": 8
+        },
+        {
+          "name": "Passion of the Weiss",
+          "url": "https://www.passionweiss.com/feed/",
+          "trust": 7
+        },
+        {
+          "name": "Stereogum",
+          "url": "https://www.stereogum.com/feed/",
+          "trust": 6
+        },
+        {
+          "name": "PsyPost",
+          "url": "https://www.psypost.org/exclusive/music/feed/",
+          "trust": 6
+        },
+        {
+          "name": "Aeon",
+          "url": "https://aeon.co/feed.rss",
+          "trust": 9,
+          "only": [
+            "music",
+            "song",
+            "melody"
+          ]
+        }
+      ]
+    },
+    "society": {
+      "keywords": [
+        "president",
+        "election",
+        "parliament",
+        "minister",
+        "government",
+        "vote",
+        "war",
+        "ceasefire",
+        "treaty",
+        "sanctions",
+        "summit",
+        "united nations",
+        "court",
+        "law",
+        "policy",
+        "protest",
+        "border",
+        "trade",
+        "tariff",
+        "climate",
+        "economy",
+        "nuclear",
+        "china",
+        "russia",
+        "ukraine",
+        "korea",
+        "europe",
+        "israel",
+        "iran"
+      ],
+      "fresh_days": 2,
+      "hard_news": true,
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "trust": 9
+        },
+        {
+          "name": "NPR",
+          "url": "https://feeds.npr.org/1004/rss.xml",
+          "trust": 9
+        },
+        {
+          "name": "NPR",
+          "url": "https://feeds.npr.org/1014/rss.xml",
+          "trust": 9
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/rss",
+          "trust": 8
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+          "trust": 9
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+          "trust": 9
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "trust": 7
+        },
+        {
+          "name": "DW",
+          "url": "https://rss.dw.com/rdf/rss-en-world",
+          "trust": 8
+        },
+        {
+          "name": "France 24",
+          "url": "https://www.france24.com/en/rss",
+          "trust": 8
+        },
+        {
+          "name": "Yonhap News",
+          "url": "https://en.yna.co.kr/RSS/news.xml",
+          "trust": 8
+        },
+        {
+          "name": "The Korea Herald",
+          "url": "https://www.koreaherald.com/rss/newsAll",
+          "trust": 7
+        },
+        {
+          "name": "Politico Europe",
+          "url": "https://www.politico.eu/feed/",
+          "trust": 7
+        }
+      ]
+    },
+    "math": {
+      "keywords": [
+        "math",
+        "mathematic",
+        "theorem",
+        "proof",
+        "conjecture",
+        "geometry",
+        "algebra",
+        "number theory",
+        "prime",
+        "topology",
+        "probability",
+        "statistic",
+        "equation",
+        "combinator",
+        "infinity",
+        "puzzle"
+      ],
+      "fresh_days": 14,
+      "sources": [
+        {
+          "name": "Quanta Magazine",
+          "url": "https://www.quantamagazine.org/feed/",
+          "trust": 10,
+          "only": [
+            "mathemat",
+            "theorem",
+            "proof",
+            "conjecture",
+            "geometry",
+            "topolog",
+            "number theory",
+            "prime"
+          ]
+        },
+        {
+          "name": "MIT News",
+          "url": "https://news.mit.edu/rss/topic/mathematics",
+          "trust": 9
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/science/mathematics/rss",
+          "trust": 8
+        },
+        {
+          "name": "What's New (Terence Tao)",
+          "url": "https://terrytao.wordpress.com/feed/",
+          "trust": 9
+        },
+        {
+          "name": "The Aperiodical",
+          "url": "https://aperiodical.com/feed/",
+          "trust": 8
+        },
+        {
+          "name": "Scientific American",
+          "url": "http://rss.sciam.com/ScientificAmerican-Global",
+          "trust": 9,
+          "only": [
+            "mathemat",
+            "theorem",
+            "geometry",
+            "conjecture",
+            "math "
+          ]
+        },
+        {
+          "name": "Science News",
+          "url": "https://www.sciencenews.org/topic/math/feed",
+          "trust": 9
+        },
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/rss/computers_math/mathematics.xml",
+          "trust": 7
+        }
+      ]
+    },
+    "literature": {
+      "keywords": [
+        "novel",
+        "poem",
+        "poet",
+        "poetry",
+        "book",
+        "books",
+        "fiction",
+        "literary",
+        "literature",
+        "author",
+        "writer",
+        "manuscript",
+        "translation",
+        "essay",
+        "shakespeare",
+        "library",
+        "reading",
+        "story"
+      ],
+      "fresh_days": 10,
+      "sources": [
+        {
+          "name": "The Paris Review",
+          "url": "https://www.theparisreview.org/blog/feed/",
+          "trust": 10
+        },
+        {
+          "name": "Literary Hub",
+          "url": "https://lithub.com/feed/",
+          "trust": 8
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/books/rss",
+          "trust": 8
+        },
+        {
+          "name": "Los Angeles Review of Books",
+          "url": "https://lareviewofbooks.org/feed/",
+          "trust": 9
+        },
+        {
+          "name": "Public Domain Review",
+          "url": "https://publicdomainreview.org/rss.xml",
+          "trust": 9
+        },
+        {
+          "name": "The Marginalian",
+          "url": "https://www.themarginalian.org/feed/",
+          "trust": 8
+        },
+        {
+          "name": "Electric Literature",
+          "url": "https://electricliterature.com/feed/",
+          "trust": 7
+        },
+        {
+          "name": "JSTOR Daily",
+          "url": "https://daily.jstor.org/feed/",
+          "trust": 9,
+          "only": [
+            "novel",
+            "poet",
+            "poem",
+            "literary",
+            "literature",
+            "author"
+          ]
+        }
+      ]
+    }
+  }
+}
