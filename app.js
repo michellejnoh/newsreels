@@ -6,6 +6,7 @@ const T = {
 };
 const PAPER = '#f4e3da'; // newsprint pink for the pages; each section has its own paper in the feed
 const TONE = { society: '#ead7a4', math: '#c3d3df', linguistics: '#d5cbe0', music: '#e8c0b9', literature: '#c9d5bd' };
+const DEEP = { society: '#dbb966', math: '#9fbdd2', linguistics: '#b9a4d0', music: '#dc9b90', literature: '#a6bd93' }; // under the headlines
 const $ = (id) => document.getElementById(id);
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem('newsreels.' + k)) ?? d; } catch { return d; } },
@@ -108,23 +109,23 @@ function poster(h) {
   // the drawn width has the last word
   h.querySelectorAll('.ln').forEach((l) => { const w = l.firstChild.offsetWidth; if (w > W) l.style.fontSize = (parseFloat(l.style.fontSize) * W / w * .998).toFixed(2) + 'px'; });
 }
-const posters = () => { document.querySelectorAll('#reel h2[data-text]').forEach(poster); document.querySelectorAll('#reel .card').forEach(outline); };
+const posters = () => { document.querySelectorAll('#reel h2[data-text]').forEach(poster); document.querySelectorAll('#reel .text').forEach((x) => { x.classList.remove('tight'); x.classList.toggle('tight', innerWidth >= 900 && x.lastChild.offsetTop + x.lastChild.offsetHeight > x.clientHeight - 10); }); document.querySelectorAll('#reel .card').forEach(outline); };
 
 function card(a, n, all) {
-  const c = el('article', { className: 'card', style: `--tone:${TONE[a.cat]}` }), frame = moving(a.pic, n < 2);
+  const c = el('article', { className: 'card', style: `--tone:${TONE[a.cat]};--deep:${DEEP[a.cat]}` }), frame = moving(a.pic, n < 2);
   c.tone = TONE[a.cat]; c.story = a;
   const save = el('button', { type: 'button', onclick: () => { toggle(a); mark(true); } });
   const mark = (draw) => { const on = isSaved(a); save.textContent = t(on ? 'saved' : 'save'); save.className = on ? 'saved' : ''; save.setAttribute('aria-pressed', on); if (on && draw) cutOut(c); else { stopCut(); outline(c); } };
   mark(false);
   const deep = el('div', { className: 'deep', inert: true });
-  const move = (on) => { stopCut(); c.classList.toggle('open', on); deep.inert = !on; (on ? deep.firstChild : more).focus({ preventScroll: true }); };
+  const move = (on) => { stopCut(); c.classList.toggle('open', on); deep.inert = !on; (on ? deep.querySelector('.back') : more).focus({ preventScroll: true }); };
   const more = el('button', { type: 'button', className: 'more-btn', onclick: () => move(true) }, t('deeper'), arrow());
-  deep.append(el('button', { type: 'button', className: 'back', onclick: () => move(false) }, arrow(true), t('back')), el('h3', {}, ...title(a)),
+  deep.append(el('div', { className: 'top' }, el('button', { type: 'button', className: 'back', onclick: () => move(false) }, arrow(true), t('back')), el('h3', {}, ...title(a))),
     el('div', { className: 'facts' }, ...a[lang].facts.map((f) => el('p', { textContent: f }))), wordCard(a), el('a', { className: 'go', href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('read') }));
   c.move = move;
   c.append(el('div', { className: 'kick' }, el('b', { textContent: t(a.cat) }), now.date !== fresh ? el('span', { textContent: T[lang].issueOf(day(now.date)) }) : null, now.cat !== 'all' ? el('a', { href: link('feed'), textContent: t('every') }) : null, el('i', { textContent: `${n + 1}/${all.length}` })),
-    el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title }), el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame,
-    el('div', { className: 'acts' }, more, save, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('orig') })), deep);
+    el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title })), el('div', { className: 'text' }, el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame,
+    el('div', { className: 'acts' }, more, save, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('orig') })), el('div', { className: 'shade-of-turn' }), deep);
   // a sideways swipe opens and closes the second page; two quick taps clip the story
   let x, y, last = 0;
   c.addEventListener('touchstart', (e) => { [x, y] = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : []; }, { passive: true });
@@ -241,7 +242,7 @@ function front(d) {
     el('a', { className: 'lead-story', href: open(lead) }, el('h2', {}, ...title(lead)), moving(lead.pic, true), el('div', {}, el('p', {}, ...rich(lead[lang].body, lead[lang].line)), source(lead))),
     el('div', { className: 'sections' }, ...['society', 'math', 'linguistics', 'music', 'literature'].map((k) => {
       const rows = rest.filter((a) => a.cat === k); if (!rows.length) return null;
-      return el('section', { style: `--tone:${TONE[k]}` }, el('h3', {}, el('a', { href: link('feed', k) }, t(k), arrow())), ...rows.map((a, i) => el('a', { className: 'story' + (i ? '' : ' first'), href: open(a) }, el('b', {}, ...title(a)), i ? null : pic(a), source(a))));
+      return el('section', { style: `--tone:${TONE[k]};--deep:${DEEP[k]}` }, el('h3', {}, el('a', { href: link('feed', k) }, t(k), arrow())), ...rows.map((a, i) => el('a', { className: 'story' + (i ? '' : ' first'), href: open(a) }, el('b', {}, ...title(a)), i ? null : pic(a), source(a))));
     }).filter(Boolean)));
 }
 // back issues: one line per day; a section picks its headlines out of every issue
@@ -304,7 +305,8 @@ function sweep() {
   for (const [c, p] of [[A, -f], [B, 1 - f]]) if (c) c.style.setProperty('--p', p.toFixed(3));
 }
 const chrome = document.querySelector('meta[name=theme-color]');
-function paint(tone) { document.body.style.backgroundColor = tone; chrome.content = tone; }
+// Safari tints its own bars from these, so the page, its foot and the browser are one sheet
+function paint(tone) { for (const e of [document.documentElement, document.body, $('nav')]) e.style.backgroundColor = tone; chrome.content = tone; }
 // the very first time, the page lifts a little to show that it can be swiped
 let hinted = store.get('swiped', false);
 function hint() {
