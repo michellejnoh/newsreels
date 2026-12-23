@@ -13,6 +13,10 @@
    "items": 10
   },
   {
+   "url": "https://daily.bandcamp.com/feed",
+   "items": 39
+  },
+  {
    "url": "https://daily.jstor.org/feed/",
    "items": 10
   },
@@ -57,6 +61,11 @@
    "items": 10
   },
   {
+   "url": "https://neurosciencenews.com/feed/",
+   "items": 0,
+   "error": "ParseError: not well-formed (invalid token): line 1, column 119"
+  },
+  {
    "url": "https://news.mit.edu/rss/topic/language",
    "items": 50
   },
@@ -67,6 +76,10 @@
   {
    "url": "https://news.mit.edu/rss/topic/mathematics",
    "items": 50
+  },
+  {
+   "url": "https://phys.org/rss-feed/science-news/social-sciences/",
+   "items": 30
   },
   {
    "url": "https://pitchfork.com/feed/feed-features/rss",
@@ -93,6 +106,14 @@
    "items": 10
   },
   {
+   "url": "https://theconversation.com/global/articles.atom",
+   "items": 50
+  },
+  {
+   "url": "https://theconversation.com/us/articles.atom",
+   "items": 50
+  },
+  {
    "url": "https://thequietus.com/feed/",
    "items": 32
   },
@@ -105,12 +126,29 @@
    "items": 27
   },
   {
+   "url": "https://www.bbc.com/culture/feed.rss",
+   "items": 10
+  },
+  {
    "url": "https://www.france24.com/en/rss",
    "items": 24
   },
   {
    "url": "https://www.koreaherald.com/rss/newsAll",
    "items": 50
+  },
+  {
+   "url": "https://www.livescience.com/feeds/all",
+   "items": 50
+  },
+  {
+   "url": "https://www.newscientist.com/feed/home/",
+   "items": 10
+  },
+  {
+   "url": "https://www.okayplayer.com/feed",
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "url": "https://www.politico.eu/feed/",
@@ -129,6 +167,14 @@
    "items": 5
   },
   {
+   "url": "https://www.sapiens.org/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://www.sciencedaily.com/rss/all.xml",
+   "items": 60
+  },
+  {
    "url": "https://www.sciencedaily.com/rss/computers_math/mathematics.xml",
    "items": 60
   },
@@ -139,6 +185,10 @@
   {
    "url": "https://www.sciencenews.org/topic/math/feed",
    "items": 20
+  },
+  {
+   "url": "https://www.smithsonianmag.com/rss/latest_articles/",
+   "items": 10
   },
   {
    "url": "https://www.stereogum.com/feed/",
@@ -178,8 +228,8 @@
   }
  ],
  "found": {
-  "linguistics": 6,
-  "music": 79,
+  "linguistics": 8,
+  "music": 87,
   "society": 140,
   "math": 19,
   "literature": 60
