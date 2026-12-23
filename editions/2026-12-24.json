@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-24",
+ "items": [
+  {
+   "cat": "society",
+   "source": "Al Jazeera",
+   "date": "2026-12-23",
+   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
+   "pic": "candle",
+   "word": "truce",
+   "ipa": "/truːs/",
+   "en": {
+    "title": "A Christmas truce, after a night of missiles",
+    "body": "Russia and Ukraine have agreed to stop fighting for Christmas. Hours before the start, Ukraine said Russian attacks had killed at least 14 people.",
+    "facts": [
+     "It is the first of three holiday truces. The others cover New Year and Orthodox Christmas in January. Both sides have promised to keep them.",
+     "Russia’s defence ministry said it struck military, energy and port sites. Zelenskyy said energy and everyday life were the targets. Both sides deny aiming at civilians.",
+     "Trump discussed the idea with both presidents by phone. The report says US-led peace efforts have otherwise faltered."
+    ],
+    "def": "An agreement to stop fighting for a time.",
+    "em": "Christmas truce",
+    "line": "stop fighting for Christmas"
+   },
+   "ko": {
+    "title": "미사일이 쏟아진 밤 뒤에 온 성탄절 휴전",
+    "body": "러시아와 우크라이나가 성탄절에 싸움을 멈추기로 했다. 시작을 몇 시간 앞두고 우크라이나는 러시아의 공격으로 적어도 14명이 숨졌다고 밝혔다.",
+    "facts": [
+     "세 차례 휴전 가운데 첫 번째다. 나머지는 새해와 1월 정교회 성탄절에 맞춘다. 양쪽 모두 지키겠다고 약속했다.",
+     "러시아 국방부는 군사·에너지·항만 시설을 쳤다고 했고, 젤렌스키는 에너지 시설과 일상을 노렸다고 했다. 양쪽 모두 민간인 공격은 부인한다.",
+     "트럼프가 두 대통령과 각각 통화하며 휴전을 논의했다. 기사는 미국이 이끈 평화 노력이 그 밖에는 주춤했다고 전한다."
+    ],
+    "def": "한동안 싸움을 멈추자는 약속.",
+    "em": "성탄절 휴전",
+    "line": "싸움을 멈추기로 했다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Quanta Magazine",
+   "date": "2026-12-21",
+   "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+   "pic": "scale",
+   "word": "rational",
+   "ipa": "/ˈræʃənəl/",
+   "en": {
+    "title": "OpenAI claims a proof about curves and fractions",
+    "body": "OpenAI says its AI has proved the Birch and Swinnerton-Dyer conjecture, a million-dollar problem. It links prime numbers to the fractions found on certain curves.",
+    "facts": [
+     "The conjecture says two ways of measuring a curve, one by its fraction points and one by counting with primes, always agree.",
+     "The paper runs to 896 pages. A computer-checkable version has nearly 2.1 million lines, and Andrew Sutherland of MIT is among those who verified it.",
+     "Experts have not yet had time to work through the argument in detail."
+    ],
+    "def": "Able to be written as a fraction of whole numbers.",
+    "em": "curves and fractions",
+    "line": "links prime numbers to the fractions"
+   },
+   "ko": {
+    "title": "곡선과 분수의 난제, OpenAI가 증명했다고 발표",
+    "body": "OpenAI가 100만 달러 상금이 걸린 버치·스위너턴다이어 추측을 AI로 증명했다고 밝혔다. 소수와 곡선 위의 분수를 잇는 문제다.",
+    "facts": [
+     "곡선을 재는 두 방법, 곧 분수로 된 점으로 재는 법과 소수로 세어 재는 법의 결과가 늘 같다는 추측이다.",
+     "논문은 896쪽이다. 컴퓨터로 검사하는 증명은 약 210만 줄이며, MIT의 앤드루 서덜랜드 등이 확인했다.",
+     "전문가들이 증명의 내용을 자세히 뜯어볼 시간은 아직 없었다."
+    ],
+    "def": "정수의 분수로 나타낼 수 있는.",
+    "em": "곡선과 분수",
+    "line": "소수와 곡선 위의 분수를 잇는"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Associated Press / OPB",
+   "date": "2026-12-14",
+   "url": "https://opb.org/article/2026/12/14/merriam-webster-declares-agency-its-word-of-the-year",
+   "pic": "book",
+   "word": "agency",
+   "ipa": "/ˈeɪdʒənsi/",
+   "en": {
+    "title": "‘Agency’ is a US dictionary’s word of the year",
+    "body": "Merriam-Webster chose agency, the power to act by your own will. Its editor Peter Sokolowski links the choice to unease about AI.",
+    "facts": [
+     "The word is about 400 years old and comes from Latin. It shares a root with act, and with agent, as in AI agent.",
+     "Editors look at which words people search for and use more, then agree on one. Last year’s choice was slop, for poor AI-made content.",
+     "Lookups rose slowly through the year with no single spike. Why people were curious is the editor’s own reading."
+    ],
+    "def": "The power to make your own choices and act on them.",
+    "em": "Agency",
+    "line": "act by your own will"
+   },
+   "ko": {
+    "title": "미국 사전이 뽑은 올해의 단어 ‘agency’",
+    "body": "메리엄웹스터가 자기 뜻대로 행동하는 힘을 뜻하는 agency를 골랐다. 편집자 피터 소콜로프스키는 AI에 대한 불안이 담긴 선택이라고 설명한다.",
+    "facts": [
+     "라틴어에서 온 400년 된 말이다. act(행동하다), 그리고 AI 에이전트의 agent와 뿌리가 같다.",
+     "검색과 사용이 늘어난 단어를 살핀 뒤 의논해 정한다. 지난해의 단어는 질 낮은 AI 콘텐츠를 뜻하는 slop이었다.",
+     "검색은 어느 하루에 몰리지 않고 한 해 동안 꾸준히 늘었다. 사람들이 왜 궁금해했는지는 편집자의 해석이다."
+    ],
+    "def": "스스로 선택하고 행동하는 힘.",
+    "em": "agency",
+    "line": "자기 뜻대로 행동하는 힘"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "PsyPost",
+   "date": "2026-12-18",
+   "url": "https://www.psypost.org/scientists-pitted-mood-matched-music-against-pink-noise-and-listeners-feelings-and-biology-did-not-agree/",
+   "pic": "wave",
+   "word": "replicate",
+   "ipa": "/ˈrɛplɪkeɪt/",
+   "en": {
+    "title": "Does calming music beat plain pink noise?",
+    "body": "In a trial with 83 students, 24 minutes of either one eased anxious thoughts about equally. But a stress hormone fell further after music.",
+    "facts": [
+     "The playlists were matched to each listener’s mood, moved toward calmer tracks and had a faint rhythmic beat added.",
+     "The hormone, cortisol, was measured in saliva. The gap between the groups was no longer clear when every valid reading was counted.",
+     "A company that helped fund the study employs its lead researcher as chief science officer. The results still need to be repeated by others."
+    ],
+    "def": "To do a study again to see if the result holds.",
+    "em": "pink noise",
+    "line": "fell further after music"
+   },
+   "ko": {
+    "title": "차분한 음악은 ‘핑크 노이즈’보다 나을까",
+    "body": "학생 83명이 24분 동안 음악이나 핑크 노이즈를 들었다. 불안한 생각은 비슷하게 줄었지만, 스트레스 호르몬은 음악 쪽에서 더 많이 떨어졌다.",
+    "facts": [
+     "음악은 듣는 사람의 기분에 맞춰 시작해 점점 차분한 곡으로 옮겨 갔고, 희미한 박동음도 섞여 있었다.",
+     "침으로 잰 호르몬은 코르티솔이다. 유효한 측정값을 모두 넣어 계산하면 두 집단의 차이는 뚜렷하지 않았다.",
+     "연구비를 보탠 회사의 최고과학책임자가 연구를 이끌었다. 다른 연구진이 다시 확인해야 하는 결과다."
+    ],
+    "def": "같은 결과가 나오는지 연구를 되풀이하다.",
+    "em": "핑크 노이즈",
+    "line": "음악 쪽에서 더 많이 떨어졌다"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "The Irish Times",
+   "date": "2026-12-22",
+   "url": "https://www.irishtimes.com/culture/books/2026/12/22/paul-howards-a-nation-once-again-tops-christmas-book-charts/",
+   "pic": "dice",
+   "word": "deduction",
+   "ipa": "/dɪˈdʌkʃən/",
+   "en": {
+    "title": "A murder puzzle book is Britain’s Christmas No. 1",
+    "body": "Murdoku, a book of murder-mystery logic puzzles, sold 39,939 copies in a week. In Ireland, a novel took the top spot instead.",
+    "facts": [
+     "Manuel Garand of Montreal began making the puzzles in 2020 for his wife, Cindy, and their friends.",
+     "It is only the second puzzle book to be the UK’s Christmas number one. The first was Murdle in 2023.",
+     "Ireland’s number one is Paul Howard’s A Nation Once Again, a satire about a retired diplomat preparing for a united Ireland."
+    ],
+    "def": "Working out an answer step by step from clues.",
+    "em": "murder puzzle book",
+    "line": "39,939 copies in a week"
+   },
+   "ko": {
+    "title": "영국 성탄절 1위 책은 살인 사건 퍼즐",
+    "body": "살인 사건을 논리로 푸는 퍼즐 책 ‘머도쿠’가 한 주에 39,939부 팔렸다. 아일랜드에서는 소설이 1위에 올랐다.",
+    "facts": [
+     "몬트리올의 마누엘 가랑이 2020년에 아내 신디와 친구들을 위해 만들기 시작한 퍼즐이다.",
+     "퍼즐 책이 영국의 성탄절 1위에 오른 것은 두 번째다. 첫 번째는 2023년의 ‘머들’이었다.",
+     "아일랜드 1위는 폴 하워드의 풍자 소설이다. 은퇴한 외교관이 통일 아일랜드를 준비하는 이야기다."
+    ],
+    "def": "단서를 따라 차근차근 답을 알아내는 일.",
+    "em": "살인 사건 퍼즐",
+    "line": "한 주에 39,939부"
+   }
+  },
+  {
+   "cat": "society",
+   "source": "Al Jazeera",
+   "date": "2026-12-20",
+   "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",
+   "pic": "globe",
+   "word": "coalition",
+   "ipa": "/ˌkoʊəˈlɪʃən/",
+   "en": {
+    "title": "Israel’s new government faces its biggest protest yet",
+    "body": "Thousands rallied in Tel Aviv against Prime Minister Gadi Eisenkot, who took office this month. Police reported 43 officers hurt and 45 arrests.",
+    "facts": [
+     "Protesters object that votes from Arab parties helped him take power. Those parties backed him in parliament but are not in his coalition.",
+     "Opposition leader Netanyahu says the government lacks a “Jewish majority” and called for another rally. His party says the authorities tried to keep people away.",
+     "Eisenkot called for calm after attacks on Arab citizens. His minister Yair Golan accuses Netanyahu of fueling violence; Netanyahu has spoken against violence."
+    ],
+    "def": "Parties that join together to govern.",
+    "em": "biggest protest",
+    "line": "rallied in Tel Aviv"
+   },
+   "ko": {
+    "title": "이스라엘 새 정부, 출범 뒤 가장 큰 시위 맞아",
+    "body": "이달 취임한 가디 에이젠코트 총리에 반대하는 수천 명이 텔아비브에 모였다. 경찰은 경찰관 43명이 다치고 45명이 체포됐다고 밝혔다.",
+    "facts": [
+     "시위대는 그가 아랍계 정당의 표를 받아 집권한 것에 반발한다. 이 정당들은 의회에서 그를 지지했지만 연립 정부에는 없다.",
+     "야당 지도자 네타냐후는 정부에 “유대인 다수”가 없다며 또 모이자고 했다. 그의 당은 당국이 집회 참가를 막았다고 주장한다.",
+     "에이젠코트는 아랍계 시민이 공격받자 진정을 호소했다. 골란 장관은 네타냐후가 폭력을 부추긴다고 비판했고, 네타냐후는 폭력에 반대한다고 했다."
+    ],
+    "def": "함께 정부를 꾸리려고 손잡은 정당들.",
+    "em": "가장 큰 시위",
+    "line": "수천 명이 텔아비브에 모였다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Quanta Magazine",
+   "date": "2026-12-23",
+   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "pic": "spark",
+   "word": "purported",
+   "ipa": "/pərˈpɔːrtɪd/",
+   "en": {
+    "title": "How mathematicians feel about a year of AI proofs",
+    "body": "Video producer Emily Buder held 30 interviews with mathematicians about 2026. She found excitement, but also confusion, worry and grief.",
+    "facts": [
+     "In October, OpenAI released 722 math papers written by an AI model. Claims about several famous problems followed.",
+     "One is a proof of the Riemann hypothesis, announced in November by Levent Alpöge, working with Anthropic’s Claude. Experts are still struggling to understand it.",
+     "Galyna Livshyts of Georgia Tech was moved to tears while teaching a proof. She wonders if anyone will care about it in 50 or 100 years."
+    ],
+    "def": "Said to be true or real, but not confirmed.",
+    "em": "AI proofs",
+    "line": "excitement, but also confusion"
+   },
+   "ko": {
+    "title": "AI가 증명을 쏟아 낸 해, 수학자들의 마음",
+    "body": "영상 제작자 에밀리 부더가 2026년을 두고 수학자들을 30차례 인터뷰했다. 설렘도 있었지만 당혹과 불안, 슬픔도 있었다.",
+    "facts": [
+     "10월에 OpenAI는 AI가 쓴 수학 논문 722편을 공개했다. 그 뒤로 유명한 난제를 풀었다는 발표가 이어졌다.",
+     "11월에는 레벤트 알푀게가 Anthropic의 클로드와 함께 리만 가설을 증명했다고 발표했다. 수학자들은 아직 이해하려 애쓰는 중이다.",
+     "조지아 공대의 갈리나 립시츠는 증명을 가르치다 눈물이 났다고 한다. 50년, 100년 뒤에도 누가 관심을 가질지 묻는다."
+    ],
+    "def": "사실이라고 하지만 확인되지는 않은.",
+    "em": "수학자들의 마음",
+    "line": "당혹과 불안, 슬픔"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Unseen Japan",
+   "date": "2026-12-17",
+   "url": "https://unseen-japan.com/kanji-year-2026-jpop/",
+   "pic": "umbrella",
+   "word": "calligraphy",
+   "ipa": "/kəˈlɪɡrəfi/",
+   "en": {
+    "title": "Japan’s kanji of the year means ‘storm’",
+    "body": "The character 嵐, read arashi, won about 21 percent of the public vote. It is also the name of a boy band that said goodbye in May.",
+    "facts": [
+     "The organizers gave the band’s farewell as the first reason, then extreme weather, rising prices and cyberattacks.",
+     "Second place went to 高, meaning high, for prices, stocks and summer heat. Third was 雨, rain.",
+     "Some fans urged others to vote for it, and critics say the poll should reflect the whole country. It is unclear how much this changed the result."
+    ],
+    "def": "The art of beautiful writing with a brush or pen.",
+    "em": "storm",
+    "line": "the name of a boy band"
+   },
+   "ko": {
+    "title": "일본 올해의 한자는 ‘폭풍’",
+    "body": "‘아라시’라고 읽는 한자 嵐이 시민 투표에서 약 21%를 얻었다. 지난 5월 작별한 아이돌 그룹의 이름이기도 하다.",
+    "facts": [
+     "주최 측은 그룹의 작별을 첫 이유로 꼽았고, 극단적인 날씨와 물가 상승, 사이버 공격도 이유로 들었다.",
+     "2위는 물가와 주가, 여름 더위를 담은 高(높을 고), 3위는 雨(비 우)였다.",
+     "투표를 권한 팬들이 있었고, 나라 전체를 담아야 한다는 비판도 나왔다. 결과에 얼마나 영향을 주었는지는 분명하지 않다."
+    ],
+    "def": "붓이나 펜으로 글씨를 아름답게 쓰는 예술.",
+    "em": "폭풍",
+    "line": "아이돌 그룹의 이름"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "The Conversation",
+   "date": "2026-12-21",
+   "url": "https://cobbcountycourier.com/2026/12/streaming-platforms-like-tidal-have-implemented-ai-music-bans-even-as-some-listeners-embrace-ai-generated-tracks/",
+   "pic": "keys",
+   "word": "aversion",
+   "ipa": "/əˈvɜːrʒən/",
+   "en": {
+    "title": "Tidal bans AI songs. Can listeners tell?",
+    "body": "The streaming service now removes music made entirely by AI. Marketing scholar Andrew Edelblum finds that people dislike the label more than the sound.",
+    "facts": [
+     "In his survey of 194 US adults, about 88 percent preferred music made by people. Only 3 percent preferred AI music.",
+     "In a test, 367 people heard the same AI song. Those told it was human-made expected more, but after a minute both groups rated it about the same.",
+     "Tidal still allows some AI help. It admits that a singer who feeds their own voice into an AI tool could be flagged."
+    ],
+    "def": "A strong feeling of not liking something.",
+    "em": "AI songs",
+    "line": "dislike the label more than the sound"
+   },
+   "ko": {
+    "title": "AI 노래를 막은 타이달, 듣는 사람은 구별할까",
+    "body": "음원 서비스 타이달이 AI가 통째로 만든 곡을 내리기 시작했다. 마케팅 학자 앤드루 에델블럼은 사람들이 소리보다 꼬리표를 더 꺼린다고 본다.",
+    "facts": [
+     "그가 미국 성인 194명에게 물으니 약 88%가 사람이 만든 음악을 더 좋아했다. AI 음악을 고른 사람은 3%였다.",
+     "367명에게 같은 AI 노래를 들려주었다. 사람이 만들었다고 들은 쪽의 기대가 더 컸지만, 1분 뒤 평가는 비슷했다.",
+     "AI의 도움을 일부 받은 곡은 조건에 따라 허용된다. 자기 목소리를 AI에 넣은 가수도 걸릴 수 있다고 타이달은 인정한다."
+    ],
+    "def": "무언가를 몹시 꺼리는 마음.",
+    "em": "AI 노래",
+    "line": "소리보다 꼬리표를 더 꺼린다"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Associated Press / ABC News",
+   "date": "2026-12-22",
+   "url": "https://abcnews.com/Entertainment/wireStory/pulitzer-winning-novelist-william-kennedy-master-albany-tales-139132074",
+   "pic": "columns",
+   "word": "improvise",
+   "ipa": "/ˈɪmprəvaɪz/",
+   "en": {
+    "title": "William Kennedy, the novelist of Albany, dies at 98",
+    "body": "He turned his home city, the capital of New York State, into fiction full of gangsters, politicians and drifters. Ironweed won the Pulitzer Prize in 1984.",
+    "facts": [
+     "Thirteen publishers rejected Ironweed. Viking took it after the novelist Saul Bellow, his early mentor, recommended it.",
+     "He started out as a newspaper reporter, worked in Puerto Rico, and returned to Albany in his mid-30s.",
+     "His son says he had just finished recording audiobooks of some of his work, planned for 2027."
+    ],
+    "def": "To make something up as you go, without a plan.",
+    "em": "Albany",
+    "line": "turned his home city"
+   },
+   "ko": {
+    "title": "올버니의 소설가 윌리엄 케네디, 98세로 별세",
+    "body": "뉴욕주의 주도인 고향 올버니를 갱스터와 정치인, 떠돌이가 사는 소설로 옮긴 작가다. ‘아이언위드’로 1984년 퓰리처상을 받았다.",
+    "facts": [
+     "‘아이언위드’는 출판사 열세 곳에서 거절당했다. 초기 스승인 소설가 솔 벨로가 추천한 뒤 바이킹 출판사가 받아들였다.",
+     "신문 기자로 출발해 푸에르토리코에서 일했고, 30대 중반에 올버니로 돌아왔다.",
+     "아들은 그가 2027년에 나올 자기 작품의 오디오북 녹음을 막 마쳤다고 전했다."
+    ],
+    "def": "미리 준비하지 않고 그때그때 만들어 내다.",
+    "em": "올버니",
+    "line": "고향 올버니"
+   }
+  }
+ ]
+}
