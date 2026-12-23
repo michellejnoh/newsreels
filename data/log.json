@@ -53,17 +53,16 @@
    "items": 10
   },
   {
+   "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+   "items": 10
+  },
+  {
    "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
    "items": 13
   },
   {
    "url": "https://lithub.com/feed/",
    "items": 10
-  },
-  {
-   "url": "https://neurosciencenews.com/feed/",
-   "items": 0,
-   "error": "ParseError: not well-formed (invalid token): line 1, column 119"
   },
   {
    "url": "https://news.mit.edu/rss/topic/language",
@@ -118,6 +117,14 @@
    "items": 32
   },
   {
+   "url": "https://time.com/feed/",
+   "items": 25
+  },
+  {
+   "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+   "items": 25
+  },
+  {
    "url": "https://www.aljazeera.com/xml/rss/all.xml",
    "items": 25
   },
@@ -128,6 +135,10 @@
   {
    "url": "https://www.bbc.com/culture/feed.rss",
    "items": 10
+  },
+  {
+   "url": "https://www.cbsnews.com/latest/rss/world",
+   "items": 30
   },
   {
    "url": "https://www.france24.com/en/rss",
@@ -146,9 +157,8 @@
    "items": 10
   },
   {
-   "url": "https://www.okayplayer.com/feed",
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+   "items": 20
   },
   {
    "url": "https://www.politico.eu/feed/",
@@ -230,7 +240,7 @@
  "found": {
   "linguistics": 8,
   "music": 87,
-  "society": 140,
+  "society": 173,
   "math": 19,
   "literature": 60
  },
