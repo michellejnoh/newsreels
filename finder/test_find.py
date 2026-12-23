@@ -14,7 +14,7 @@ ATOM = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>T</title><lin
 
 
 def art(**k):
-    a = dict(title="A proof about primes", url="u", source="S", trust=8, age=1, words=900, evidence=2, fit=2)
+    a = dict(title="A proof about primes", url="u", source="S", trust=8, age=1, words=900, evidence=2, fit=2, opened=True)
     a.update(k)
     find.score(a)
     return a
@@ -31,13 +31,13 @@ class T(unittest.TestCase):
 
     def test_collect_drops_old_and_seen(self):
         find.get = lambda u, *a, **k: (RSS, "utf-8")
-        cfg = {"c": {"keywords": ["dialect"], "fresh_days": 7, "sources": [{"name": "A", "url": "https://a.org/f", "trust": 5}]}}
+        cfg = {"c": {"keywords": ["dialect"], "must": ["dialect"], "fresh_days": 7, "sources": [{"name": "A", "url": "https://a.org/f", "trust": 5}]}}
         log = {"feeds": [], "found": {}, "signals": {}}
         self.assertEqual(len(find.collect(cfg, set(), log)["c"]), 1)
         self.assertEqual(find.collect(cfg, {"https://a.org/1?id=3"}, log)["c"], [])
 
     def test_score_bounds_and_order(self):
-        top = art(trust=10, words=9999, evidence=9, fit=4, age=0, hn=99999, outlets=999, masto=99999)
+        top = art(trust=10, words=9999, evidence=9, fit=4, age=0, hn=99999, near=99, wiki=(1, "X"), masto=99999)
         self.assertLessEqual(top["quality"], 45.01)
         self.assertLessEqual(top["heat"], 55.01)
         self.assertGreater(art(hn=300)["score"], art()["score"])
@@ -50,6 +50,18 @@ class T(unittest.TestCase):
         r = find.choose([art(title="Prime gaps shrink again", url="1", trust=10), art(title="Prime gaps shrink", url="2"), art(title="Knots untangled", url="3"), art(title="Shapes that tile", url="4", source="Z", trust=3)])
         self.assertEqual([a["url"] for a in r if a["pick"]], ["1", "4"])
         self.assertNotIn("2", [a["url"] for a in r])
+
+    def test_pick_must_be_readable(self):
+        r = find.choose([art(title="Prime gaps shrink", url="1", trust=10, opened=False), art(title="Knots untangled", url="2", source="Z")])
+        self.assertEqual([a["url"] for a in r if a["pick"]], ["2"])
+
+    def test_topic(self):
+        self.assertEqual(find.hits(find.on_topic("A large language model writes"), ["language"]), 0)
+        self.assertEqual(find.hits("Many languages, one code", ["language"]), 1)
+
+    def test_lookup(self):
+        a = dict(title="Yukio Mishima in full", tags=[], blurb="")
+        self.assertEqual(find.looked_up(a, {"Yukio Mishima": 40, "Clint Eastwood": 1}), (40, "Yukio Mishima"))
 
     def test_skip(self):
         self.assertTrue(find.GRIM.search("Rapper arrested in Miami"))

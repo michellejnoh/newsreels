@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Newsreels finder: collects new articles, scores quality and heat, keeps the best.
 
-Heat    (0-55)  freshness 20, press coverage 18, Hacker News 12, Mastodon links 5
-Quality (0-45)  source trust 18, depth 12, evidence 8, topic fit 7, minus clickbait
+Heat    (0-55)  freshness 20, coverage by our outlets 15, Hacker News 10, Wikipedia readers 7, Mastodon 3
+Quality (0-45)  source trust 18, depth 12, evidence 8, topic fit 7, minus clickbait and year-end lists
 Uses only the Python standard library. No keys, no cost.
 """
 import concurrent.futures as cf
@@ -14,7 +14,6 @@ import json
 import math
 import re
 import sys
-import time
 import urllib.parse
 import urllib.request
 import urllib.robotparser
@@ -34,10 +33,11 @@ GRIM = re.compile(r"\b(dies|dead at|death of|obituary|murder|arrest(ed)?|lawsuit
 # Shopping, sport scores and housekeeping posts never make the list.
 SKIP = re.compile(r"\b(rape|sexual assault|porn\w*|premier league|football|soccer|cricket|tennis|gift guide|best deals?|discount|coupon|black friday|giveaway|sweepstakes|sponsored|podcast episode|"
                   r"open thread|call for papers|we.re hiring|job opening|crossword|quiz|horoscope|livestream|tickets?|tour dates|"
-                  r"links? (for|of) the|weekly (links|roundup)|newsletter|in pictures|as it happened|live updates|staff picks)\b", re.I)
+                  r"links? (for|of) the|weekly (links|roundup)|did you solve it|can you solve it|newsletter|in pictures|as it happened|live updates|live:|live blog|staff picks)\b", re.I)
 CLICKBAIT = re.compile(r"(you won.t believe|this one trick|what happens next|mind.?blow|shocking|jaw.?dropping|\bslams?\b|\bdestroys?\b|goes viral|breaks the internet|!{1,}$|^\d+ (things|reasons|ways|best|signs))", re.I)
+LISTS = re.compile(r"(\b(best|favou?rite|most popular|most.read|top \d+|\d+ best)\b.*\b(20\d\d|year|albums?|songs?|books?|stories|poems?|films?)\b|of 20\d\d$|gift)", re.I)
 EVIDENCE = re.compile(r"(doi\.org/|arxiv\.org/|published (online )?(in|on) |peer.reviewed|researchers? (at|from)|professor (of|at)|university press|according to a (new )?study|jstor\.org/stable)", re.I)
-STOP = set("the a an of in on for and or to is are was were be by with from at as it its this that these those how why what who when where new more most than into about after over not no can could will has have had you your we our they their his her i".split())
+STOP = set("the a an of in on for and or to is are was were be by with from at as it its this that these those how why what who when where new more most than into about after over not no can could will has have had you your we our they their his her i best year says said 2025 2026 2027".split())
 
 
 def get(url, timeout=25, accept="*/*"):
@@ -109,6 +109,10 @@ def hits(text, words):
     return sum(1 for w in words if re.search(r"\b" + re.escape(w.strip().lower()), text))
 
 
+def on_topic(text):  # "large language models" alone is not linguistics
+    return re.sub(r"(large )?language models?", " ", text, flags=re.I)
+
+
 def collect(cfg, seen, log):
     """Read every feed once, then hand its items to each category that lists it."""
     urls = sorted({s["url"] for c in cfg.values() for s in c["sources"]})
@@ -136,7 +140,7 @@ def collect(cfg, seen, log):
                 age = (NOW - f["date"]).total_seconds() / 86400
                 if age > c["fresh_days"] * 3 or age < -1:
                     continue
-                if s.get("only") and not hits(head + " " + f["text"][:300], s["only"]):
+                if not s.get("all") and not hits(on_topic(head), c["must"]) and hits(on_topic(f["text"][:400]), c["must"]) < 3:
                     continue
                 rows[f["link"]] = {"title": f["title"], "url": f["link"], "source": s["name"], "trust": s["trust"], "age": max(age, 0),
                                    "date": f["date"].astimezone(KST).date().isoformat(), "blurb": f["text"].strip(), "tags": f["tags"],
@@ -187,20 +191,35 @@ def hacker_news(a):
     u = urllib.parse.urlsplit(a["url"])
     q = urllib.parse.urlencode({"query": u.netloc.removeprefix("www.") + u.path, "restrictSearchableAttributes": "url", "tags": "story", "hitsPerPage": 5})
     rows = json.loads(get("https://hn.algolia.com/api/v1/search?" + q, 15)[0])["hits"]
-    same = [r for r in rows if r.get("url") and urllib.parse.urlsplit(r["url"]).path.rstrip("/") == u.path.rstrip("/") and u.path.strip("/")]
+    key = lambda x: (lambda p: (p.netloc.removeprefix("www."), p.path.rstrip("/"), p.query))(urllib.parse.urlsplit(clean_url(x)))
+    same = [r for r in rows if r.get("url") and key(r["url"]) == key(a["url"])]
     return sum((r.get("points") or 0) for r in same), sum((r.get("num_comments") or 0) for r in same)
 
 
-def press(a):
-    """How many different outlets carried a story with the same key words in the last two weeks (GDELT)."""
-    ws = sorted(words_of(a["title"]), key=len, reverse=True)[:4]
-    if len(ws) < 3:
-        return 0
-    q = urllib.parse.urlencode({"query": " ".join(ws) + " sourcelang:english", "mode": "artlist", "format": "json", "maxrecords": 75, "timespan": "14d"})
-    raw = get("https://api.gdeltproject.org/api/v2/doc/doc?" + q, 25)[0]
-    if not raw.strip():
-        return 0
-    return len({r.get("domain") for r in json.loads(raw, strict=False).get("articles", [])})
+def wikipedia(log):
+    """The most-read English Wikipedia pages of the last full day: who and what people are looking up."""
+    for back in (1, 2):
+        d = NOW - dt.timedelta(days=back)
+        try:
+            raw = get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{d:%Y/%m/%d}", 20)[0]
+            rows = json.loads(raw)["items"][0]["articles"]
+            names = {}
+            for r in rows:
+                n = re.sub(r"\s*\(.*?\)", "", r["article"].replace("_", " ")).strip()
+                # only full names and phrases, or single words would match by accident
+                if len(n.split()) >= 2 and ":" not in n and not re.search(r"^(List of|Deaths in|\d{4} in)|^Main Page$", n):
+                    names.setdefault(n, r["rank"])
+            log["signals"]["wikipedia"] = f"ok, {len(names)} names from {d:%Y-%m-%d}"
+            return names
+        except Exception as e:
+            log["signals"]["wikipedia"] = f"unavailable: {type(e).__name__}"
+    return {}
+
+
+def looked_up(a, names):
+    text = a["title"] + " " + " ".join(a["tags"]) + " " + a["blurb"][:300]
+    found = [(rank, n) for n, rank in names.items() if n in text and re.search(r"\b" + re.escape(n) + r"\b", text)]
+    return min(found) if found else None
 
 
 def mastodon(log):
@@ -220,12 +239,14 @@ def score(a):
          "evidence": min(a["evidence"], 4) * 2, "fit": round(min(a["fit"], 4) * 1.75, 1)}
     if CLICKBAIT.search(a["title"]):
         q["clickbait"] = -12
+    if LISTS.search(a["title"]):
+        q["list"] = -10
     grow = lambda n, full, top: round(min(top, top * math.log1p(max(n, 0)) / math.log1p(full)), 1)
-    # our own feeds count three times: they are few and all serious outlets
     h = {"fresh": round(20 * math.exp(-a["age"] / 3), 1),
-         "press": grow(max(a.get("outlets", 0) - 1, 3 * (a.get("near", 1) - 1)), 24, 18),
-         "hacker_news": grow(a.get("hn", 0) + a.get("hn_comments", 0), 500, 12),
-         "mastodon": grow(a.get("masto", 0), 200, 5)}
+         "coverage": grow(a.get("near", 1) - 1, 6, 15),
+         "hacker_news": grow(a.get("hn", 0) + a.get("hn_comments", 0), 500, 10),
+         "wikipedia": round(7 * (1 - a["wiki"][0] / 1100), 1) if a.get("wiki") else 0,
+         "mastodon": grow(a.get("masto", 0), 200, 3)}
     a["quality"], a["heat"] = round(max(0, sum(q.values())), 1), round(sum(h.values()), 1)
     a["score"], a["parts"] = round(a["quality"] + a["heat"], 1), {**q, **h}
 
@@ -250,7 +271,8 @@ def choose(rows):
             break
     names = set()
     for a in kept:
-        a["pick"] = len(names) < PICKS and a["source"] not in names
+        # a pick must be open to read: a summary is written from the article, never from its headline
+        a["pick"] = len(names) < PICKS and a["source"] not in names and a["opened"] and a["words"] >= 300
         if a["pick"]:
             names.add(a["source"])
     return sorted(kept, key=lambda a: (not a["pick"], -a["score"]))
@@ -265,13 +287,13 @@ def main():
             seen |= {a["url"] for rows in json.loads(p.read_text("utf-8"))["categories"].values() for a in rows if a.get("pick")}
     log = {"feeds": [], "found": {}, "signals": {}}
     found = collect(cfg, seen, log)
-    links = mastodon(log)
-    taken, result, hn_bad, gd_bad, gd_ok = set(), {}, 0, 0, 0
+    links, names = mastodon(log), wikipedia(log)
+    taken, result, hn_bad = set(), {}, 0
     # narrow categories choose first, so a language story in a general feed lands in linguistics
     for cat in sorted(cfg, key=lambda c: ["math", "linguistics", "literature", "music", "society"].index(c)):
         rows = [a for a in found[cat] if a["url"] not in taken]
         for a in rows:
-            a["masto"] = links.get(a["url"], 0)
+            a["masto"], a["wiki"] = links.get(a["url"], 0), looked_up(a, names)
             score(a)
         rows = sorted(rows, key=lambda r: -r["score"])
         short, per = [], {}
@@ -287,21 +309,10 @@ def main():
             except Exception:
                 hn_bad += 1
             score(a)
-        for a in sorted(short, key=lambda r: -r["score"])[:6]:
-            if gd_bad < 4:  # stop asking a service that is refusing
-                try:
-                    time.sleep(6)
-                    a["outlets"] = press(a)
-                    gd_ok += 1
-                except Exception as e:
-                    gd_bad += 1
-                    log["signals"]["press_error"] = f"{type(e).__name__}: {str(e)[:80]}"
-            score(a)
         result[cat] = choose(short)
         taken |= {a["url"] for a in result[cat]}
     log["signals"]["hacker_news"] = f"{hn_bad} failed"
-    log["signals"]["press"] = f"{gd_ok} checked, {gd_bad} failed"
-    keep = ("title", "url", "source", "date", "score", "quality", "heat", "words", "opened", "hn", "hn_comments", "outlets", "near", "masto", "parts", "pick")
+    keep = ("title", "url", "source", "date", "score", "quality", "heat", "words", "opened", "hn", "hn_comments", "near", "wiki", "masto", "parts", "pick")
     out = {"date": today.isoformat(), "made": NOW.isoformat(timespec="seconds"),
            "categories": {c: [{k: a[k] for k in keep if k in a} for a in result[c]] for c in cfg}}
     if not any(out["categories"].values()):

@@ -1,5 +1,5 @@
 {
-  "설명": "출처를 더하거나 빼려면 이 파일만 고치면 됩니다. trust는 출처의 믿을 만한 정도(0~10), only는 그 단어가 있는 글만 받는다는 뜻입니다.",
+  "설명": "출처를 더하거나 빼려면 이 파일만 고치면 됩니다. trust는 출처의 믿을 만한 정도(0~10), must는 제목이나 꼬리표에 있어야 하는 단어, all이 true인 출처는 그 확인을 건너뜁니다.",
   "categories": {
     "linguistics": {
       "keywords": [
@@ -53,56 +53,52 @@
         {
           "name": "Quanta Magazine",
           "url": "https://www.quantamagazine.org/feed/",
-          "trust": 10,
-          "only": [
-            "linguist",
-            "language"
-          ]
+          "trust": 10
         },
         {
           "name": "Aeon",
           "url": "https://aeon.co/feed.rss",
-          "trust": 9,
-          "only": [
-            "linguist",
-            "language",
-            "grammar",
-            "word"
-          ]
+          "trust": 9
         },
         {
           "name": "JSTOR Daily",
           "url": "https://daily.jstor.org/feed/",
-          "trust": 9,
-          "only": [
-            "linguist",
-            "language",
-            "grammar",
-            "dialect",
-            "slang"
-          ]
+          "trust": 9
         },
         {
           "name": "Atlas Obscura",
           "url": "https://www.atlasobscura.com/feeds/latest",
-          "trust": 7,
-          "only": [
-            "linguist",
-            "language",
-            "dialect"
-          ]
+          "trust": 7
         },
         {
           "name": "PsyPost",
           "url": "https://www.psypost.org/feed/",
-          "trust": 6,
-          "only": [
-            "linguist",
-            "language",
-            "bilingual",
-            "speech"
-          ]
+          "trust": 6
         }
+      ],
+      "must": [
+        "linguist",
+        "language",
+        "dialect",
+        "grammar",
+        "phonetic",
+        "phonolog",
+        "vocabular",
+        "bilingual",
+        "multilingual",
+        "slang",
+        "etymolog",
+        "accent",
+        "pronunciation",
+        "pronounce",
+        "speech",
+        "sign language",
+        "bsl",
+        "lexic",
+        "syntax",
+        "semantic",
+        "idiom",
+        "translat"
       ]
     },
     "music": {
@@ -131,53 +127,63 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/music/hip-hop/rss",
-          "trust": 8
+          "trust": 8,
+          "all": true
         },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/music/rss",
-          "trust": 8
+          "trust": 8,
+          "all": true
         },
         {
           "name": "NPR Music",
           "url": "https://feeds.npr.org/1039/rss.xml",
-          "trust": 9
+          "trust": 9,
+          "all": true
         },
         {
           "name": "Pitchfork",
           "url": "https://pitchfork.com/feed/feed-features/rss",
-          "trust": 8
+          "trust": 8,
+          "all": true
         },
         {
           "name": "The Quietus",
           "url": "https://thequietus.com/feed/",
-          "trust": 8
-        },
-        {
-          "name": "Passion of the Weiss",
-          "url": "https://www.passionweiss.com/feed/",
-          "trust": 7
+          "trust": 8,
+          "all": true
         },
         {
           "name": "Stereogum",
           "url": "https://www.stereogum.com/feed/",
-          "trust": 6
+          "trust": 6,
+          "all": true
         },
         {
           "name": "PsyPost",
           "url": "https://www.psypost.org/exclusive/music/feed/",
-          "trust": 6
+          "trust": 6,
+          "all": true
         },
         {
           "name": "Aeon",
           "url": "https://aeon.co/feed.rss",
-          "trust": 9,
-          "only": [
-            "music",
-            "song",
-            "melody"
-          ]
+          "trust": 9
         }
+      ],
+      "must": [
+        "music",
+        "song",
+        "album",
+        "hip-hop",
+        "hip hop",
+        "rap",
+        "rapper",
+        "lyric",
+        "melod",
+        "jazz",
+        "composer"
       ]
     },
     "society": {
@@ -275,6 +281,45 @@
           "url": "https://www.politico.eu/feed/",
           "trust": 7
         }
+      ],
+      "must": [
+        "president",
+        "prime minister",
+        "election",
+        "vote",
+        "parliament",
+        "congress",
+        "senate",
+        "minister",
+        "government",
+        "war",
+        "ceasefire",
+        "truce",
+        "treaty",
+        "sanction",
+        "summit",
+        "united nations",
+        "supreme court",
+        "protest",
+        "border",
+        "tariff",
+        "nuclear",
+        "strike",
+        "troops",
+        "peace",
+        "diplomat",
+        "trump",
+        "putin",
+        "xi jinping",
+        "zelensky",
+        "nato",
+        "eu",
+        "opposition",
+        "coup",
+        "refugee",
+        "climate",
+        "constitution",
+        "coalition"
       ]
     },
     "math": {
@@ -301,17 +346,7 @@
         {
           "name": "Quanta Magazine",
           "url": "https://www.quantamagazine.org/feed/",
-          "trust": 10,
-          "only": [
-            "mathemat",
-            "theorem",
-            "proof",
-            "conjecture",
-            "geometry",
-            "topolog",
-            "number theory",
-            "prime"
-          ]
+          "trust": 10
         },
         {
           "name": "MIT News",
@@ -326,24 +361,19 @@
         {
           "name": "What's New (Terence Tao)",
           "url": "https://terrytao.wordpress.com/feed/",
-          "trust": 9
+          "trust": 9,
+          "all": true
         },
         {
           "name": "The Aperiodical",
           "url": "https://aperiodical.com/feed/",
-          "trust": 8
+          "trust": 8,
+          "all": true
         },
         {
           "name": "Scientific American",
           "url": "http://rss.sciam.com/ScientificAmerican-Global",
-          "trust": 9,
-          "only": [
-            "mathemat",
-            "theorem",
-            "geometry",
-            "conjecture",
-            "math "
-          ]
+          "trust": 9
         },
         {
           "name": "Science News",
@@ -355,6 +385,19 @@
           "url": "https://www.sciencedaily.com/rss/computers_math/mathematics.xml",
           "trust": 7
         }
+      ],
+      "must": [
+        "math",
+        "theorem",
+        "proof",
+        "conjecture",
+        "geometr",
+        "algebra",
+        "number theory",
+        "prime number",
+        "topolog",
+        "combinator",
+        "hypothesis"
       ]
     },
     "literature": {
@@ -396,14 +439,10 @@
           "trust": 8
         },
         {
-          "name": "Los Angeles Review of Books",
-          "url": "https://lareviewofbooks.org/feed/",
-          "trust": 9
-        },
-        {
           "name": "Public Domain Review",
           "url": "https://publicdomainreview.org/rss.xml",
-          "trust": 9
+          "trust": 9,
+          "all": true
         },
         {
           "name": "The Marginalian",
@@ -418,16 +457,33 @@
         {
           "name": "JSTOR Daily",
           "url": "https://daily.jstor.org/feed/",
-          "trust": 9,
-          "only": [
-            "novel",
-            "poet",
-            "poem",
-            "literary",
-            "literature",
-            "author"
-          ]
+          "trust": 9
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
+          "trust": 9
+        },
+        {
+          "name": "NPR",
+          "url": "https://feeds.npr.org/1032/rss.xml",
+          "trust": 9
         }
+      ],
+      "must": [
+        "novel",
+        "poem",
+        "poet",
+        "fiction",
+        "literary",
+        "literature",
+        "manuscript",
+        "shakespeare",
+        "short stor",
+        "novelist",
+        "author",
+        "writer",
+        "book"
       ]
     }
   }
