@@ -41,17 +41,16 @@
    "items": 10
   },
   {
+   "url": "https://feeds.npr.org/1032/rss.xml",
+   "items": 10
+  },
+  {
    "url": "https://feeds.npr.org/1039/rss.xml",
    "items": 10
   },
   {
    "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
    "items": 13
-  },
-  {
-   "url": "https://lareviewofbooks.org/feed/",
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "url": "https://lithub.com/feed/",
@@ -82,6 +81,10 @@
    "items": 13
   },
   {
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
+   "items": 33
+  },
+  {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
    "items": 56
   },
@@ -108,11 +111,6 @@
   {
    "url": "https://www.koreaherald.com/rss/newsAll",
    "items": 50
-  },
-  {
-   "url": "https://www.passionweiss.com/feed/",
-   "items": 0,
-   "error": "ParseError: not well-formed (invalid token): line 196, column 36"
   },
   {
    "url": "https://www.politico.eu/feed/",
@@ -180,16 +178,15 @@
   }
  ],
  "found": {
-  "linguistics": 11,
+  "linguistics": 6,
   "music": 79,
-  "society": 366,
-  "math": 22,
-  "literature": 59
+  "society": 140,
+  "math": 19,
+  "literature": 60
  },
  "signals": {
   "mastodon": "ok, 60 links",
-  "press_error": "HTTPError: HTTP Error 429: Too Many Requests",
-  "hacker_news": "0 failed",
-  "press": "0 checked, 4 failed"
+  "wikipedia": "ok, 774 names from 2026-12-22",
+  "hacker_news": "0 failed"
  }
 }
