@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Checks an edition before it goes live and rebuilds the list of dates.
-Use: python3 finder/check_edition.py 2026-12-23"""
+Use: python3 finder/check_edition.py 2026-12-23
+The extra stories behind the + button: python3 finder/check_edition.py 2026-12-23.2"""
 import json
 import re
 import sys
@@ -58,8 +59,13 @@ def problems(d, name):
 def main():
     name = sys.argv[1]
     d = json.loads((ED / f"{name}.json").read_text("utf-8"))
-    out = problems(d, name)
-    earlier = sorted(p for p in ED.glob("20??-??-??.json") if p.stem < name)[-30:]
+    day = name[:10]
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d(\.[2-9])?", name):
+        sys.exit("name it like 2026-12-23 or 2026-12-23.2")
+    if name != day and not (ED / f"{day}.json").exists():
+        sys.exit("the day's own issue comes first")
+    out = problems(d, day)
+    earlier = sorted(p for p in ED.glob("20??-??-??*.json") if p.stem < name)[-60:]
     for p in earlier:
         old = {i["url"] for i in json.loads(p.read_text("utf-8"))["items"]}
         out += [f"already shown on {p.stem}: {i['url']}" for i in d["items"] if i["url"] in old]
