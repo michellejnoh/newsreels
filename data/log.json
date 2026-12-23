@@ -1,0 +1,195 @@
+{
+ "feeds": [
+  {
+   "url": "http://rss.sciam.com/ScientificAmerican-Global",
+   "items": 50
+  },
+  {
+   "url": "https://aeon.co/feed.rss",
+   "items": 20
+  },
+  {
+   "url": "https://aperiodical.com/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://daily.jstor.org/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://electricliterature.com/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://en.yna.co.kr/RSS/news.xml",
+   "items": 98
+  },
+  {
+   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+   "items": 35
+  },
+  {
+   "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+   "items": 70
+  },
+  {
+   "url": "https://feeds.npr.org/1004/rss.xml",
+   "items": 10
+  },
+  {
+   "url": "https://feeds.npr.org/1014/rss.xml",
+   "items": 10
+  },
+  {
+   "url": "https://feeds.npr.org/1039/rss.xml",
+   "items": 10
+  },
+  {
+   "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
+   "items": 13
+  },
+  {
+   "url": "https://lareviewofbooks.org/feed/",
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://lithub.com/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://news.mit.edu/rss/topic/language",
+   "items": 50
+  },
+  {
+   "url": "https://news.mit.edu/rss/topic/linguistics",
+   "items": 50
+  },
+  {
+   "url": "https://news.mit.edu/rss/topic/mathematics",
+   "items": 50
+  },
+  {
+   "url": "https://pitchfork.com/feed/feed-features/rss",
+   "items": 28
+  },
+  {
+   "url": "https://publicdomainreview.org/rss.xml",
+   "items": 100
+  },
+  {
+   "url": "https://rss.dw.com/rdf/rss-en-world",
+   "items": 13
+  },
+  {
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+   "items": 56
+  },
+  {
+   "url": "https://terrytao.wordpress.com/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://thequietus.com/feed/",
+   "items": 32
+  },
+  {
+   "url": "https://www.aljazeera.com/xml/rss/all.xml",
+   "items": 25
+  },
+  {
+   "url": "https://www.atlasobscura.com/feeds/latest",
+   "items": 27
+  },
+  {
+   "url": "https://www.france24.com/en/rss",
+   "items": 24
+  },
+  {
+   "url": "https://www.koreaherald.com/rss/newsAll",
+   "items": 50
+  },
+  {
+   "url": "https://www.passionweiss.com/feed/",
+   "items": 0,
+   "error": "ParseError: not well-formed (invalid token): line 196, column 36"
+  },
+  {
+   "url": "https://www.politico.eu/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://www.psypost.org/exclusive/music/feed/",
+   "items": 20
+  },
+  {
+   "url": "https://www.psypost.org/feed/",
+   "items": 20
+  },
+  {
+   "url": "https://www.quantamagazine.org/feed/",
+   "items": 5
+  },
+  {
+   "url": "https://www.sciencedaily.com/rss/computers_math/mathematics.xml",
+   "items": 60
+  },
+  {
+   "url": "https://www.sciencedaily.com/rss/mind_brain/language_acquisition.xml",
+   "items": 60
+  },
+  {
+   "url": "https://www.sciencenews.org/topic/math/feed",
+   "items": 20
+  },
+  {
+   "url": "https://www.stereogum.com/feed/",
+   "items": 40
+  },
+  {
+   "url": "https://www.theguardian.com/books/rss",
+   "items": 29
+  },
+  {
+   "url": "https://www.theguardian.com/music/hip-hop/rss",
+   "items": 20
+  },
+  {
+   "url": "https://www.theguardian.com/music/rss",
+   "items": 30
+  },
+  {
+   "url": "https://www.theguardian.com/science/language/rss",
+   "items": 20
+  },
+  {
+   "url": "https://www.theguardian.com/science/mathematics/rss",
+   "items": 20
+  },
+  {
+   "url": "https://www.theguardian.com/world/rss",
+   "items": 45
+  },
+  {
+   "url": "https://www.themarginalian.org/feed/",
+   "items": 20
+  },
+  {
+   "url": "https://www.theparisreview.org/blog/feed/",
+   "items": 10
+  }
+ ],
+ "found": {
+  "linguistics": 11,
+  "music": 79,
+  "society": 366,
+  "math": 22,
+  "literature": 59
+ },
+ "signals": {
+  "mastodon": "ok, 60 links",
+  "press_error": "HTTPError: HTTP Error 429: Too Many Requests",
+  "hacker_news": "0 failed",
+  "press": "0 checked, 4 failed"
+ }
+}
