@@ -98,7 +98,7 @@ h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em;text-wrap:ba
 .holes{grid-row:1;grid-column:2}
 .text{grid-column:3;justify-content:center;gap:22px;padding:30px 56px;max-width:680px}
 .text h2{font-size:clamp(32px,3.4vw,50px);line-height:1.22}.text p{font-size:19px;line-height:1.65}
-.text .word{display:block;margin:0;max-width:440px}.acts{gap:28px;font-size:17px}.acts a{margin-left:0}
+.text .word{display:block;margin:0;max-width:440px}.text .word p{font-size:25px;line-height:1.15}.acts{gap:28px;font-size:17px}.acts a{margin-left:0}
 .deep{left:calc((100% - var(--strip))*.98/1.98 + var(--strip));padding:12px 56px 28px;max-width:none}
 .deep>*{max-width:568px;width:100%}.deep h3{font-size:26px}.back{width:auto}
 .end h2{font-size:52px}
