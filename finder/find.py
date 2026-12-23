@@ -35,7 +35,7 @@ SKIP = re.compile(r"\b(rape|sexual assault|porn\w*|premier league|football|socce
                   r"open thread|call for papers|we.re hiring|job opening|crossword|quiz|horoscope|livestream|tickets?|tour dates|"
                   r"links? (for|of) the|weekly (links|roundup)|did you solve it|can you solve it|newsletter|in pictures|as it happened|live updates|live:|live blog|staff picks)\b", re.I)
 CLICKBAIT = re.compile(r"(you won.t believe|this one trick|what happens next|mind.?blow|shocking|jaw.?dropping|\bslams?\b|\bdestroys?\b|goes viral|breaks the internet|!{1,}$|^\d+ (things|reasons|ways|best|signs))", re.I)
-LISTS = re.compile(r"(\b(best|favou?rite|most popular|most.read|top \d+|\d+ best)\b.*\b(20\d\d|year|albums?|songs?|books?|stories|poems?|films?)\b|of 20\d\d$|gift)", re.I)
+LISTS = re.compile(r"(\b(best|favou?rite|greatest|most popular|most.read|top \d+|\d+ best)\b.*\b(20\d\d|year|albums?|songs?|books?|stories|poems?|films?|recordings)\b|of 20\d\d$|gift)", re.I)
 EVIDENCE = re.compile(r"(doi\.org/|arxiv\.org/|published (online )?(in|on) |peer.reviewed|researchers? (at|from)|professor (of|at)|university press|according to a (new )?study|jstor\.org/stable)", re.I)
 STOP = set("the a an of in on for and or to is are was were be by with from at as it its this that these those how why what who when where new more most than into about after over not no can could will has have had you your we our they their his her i best year says said 2025 2026 2027".split())
 
@@ -110,7 +110,7 @@ def hits(text, words):
 
 
 def on_topic(text):  # "large language models" alone is not linguistics
-    return re.sub(r"(large )?language models?", " ", text, flags=re.I)
+    return re.sub(r"(large )?language models?|language (&|and) literature", " ", text, flags=re.I)
 
 
 def collect(cfg, seen, log):
@@ -251,6 +251,10 @@ def score(a):
     a["score"], a["parts"] = round(a["quality"] + a["heat"], 1), {**q, **h}
 
 
+def same_topic(a, b):
+    return len(words_of(a["title"]) & words_of(b["title"])) >= 2
+
+
 def near_story(a, b):
     x, y = words_of(a["title"]), words_of(b["title"])
     return len(x & y) >= 3 or same_story(a, b)
@@ -269,12 +273,14 @@ def choose(rows):
             kept.append(a)
         if len(kept) == PER_CATEGORY:
             break
-    names = set()
+    names, first = set(), None
     for a in kept:
         # a pick must be open to read: a summary is written from the article, never from its headline
-        a["pick"] = len(names) < PICKS and a["source"] not in names and a["opened"] and a["words"] >= 300
+        a["pick"] = len(names) < PICKS and a["source"] not in names and a["opened"] and a["words"] >= 300 \
+            and not (first and same_topic(a, first))
         if a["pick"]:
             names.add(a["source"])
+            first = first or a
     return sorted(kept, key=lambda a: (not a["pick"], -a["score"]))
 
 

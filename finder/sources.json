@@ -23,7 +23,7 @@
         "word",
         "words"
       ],
-      "fresh_days": 10,
+      "fresh_days": 14,
       "sources": [
         {
           "name": "Language Log",
@@ -74,6 +74,56 @@
           "name": "PsyPost",
           "url": "https://www.psypost.org/feed/",
           "trust": 6
+        },
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/us/articles.atom",
+          "trust": 8
+        },
+        {
+          "name": "The Conversation",
+          "url": "https://theconversation.com/global/articles.atom",
+          "trust": 8
+        },
+        {
+          "name": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/rss/latest_articles/",
+          "trust": 9
+        },
+        {
+          "name": "Neuroscience News",
+          "url": "https://neurosciencenews.com/feed/",
+          "trust": 6
+        },
+        {
+          "name": "ScienceDaily",
+          "url": "https://www.sciencedaily.com/rss/all.xml",
+          "trust": 7
+        },
+        {
+          "name": "Sapiens",
+          "url": "https://www.sapiens.org/feed/",
+          "trust": 9
+        },
+        {
+          "name": "New Scientist",
+          "url": "https://www.newscientist.com/feed/home/",
+          "trust": 8
+        },
+        {
+          "name": "BBC Culture",
+          "url": "https://www.bbc.com/culture/feed.rss",
+          "trust": 8
+        },
+        {
+          "name": "Live Science",
+          "url": "https://www.livescience.com/feeds/all",
+          "trust": 7
+        },
+        {
+          "name": "Phys.org",
+          "url": "https://phys.org/rss-feed/science-news/social-sciences/",
+          "trust": 7
         }
       ],
       "must": [
@@ -157,7 +207,7 @@
         {
           "name": "Stereogum",
           "url": "https://www.stereogum.com/feed/",
-          "trust": 6,
+          "trust": 5,
           "all": true
         },
         {
@@ -170,6 +220,23 @@
           "name": "Aeon",
           "url": "https://aeon.co/feed.rss",
           "trust": 9
+        },
+        {
+          "name": "Bandcamp Daily",
+          "url": "https://daily.bandcamp.com/feed",
+          "trust": 8,
+          "all": true
+        },
+        {
+          "name": "Okayplayer",
+          "url": "https://www.okayplayer.com/feed",
+          "trust": 7,
+          "all": true
+        },
+        {
+          "name": "BBC Culture",
+          "url": "https://www.bbc.com/culture/feed.rss",
+          "trust": 8
         }
       ],
       "must": [
@@ -447,7 +514,7 @@
         {
           "name": "The Marginalian",
           "url": "https://www.themarginalian.org/feed/",
-          "trust": 8
+          "trust": 6
         },
         {
           "name": "Electric Literature",
