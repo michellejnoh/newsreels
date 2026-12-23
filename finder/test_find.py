@@ -47,13 +47,23 @@ class T(unittest.TestCase):
         self.assertGreater(art(age=0.2, near=4, trust=7)["score"], art(age=9, trust=10, words=3000, evidence=4)["score"])
 
     def test_choose(self):
-        r = find.choose([art(title="Prime gaps shrink again", url="1", trust=10), art(title="Prime gaps shrink", url="2"), art(title="Knots untangled", url="3"), art(title="Shapes that tile", url="4", source="Z", trust=3)])
+        r = find.choose([art(title="Prime gaps shrink again", url="1", trust=10), art(title="Prime gaps shrink", url="2"), art(title="Knots untangled", url="3"), art(title="Shapes that tile", url="4", source="Z", trust=6)])
         self.assertEqual([a["url"] for a in r if a["pick"]], ["1", "4"])
         self.assertNotIn("2", [a["url"] for a in r])
 
     def test_pick_must_be_readable(self):
         r = find.choose([art(title="Prime gaps shrink", url="1", trust=10, opened=False), art(title="Knots untangled", url="2", source="Z")])
         self.assertEqual([a["url"] for a in r if a["pick"]], ["2"])
+
+    def test_hot_story_goes_to_a_readable_outlet(self):
+        r = find.choose([art(title="Leaders sign border treaty in Geneva", url="1", near=8, read=False),
+                         art(title="Border treaty signed: leaders meet in Geneva", url="2", source="B", age=2),
+                         art(title="A new harbour opens", url="3", source="C", age=1), art(title="Ferry timetable changes", url="4", source="D", age=1)])
+        self.assertEqual(r[0]["url"], "2")
+        self.assertFalse(any(a["pick"] for a in r if a["url"] == "1"))
+
+    def test_gossip_is_not_picked(self):
+        self.assertFalse(find.choose([art(title="Stars trade barbs", trust=5, words=400, evidence=0, fit=1, near=9)])[0]["pick"])
 
     def test_topic(self):
         self.assertEqual(find.hits(find.on_topic("A large language model writes"), ["language"]), 0)

@@ -26,7 +26,7 @@ AGENT = "NewsreelsFinder/1.0 (+https://github.com/michellejnoh/newsreels)"
 KST = dt.timezone(dt.timedelta(hours=9))
 NOW = dt.datetime.now(dt.timezone.utc)
 MAX_BYTES = 6_000_000
-PER_CATEGORY, PICKS, OPENED = 8, 2, 20
+PER_CATEGORY, PICKS, OPENED, MIN_QUALITY = 8, 2, 20, 25
 
 # Gossip, crime and deaths are kept out everywhere but the news category, where they can be the news.
 GRIM = re.compile(r"\b(dies|dead at|death of|obituary|murder|arrest(ed)?|lawsuit|sues|suing|charged with|shooting|shot|killed|stabb\w+)\b", re.I)
@@ -266,26 +266,21 @@ def same_story(a, b):
 
 
 def choose(rows):
-    """Best first, one article per story; the first picks come from different sources."""
-    kept = []
+    """The list for one category: up to PICKS chosen articles first, then the rest by score."""
+    readable = lambda a: a.get("read", True) and a["opened"] and a["words"] >= 300 and a["quality"] >= MIN_QUALITY
+    # a story led by an outlet we cannot summarise still counts: its heat passes to a readable article on it
+    lead = lambda a: (a["score"] + max(b["score"] for b in rows if b is a or near_story(a, b))) / 2
+    picks = []
+    for a in sorted(filter(readable, rows), key=lambda r: -lead(r)):
+        if len(picks) < PICKS and not any(b["source"] == a["source"] or same_topic(a, b) for b in picks):
+            picks.append(a)
+    rest = []
     for a in sorted(rows, key=lambda r: -r["score"]):
-        if not any(same_story(a, b) for b in kept) and sum(b["source"] == a["source"] for b in kept) < 3:
-            kept.append(a)
-    top = kept[:PER_CATEGORY]
-    spare = [a for a in kept[PER_CATEGORY:] if a.get("read", True)]
-    while spare and sum(a.get("read", True) for a in top) < 4:
-        top.remove(next(a for a in reversed(top) if not a.get("read", True)))
-        top.append(spare.pop(0))
-    kept = sorted(top, key=lambda r: -r["score"])
-    names, first = set(), None
-    for a in kept:
-        # a pick must be open to read: a summary is written from the article, never from its headline
-        a["pick"] = len(names) < PICKS and a["source"] not in names and a.get("read", True) and a["opened"] and a["words"] >= 300 \
-            and not (first and same_topic(a, first))
-        if a["pick"]:
-            names.add(a["source"])
-            first = first or a
-    return sorted(kept, key=lambda a: (not a["pick"], -a["score"]))
+        if a not in picks and not any(same_story(a, b) for b in picks + rest) and sum(b["source"] == a["source"] for b in rest) < 3:
+            rest.append(a)
+    for a in rows:
+        a["pick"] = a in picks
+    return (picks + rest)[:PER_CATEGORY]
 
 
 def main():
