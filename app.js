@@ -86,9 +86,9 @@ const title = (a) => rich(a[lang].title, a[lang].em);
 // poster headline: tries every way to break the lines and sets each one as wide as the column
 const pen = document.createElement('canvas').getContext('2d');
 function poster(h) {
-  const text = h.dataset.text, mark = h.dataset.em, W = h.clientWidth, H = h.parentNode.parentNode.clientHeight * (innerWidth < 900 ? .4 : .5);
+  const text = h.dataset.text, mark = h.dataset.em, W = h.clientWidth, H = h.closest('.card').clientHeight * (innerWidth < 900 ? .235 : .33);
   if (!W) return;
-  const ko = document.documentElement.lang === 'ko', lh = ko ? 1.2 : 1.07, top = innerWidth < 900 ? 112 : 150, m0 = mark ? text.indexOf(mark) : -1, m1 = m0 + mark.length;
+  const ko = document.documentElement.lang === 'ko', lh = ko ? 1.2 : 1.07, top = innerWidth < 900 ? 72 : 96, m0 = mark ? text.indexOf(mark) : -1, m1 = m0 + mark.length;
   const wide = (s, e) => { // width of text[s, e) at 100px
     let w = 0;
     for (const [x, y, em] of [[s, m0 < 0 ? e : Math.min(e, m0)], [Math.max(s, m0), Math.min(e, m1), true], [m0 < 0 ? e : Math.max(s, m1), e]]) if (y > x && (m0 >= 0 || !em)) { const it = em && !/[가-힣]/.test(mark); pen.font = it ? 'italic 400 108px "IM Fell English"' : '800 100px "Nanum Myeongjo"'; w += pen.measureText(text.slice(x, y)).width - (it ? 0 : 2 * (y - x)); }
@@ -124,8 +124,8 @@ function card(a, n, all) {
     el('div', { className: 'facts' }, ...a[lang].facts.map((f) => el('p', { textContent: f }))), wordCard(a), el('a', { className: 'go', href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('read') }));
   c.move = move;
   c.append(el('div', { className: 'kick' }, el('b', { textContent: t(a.cat) }), now.date !== fresh ? el('span', { textContent: T[lang].issueOf(day(now.date)) }) : null, now.cat !== 'all' ? el('a', { href: link('feed'), textContent: t('every') }) : null, el('i', { textContent: `${n + 1}/${all.length}` })),
-    el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title })), el('div', { className: 'text' }, el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame,
-    el('div', { className: 'acts' }, more, save, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('orig') })), el('div', { className: 'shade-of-turn' }), deep);
+    el('div', { className: 'sheet' }, el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title })), el('div', { className: 'text' }, el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame, el('div', { className: 'shade-of-turn' })),
+    el('div', { className: 'acts' }, more, save, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('orig') })), deep);
   // a sideways swipe opens and closes the second page; two quick taps clip the story
   let x, y, last = 0;
   c.addEventListener('touchstart', (e) => { [x, y] = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : []; }, { passive: true });
@@ -137,8 +137,8 @@ function card(a, n, all) {
 // The torn line around an article: ragged, a little crooked, always the same for the same article.
 function edge(c, out = 0) {
   let s = [...c.story.url].reduce((h, x) => (h * 31 + x.charCodeAt(0)) >>> 0, 7 + out);
-  const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1, big = innerWidth >= 900, m = big ? 20 : 9;
-  const box = [m, big ? 46 : c.querySelector('.headline').offsetTop + 5, c.clientWidth - m, c.querySelector('.acts').offsetTop - 4], [x0, y0, x1, y1] = box;
+  const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296) * 2 - 1, big = innerWidth >= 900, m = big ? 6 : 4, sheet = c.querySelector('.sheet');
+  const box = [sheet.offsetLeft + m, sheet.offsetTop + m, sheet.offsetLeft + sheet.offsetWidth - m, sheet.offsetTop + sheet.offsetHeight - m], [x0, y0, x1, y1] = box;
   const pts = [];
   [[x0, y0, x1, y0], [x1, y0, x1, y1], [x1, y1, x0, y1], [x0, y1, x0, y0]].forEach(([ax, ay, bx, by]) => {
     const L = Math.hypot(bx - ax, by - ay), u = [(bx - ax) / L, (by - ay) / L], waves = [[2.4, 170], [1.5, 61], [1, 23]].map(([h, w]) => [h * (.7 + .3 * rnd()), w * (1 + .2 * rnd()), rnd() * 3]);

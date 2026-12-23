@@ -1,7 +1,7 @@
 /* Newsreels: a newspaper on coloured paper, one colour to a section. A headline sits on a deep tint, the text on pale paper, the picture on the section's own paper; folds in the sheet part them. */
 :root{--paper:#f4e3da;--sheet:#fdf9f2;--deep:#ebcbbc;--ink:#111;--red:#a32a1d;--grey:#4b4744;--line:rgba(17,17,17,.24);--fell:"IM Fell English",Georgia,serif;--go:cubic-bezier(.16,1,.3,1);
 --body:"Gowun Batang",AppleMyungjo,serif;--head:"Nanum Myeongjo",AppleMyungjo,serif;--type:"Special Elite","Courier New",monospace;--pen:"Nanum Pen Script",cursive;
---nav:50px;--side:18px;--top:env(safe-area-inset-top);--low:env(safe-area-inset-bottom);--h:calc(100dvh - var(--nav) - var(--top) - var(--low))}
+--nav:50px;--side:18px;--edge:16px;--shadow:0 1px 2px rgba(50,28,10,.22),0 8px 22px rgba(50,28,10,.2);--top:env(safe-area-inset-top);--low:env(safe-area-inset-bottom);--h:calc(100dvh - var(--nav) - var(--top) - var(--low))}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html,body{height:100%;margin:0}
@@ -30,16 +30,18 @@ h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em;text-wrap:ba
 #reel::-webkit-scrollbar{display:none}
 .note{padding:40px var(--side)}
 .card,.end{position:relative;height:var(--h);scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden}
-.card{display:flex;flex-direction:column;padding:0 var(--side)}
+.card{display:flex;flex-direction:column;padding:0 var(--edge)}
+/* the newspaper lies on the page with room around it */
+.sheet{position:relative;flex:1 1 0;min-height:0;display:flex;flex-direction:column;box-shadow:var(--shadow)}
 .kick{flex:none;height:44px;display:flex;align-items:center;gap:14px;font-size:15px;line-height:1.2;white-space:nowrap}
 .kick span,.kick a{color:var(--grey)}.kick a{line-height:44px}
 .kick i{margin-left:auto;font:400 15px/1 var(--type);padding-top:3px;color:var(--grey)}
 /* three parts of a page: tinted headline, pale text, picture. A fold runs between them */
-.headline,.text{position:relative;flex:none;margin:0 calc(var(--side)*-1);padding:0 var(--side)}
+.headline,.text{position:relative;flex:none;padding:0 var(--side)}
 .headline{background:radial-gradient(circle at 50% 50%,rgba(60,35,15,.13) .7px,transparent 1.05px) 0 0/4px 4px,var(--deep);padding-top:14px;padding-bottom:16px}
 .text{background:var(--sheet);padding-top:14px;padding-bottom:13px}
-.headline::before,.text::before,.text::after,.sections section::before,.sections::after,.lead-story>div:last-child::before{content:"";position:absolute;z-index:2;inset:-30px 0 auto;height:60px;background:url(assets/paper/fold.webp) var(--slip,0) 0/700px 60px;pointer-events:none}
-.lead-story::before,.lead-story h2::after{content:"";position:absolute;z-index:2;inset:-30px 0 auto;height:60px;background:url(assets/paper/fold.webp) -330px 0/700px 60px;pointer-events:none}.lead-story h2::after{inset:auto 0 -30px}
+.text::before,.text::after,.sections section::before,.lead-story>div:last-child::before{content:"";position:absolute;z-index:2;inset:-30px 0 auto;height:60px;background:url(assets/paper/fold.webp) var(--slip,0) 0/700px 60px;pointer-events:none}
+.lead-story h2::after{content:"";position:absolute;z-index:2;inset:-30px 0 auto;height:60px;background:url(assets/paper/fold.webp) -330px 0/700px 60px;pointer-events:none}.lead-story h2::after{inset:auto 0 -30px}
 .text::before{--slip:-210px}.text::after{--slip:-470px;inset:auto 0 -30px}
 .headline h2{line-height:1.07;text-wrap:nowrap;font-size:40px}
 .headline h2:not(:has(.ln)){text-wrap:balance}
@@ -47,7 +49,7 @@ h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em;text-wrap:ba
 .ln>span{display:inline-block;white-space:nowrap}
 :lang(ko) .headline h2{line-height:1.2}
 .text .word{display:none}
-.say{font-size:18px;line-height:1.5;text-wrap:pretty}
+.say{font-size:17px;line-height:1.52;text-wrap:pretty}
 .by{font:italic 400 17px/1.3 var(--fell);color:var(--grey);margin-top:6px}
 /* italics and underlines: the line is drawn from left to right */
 em{font:italic 400 1.08em/1 var(--fell);letter-spacing:0}
@@ -56,7 +58,7 @@ em>span{background:linear-gradient(currentColor,currentColor) 0 87%/100% .05em n
 em.ko>span{background-position:0 97%}
 .say em,.lead-story p em{font:inherit;letter-spacing:inherit}
 .say em>span,.lead-story p em>span{background-size:100% 1.5px;background-position:0 94%}
-.pic{position:relative;flex:1 1 0;min-height:0;margin:0 calc(var(--side)*-1);overflow:hidden;container-type:size;background:url(assets/paper/grain.webp) 0 0/360px}
+.pic{position:relative;flex:1 1 0;min-height:0;overflow:hidden;container-type:size;background:url(assets/paper/grain.webp) 0 0/360px,linear-gradient(rgba(253,249,242,.5),rgba(253,249,242,.5)),var(--tone,var(--paper))}
 .enter{position:absolute;inset:0;transform:translate3d(0,calc(var(--p,0)*46px),0)}
 .stage{--s:calc(max(100cqw,100cqh)*var(--zoom));position:absolute;width:var(--s);height:var(--s);left:calc(50cqw - var(--s)/2);top:calc((100cqh - var(--s))*var(--y))}
 .stage.free{--s:calc(min(100cqw,100cqh)*var(--size))}
@@ -68,7 +70,7 @@ em.ko>span{background-position:0 97%}
 .saved{color:var(--red)}
 
 /* the second page of an article */
-.deep{position:absolute;inset:0;padding:0 var(--side) 18px;display:flex;flex-direction:column;overflow-y:auto;background:var(--sheet);transform:translateX(102%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s .32s}
+.deep{position:absolute;inset:44px var(--edge) 46px;box-shadow:var(--shadow);padding:0 var(--side) 18px;display:flex;flex-direction:column;overflow-y:auto;background:var(--sheet);transform:translateX(112%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s .32s}
 .open .deep{transform:none;visibility:visible;transition-delay:0s}
 .top{position:relative;flex:none;margin:0 calc(var(--side)*-1) 24px;padding:0 var(--side) 6px;background:var(--deep)}
 .top::after{content:"";position:absolute;inset:auto 0 -30px;height:60px;background:url(assets/paper/fold.webp) -90px 0/700px 60px}
@@ -87,7 +89,7 @@ em.ko>span{background-position:0 97%}
 
 /* back page */
 .end{padding:0 var(--side) 8px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.end .pic{flex:0 1 38dvh;align-self:stretch;margin-top:3dvh}
+.end .pic{flex:0 1 38dvh;align-self:stretch;background:none;margin-top:3dvh}
 .end h2{font-size:40px;line-height:1.2;margin-top:auto}
 .end p{margin:12px 0 auto;text-wrap:balance;max-width:26em}
 .end footer{align-self:stretch;padding-top:4px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 20px;font-weight:700}
@@ -117,17 +119,16 @@ em.ko>span{background-position:0 97%}
 .dateline{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;height:40px;position:relative;font-size:14px;line-height:1;white-space:nowrap}
 .dateline span{font:400 15px/1 var(--type);padding-top:3px}.dateline .count{display:none}
 .today{display:inline-block;line-height:44px;font-weight:700;text-decoration:underline!important}
-.lead-story{display:block;position:relative;margin:0 calc(var(--side)*-1);background:var(--deep)}
+.lead-story{display:block;position:relative;background:var(--deep);box-shadow:var(--shadow)}
 .lead-story h2{font-size:32px;line-height:1.24;padding:16px var(--side) 18px}
-#page .lead-story h2{font-size:32px;margin:0}
-.lead-story .pic{height:min(78vw,380px);margin:0;background-color:var(--paper)}
+#page .lead-story h2{font-size:28px;margin:0}
+.lead-story .pic{height:min(66vw,340px)}
 .lead-story>div:last-child{position:relative;background:var(--sheet);padding:16px var(--side) 26px}
 .lead-story p{text-wrap:pretty}
 .front small{display:block;font-size:14px;line-height:1.4;color:var(--grey);margin-top:6px}
-.sections{position:relative;margin:0 calc(var(--side)*-1)}
+.sections{position:relative;box-shadow:var(--shadow);clip-path:inset(0 -40px -40px)}
 .sections section{position:relative;background:var(--tone)}
 .sections section:nth-child(2){--slip:-370px}.sections section:nth-child(3){--slip:-110px}.sections section:nth-child(4){--slip:-590px}.sections section:nth-child(5){--slip:-240px}
-.sections::after{inset:auto 0 -30px}
 .sections h3{font:700 16px/1 var(--body);letter-spacing:0}
 .sections h3{background:var(--deep)}
 .sections h3 a{padding:4px var(--side) 0;display:flex;align-items:center;justify-content:space-between;height:46px}
@@ -161,24 +162,25 @@ em.ko>span{background-position:0 97%}
 #reel,#page{margin-top:var(--nav)}
 .front .langs{display:none}.dateline .count{display:block;text-align:right}
 .front h1{font-size:76px;padding:0 0 14px}.dateline{font-size:16px}
-.lead-story{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;margin-top:16px}
-.lead-story .pic{grid-row:1/3;grid-column:1;height:clamp(320px,50vh,600px)}.lead-story h2{padding:26px var(--side) 26px 32px}.lead-story>div:last-child{padding:24px var(--side) 24px 32px}
+.lead-story{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;margin-top:10px}
+.lead-story .pic{grid-row:1/3;grid-column:1;height:auto;min-height:clamp(320px,50vh,600px)}.lead-story h2{padding:26px var(--side) 26px 32px}.lead-story>div:last-child{padding:24px var(--side) 24px 32px}
 #page .lead-story h2{font-size:clamp(34px,3.6vw,54px);line-height:1.18;margin:0}
 .lead-story p{font-size:19px;line-height:1.65}
 .sections{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.sections h3 a,.story{padding-left:24px;padding-right:24px}
 .story.first{display:block}.story img{width:100%;height:auto;aspect-ratio:3/2;margin-top:12px}
 .issue span,.issue .line{font-size:17px}
-.card{display:grid;grid-template:52px auto minmax(0,1fr) 56px/minmax(0,1fr) minmax(0,1fr);gap:0;padding-bottom:0}
-.kick,.acts{margin-right:44px}.kick{grid-area:1/1;height:52px;font-size:16px}
-.headline{grid-area:2/1;margin-right:0;padding:24px 44px 28px var(--side)}
-.text{grid-area:3/1;margin-right:0;padding:28px 44px 24px var(--side);overflow:clip;overflow-clip-margin:20px}
-.say{font-size:21px;line-height:1.58;max-width:33em}.by{font-size:20px;margin-top:10px}
-.acts{grid-area:4/1}
+.card{padding:0 40px}
+.sheet{display:grid;grid-template:auto minmax(0,1fr)/minmax(0,1fr) minmax(0,1fr)}
+.kick{height:52px;font-size:16px}
+.headline{grid-area:1/1;padding:26px 40px 26px 34px}
+.text{grid-area:2/1;padding:26px 40px 20px 34px;overflow:clip}.text::after{display:none}
+.say{font-size:20px;line-height:1.58;max-width:33em}.by{font-size:20px;margin-top:10px}
+.acts{height:60px}
 @media (min-height:840px){.text:not(.tight) .word{display:block;margin:28px 1px 0;max-width:30em}}
-.pic{grid-area:1/2/5/3;margin:0 calc(var(--side)*-1) 0 0}
-.card::before{content:"";position:absolute;z-index:2;inset:0 auto 0 calc(50% - 30px);width:60px;background:url(assets/paper/fold-v.webp) 0 0/60px 700px;pointer-events:none}
-.deep{left:50%;padding:0 var(--side) 28px 44px}.top{margin:0 calc(var(--side)*-1) 30px -44px;padding:0 var(--side) 12px 44px}.deep h3{font-size:28px}.facts p{font-size:18px;padding:0 0 22px}
-.end .pic{background:none;margin-right:calc(var(--side)*-1)}
+.pic{grid-area:1/2/3/3}
+.sheet::before{content:"";position:absolute;z-index:2;inset:0 auto 0 calc(50% - 30px);width:60px;background:url(assets/paper/fold-v.webp) 0 0/60px 700px;pointer-events:none}
+.deep{inset:52px 40px 60px 50%;padding:0 var(--side) 28px 44px}.top{margin:0 calc(var(--side)*-1) 30px -44px;padding:0 var(--side) 12px 44px}.deep h3{font-size:28px}.facts p{font-size:18px;padding:0 0 22px}
+
 .end h2{font-size:56px}
 #page{padding-top:28px}#page h2{font-size:40px}
 .clips{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:30px 26px}
@@ -197,7 +199,6 @@ em.ko>span{background-position:0 97%}
 #nav{background-color:inherit}
 /* a page turns darker as it folds away */
 .card>.shade-of-turn{position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(rgba(60,35,15,.24),rgba(60,35,15,.05));opacity:max(var(--p,0),calc(var(--p,0)*-1))}
-.card{box-shadow:inset 0 1px rgba(255,255,255,.5)}
 @media (min-width:900px){
 .sections section:nth-child(n)::after{content:"";position:absolute;z-index:2;inset:0 auto 0 -30px;width:60px;background:url(assets/paper/fold-v.webp) 0 var(--slip,0)/60px 700px;pointer-events:none}
 .sections section:first-child::after{display:none}
