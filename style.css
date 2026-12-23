@@ -15,7 +15,10 @@ h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em;text-wrap:ba
 /* four screens: a bar at the foot of a phone, one slim line at the head of a laptop */
 #nav{position:fixed;inset:auto 0 0;z-index:3;height:calc(var(--nav) + var(--low));padding:0 6px var(--low);display:flex;background:var(--paper);border-top:1px solid var(--ink)}
 #nav a{flex:1;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:700;line-height:1;color:var(--grey);text-decoration:none;white-space:nowrap}
-#nav a[aria-current]{color:var(--ink);text-decoration:underline 1.5px;text-underline-offset:6px}
+#nav a[aria-current]{color:var(--ink)}
+#nav svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7}
+#nav a[aria-current] .f{fill:currentColor}
+#nav a span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 #nav .logo,#nav .langs{display:none}
 .langs{display:flex;justify-content:flex-end;font-size:14px;font-weight:700}
 .langs button{height:44px;padding:0 6px;color:var(--grey);white-space:nowrap}.langs button:last-child{padding-right:0}
@@ -127,7 +130,7 @@ h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em;text-wrap:ba
 @media (min-width:900px){
 :root{--nav:56px;--side:40px;--low:0px}
 #nav{inset:0 0 auto;height:var(--nav);padding:0 var(--side);gap:28px;align-items:center;border-top:0;border-bottom:1px solid var(--ink)}
-#nav a{flex:none;height:44px;font-size:16px}
+#nav a{flex:none;height:44px;font-size:16px}#nav svg{display:none}#nav a span{position:static;width:auto;height:auto;overflow:visible;clip-path:none}#nav a[aria-current]{text-decoration:underline 1.5px;text-underline-offset:6px}
 #nav .logo{display:flex;font:italic 400 28px/1 "IM Fell English",Georgia,serif;color:var(--ink);margin-right:12px}
 #nav .langs{display:flex;margin-left:auto;font-size:16px}
 #reel,#page{margin-top:var(--nav)}
@@ -163,6 +166,6 @@ h2,h3{font-family:var(--head);font-weight:800;letter-spacing:-.02em;text-wrap:ba
 .facts p{font-size:17px;padding:14px 0}.facts p:last-child{border:0}
 }
 @media (min-width:900px) and (max-height:760px){.headline h2{font-size:clamp(30px,3.4vw,46px)}.headline{margin-bottom:14px}.lead .word{margin-top:16px;padding:11px 16px}.lead>p{font-size:17px;line-height:1.55}.facts p{font-size:16px;line-height:1.5;padding:11px 0}.card{padding-bottom:18px}}
-@media (max-width:350px){.headline h2{font-size:22px}.front h1{font-size:48px}#nav a{font-size:13px}.dateline{font-size:12px}}
+@media (max-width:350px){.headline h2{font-size:22px}.front h1{font-size:48px}.dateline{font-size:12px}}
 @media (prefers-reduced-motion:reduce){.deep{transition:none}.draw{animation:none}}
 @media print{body{overflow:visible}}

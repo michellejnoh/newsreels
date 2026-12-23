@@ -79,8 +79,14 @@ function parse() {
   return { view, date, cat: CATS.includes(h[1]) ? h[1] : 'all', n: /^\d+$/.test(h[1] || '') ? +h[1] : 0 };
 }
 const langs = () => el('div', { className: 'langs' }, ...[['en', 'EN'], ['ko', '한국어']].map(([k, n]) => choice(n, k === lang, () => { lang = k; store.set('lang', k); route(true); })));
+const ICONS = {
+  home: '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M4 10.8 12 4l8 6.8V20H4z"/><path class="k" d="M10 20v-5.5h4V20"/></svg>',
+  feed: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect class="f" x="4" y="7" width="16" height="10"/><path d="M7 3.5h10M7 20.5h10"/></svg>',
+  issues: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14.5"/><path class="f" d="M4 5.5h16V10H4z"/><path d="M8.5 3v4M15.5 3v4M8 13.5h2M14 13.5h2M8 16.7h2M14 16.7h2"/></svg>',
+  clips: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle class="f" cx="6" cy="6.5" r="2.7"/><circle class="f" cx="6" cy="17.5" r="2.7"/><path d="M8.3 8 20 17.5M8.3 16 20 6.5"/></svg>',
+};
 function nav() {
-  const on = now.date !== fresh ? 'issues' : now.view, item = (k, href, label) => { const a = el('a', { href, textContent: label }); if (k === on) a.setAttribute('aria-current', 'page'); return a; };
+  const on = now.date !== fresh ? 'issues' : now.view, item = (k, href, label) => { const a = el('a', { href, title: label, innerHTML: ICONS[k] + '<span>' + label + '</span>' }); if (k === on) a.setAttribute('aria-current', 'page'); return a; };
   $('nav').setAttribute('aria-label', t('nav'));
   $('nav').replaceChildren(el('a', { href: '#', className: 'logo', textContent: 'Newsreels' }), item('home', '#', t('home')), item('feed', '#feed', t('feed')), item('issues', '#issues', t('issues')), item('clips', '#clips', t('clips')), langs());
 }
