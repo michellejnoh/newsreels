@@ -1,5 +1,5 @@
 {
-  "설명": "출처를 더하거나 빼려면 이 파일만 고치면 됩니다. trust는 출처의 믿을 만한 정도(0~10), must는 제목이나 꼬리표에 있어야 하는 단어, all이 true인 출처는 그 확인을 건너뜁니다.",
+  "설명": "출처를 더하거나 빼려면 이 파일만 고치면 됩니다. trust는 출처의 믿을 만한 정도(0~10), must는 제목이나 꼬리표에 있어야 하는 단어, all이 true인 출처는 그 확인을 건너뜁니다. read가 false인 출처는 Claude가 본문을 읽을 수 없는 곳이라 화제성 계산에만 쓰고 오늘의 기사로 뽑지 않습니다.",
   "categories": {
     "linguistics": {
       "keywords": [
@@ -43,7 +43,8 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/science/language/rss",
-          "trust": 8
+          "trust": 8,
+          "read": false
         },
         {
           "name": "ScienceDaily",
@@ -91,11 +92,6 @@
           "trust": 9
         },
         {
-          "name": "Neuroscience News",
-          "url": "https://neurosciencenews.com/feed/",
-          "trust": 6
-        },
-        {
           "name": "ScienceDaily",
           "url": "https://www.sciencedaily.com/rss/all.xml",
           "trust": 7
@@ -113,7 +109,8 @@
         {
           "name": "BBC Culture",
           "url": "https://www.bbc.com/culture/feed.rss",
-          "trust": 8
+          "trust": 8,
+          "read": false
         },
         {
           "name": "Live Science",
@@ -123,7 +120,8 @@
         {
           "name": "Phys.org",
           "url": "https://phys.org/rss-feed/science-news/social-sciences/",
-          "trust": 7
+          "trust": 7,
+          "read": false
         }
       ],
       "must": [
@@ -144,11 +142,9 @@
         "speech",
         "sign language",
         "bsl",
-        "lexic",
         "syntax",
         "semantic",
-        "idiom",
-        "translat"
+        "idiom"
       ]
     },
     "music": {
@@ -178,19 +174,22 @@
           "name": "The Guardian",
           "url": "https://www.theguardian.com/music/hip-hop/rss",
           "trust": 8,
-          "all": true
+          "all": true,
+          "read": false
         },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/music/rss",
           "trust": 8,
-          "all": true
+          "all": true,
+          "read": false
         },
         {
           "name": "NPR Music",
           "url": "https://feeds.npr.org/1039/rss.xml",
           "trust": 9,
-          "all": true
+          "all": true,
+          "read": false
         },
         {
           "name": "Pitchfork",
@@ -228,15 +227,10 @@
           "all": true
         },
         {
-          "name": "Okayplayer",
-          "url": "https://www.okayplayer.com/feed",
-          "trust": 7,
-          "all": true
-        },
-        {
           "name": "BBC Culture",
           "url": "https://www.bbc.com/culture/feed.rss",
-          "trust": 8
+          "trust": 8,
+          "read": false
         }
       ],
       "must": [
@@ -291,32 +285,38 @@
         {
           "name": "BBC News",
           "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-          "trust": 9
+          "trust": 9,
+          "read": false
         },
         {
           "name": "NPR",
           "url": "https://feeds.npr.org/1004/rss.xml",
-          "trust": 9
+          "trust": 9,
+          "read": false
         },
         {
           "name": "NPR",
           "url": "https://feeds.npr.org/1014/rss.xml",
-          "trust": 9
+          "trust": 9,
+          "read": false
         },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/rss",
-          "trust": 8
+          "trust": 8,
+          "read": false
         },
         {
           "name": "The New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-          "trust": 9
+          "trust": 9,
+          "read": false
         },
         {
           "name": "The Wall Street Journal",
           "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-          "trust": 9
+          "trust": 9,
+          "read": false
         },
         {
           "name": "Al Jazeera",
@@ -326,7 +326,8 @@
         {
           "name": "DW",
           "url": "https://rss.dw.com/rdf/rss-en-world",
-          "trust": 8
+          "trust": 8,
+          "read": false
         },
         {
           "name": "France 24",
@@ -346,7 +347,33 @@
         {
           "name": "Politico Europe",
           "url": "https://www.politico.eu/feed/",
+          "trust": 7,
+          "read": false
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/feeds/rss/headlines",
+          "trust": 9
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/latest/rss/world",
+          "trust": 8
+        },
+        {
+          "name": "ABC News Australia",
+          "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+          "trust": 9
+        },
+        {
+          "name": "Sky News",
+          "url": "https://feeds.skynews.com/feeds/rss/world.xml",
           "trust": 7
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/feed/",
+          "trust": 8
         }
       ],
       "must": [
@@ -423,7 +450,8 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/science/mathematics/rss",
-          "trust": 8
+          "trust": 8,
+          "read": false
         },
         {
           "name": "What's New (Terence Tao)",
@@ -503,7 +531,8 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/books/rss",
-          "trust": 8
+          "trust": 8,
+          "read": false
         },
         {
           "name": "Public Domain Review",
@@ -529,12 +558,14 @@
         {
           "name": "The New York Times",
           "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
-          "trust": 9
+          "trust": 9,
+          "read": false
         },
         {
           "name": "NPR",
           "url": "https://feeds.npr.org/1032/rss.xml",
-          "trust": 9
+          "trust": 9,
+          "read": false
         }
       ],
       "must": [

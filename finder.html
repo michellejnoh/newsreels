@@ -41,7 +41,7 @@ function why(a) {
   if (a.wiki) w.push(`위키백과에서 많이 찾는 이름: ${a.wiki[1]}`);
   if (a.hn > 20) w.push(`Hacker News ${a.hn}점`);
   if (a.masto) w.push('Mastodon에서 공유되는 중');
-  w.push(a.opened ? `약 ${Math.round(a.words / 100) * 100 || a.words}단어` : '본문이 막혀 있어 고르지 않음');
+  w.push(a.read === false ? '화제 확인용 출처' : a.opened ? `약 ${Math.round(a.words / 100) * 100 || a.words}단어` : '본문이 막혀 있어 고르지 않음');
   return w.join(', ');
 }
 let data, cat = 'all';

@@ -26,7 +26,7 @@ AGENT = "NewsreelsFinder/1.0 (+https://github.com/michellejnoh/newsreels)"
 KST = dt.timezone(dt.timedelta(hours=9))
 NOW = dt.datetime.now(dt.timezone.utc)
 MAX_BYTES = 6_000_000
-PER_CATEGORY, PICKS, OPENED = 8, 2, 14
+PER_CATEGORY, PICKS, OPENED = 8, 2, 20
 
 # Gossip, crime and deaths are kept out everywhere but the news category, where they can be the news.
 GRIM = re.compile(r"\b(dies|dead at|death of|obituary|murder|arrest(ed)?|lawsuit|sues|suing|charged with|shooting|shot|killed|stabb\w+)\b", re.I)
@@ -145,7 +145,7 @@ def collect(cfg, seen, log):
                 rows[f["link"]] = {"title": f["title"], "url": f["link"], "source": s["name"], "trust": s["trust"], "age": max(age, 0),
                                    "date": f["date"].astimezone(KST).date().isoformat(), "blurb": f["text"].strip(), "tags": f["tags"],
                                    "fit": min(hits(head + " " + f["text"][:600], c["keywords"]), 4), "words": len(f["text"].split()),
-                                   "evidence": 0, "opened": False}
+                                   "evidence": 0, "opened": False, "read": s.get("read", True)}
         rows = list(rows.values())
         for a in rows:  # how many of our own outlets are on the same story right now
             a["near"] = len({b["source"] for b in rows if b is a or near_story(a, b)})
@@ -271,12 +271,16 @@ def choose(rows):
     for a in sorted(rows, key=lambda r: -r["score"]):
         if not any(same_story(a, b) for b in kept) and sum(b["source"] == a["source"] for b in kept) < 3:
             kept.append(a)
-        if len(kept) == PER_CATEGORY:
-            break
+    top = kept[:PER_CATEGORY]
+    spare = [a for a in kept[PER_CATEGORY:] if a.get("read", True)]
+    while spare and sum(a.get("read", True) for a in top) < 4:
+        top.remove(next(a for a in reversed(top) if not a.get("read", True)))
+        top.append(spare.pop(0))
+    kept = sorted(top, key=lambda r: -r["score"])
     names, first = set(), None
     for a in kept:
         # a pick must be open to read: a summary is written from the article, never from its headline
-        a["pick"] = len(names) < PICKS and a["source"] not in names and a["opened"] and a["words"] >= 300 \
+        a["pick"] = len(names) < PICKS and a["source"] not in names and a.get("read", True) and a["opened"] and a["words"] >= 300 \
             and not (first and same_topic(a, first))
         if a["pick"]:
             names.add(a["source"])
@@ -304,7 +308,9 @@ def main():
         rows = sorted(rows, key=lambda r: -r["score"])
         short, per = [], {}
         for a in rows:
-            if per.get(a["source"], 0) < 5 and len(short) < OPENED:
+            # half of the places are for sources that can be summarised
+            room = sum(b["read"] == a["read"] for b in short) < OPENED // 2 or len(short) >= OPENED
+            if per.get(a["source"], 0) < 4 and room and len(short) < OPENED:
                 short.append(a)
                 per[a["source"]] = per.get(a["source"], 0) + 1
         with cf.ThreadPoolExecutor(6) as ex:
@@ -318,7 +324,7 @@ def main():
         result[cat] = choose(short)
         taken |= {a["url"] for a in result[cat]}
     log["signals"]["hacker_news"] = f"{hn_bad} failed"
-    keep = ("title", "url", "source", "date", "score", "quality", "heat", "words", "opened", "hn", "hn_comments", "near", "wiki", "masto", "parts", "pick")
+    keep = ("title", "url", "source", "date", "score", "quality", "heat", "words", "opened", "read", "hn", "hn_comments", "near", "wiki", "masto", "parts", "pick")
     out = {"date": today.isoformat(), "made": NOW.isoformat(timespec="seconds"),
            "categories": {c: [{k: a[k] for k in keep if k in a} for a in result[c]] for c in cfg}}
     if not any(out["categories"].values()):
