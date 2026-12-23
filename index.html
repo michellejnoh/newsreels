@@ -12,22 +12,16 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IM+Fell+English:ital@1&family=Nanum+Myeongjo:wght@800&family=Nanum+Pen+Script&family=Special+Elite&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
 <filter id="ink" x="-2%" y="-5%" width="104%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.7"/></filter>
 <filter id="wax" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="2" seed="8" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="4" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 4.6" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
 </defs></svg>
-<header id="top">
-  <div id="left"></div>
-  <h1><button type="button" id="home">Newsreels</button></h1>
-  <div id="right"></div>
-  <div id="dateline"><span id="no"></span><button type="button" id="date"></button><span id="pos"></span></div>
-  <nav id="tabs"></nav>
-</header>
-<main id="reel" tabindex="-1"><p class="note" id="note">Loading today’s paper.</p></main>
-<section id="page" hidden></section>
-<script src="app.js"></script>
+<nav id="nav"></nav>
+<main id="page"><p class="note" id="note">Loading today’s paper.</p></main>
+<main id="reel" tabindex="-1" hidden></main>
+<script src="app.js?v=4"></script>
 </body>
 </html>
