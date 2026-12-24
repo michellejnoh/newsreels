@@ -118,7 +118,7 @@ function card(a, n, all) {
   const mark = (draw) => { const on = isSaved(a); save.textContent = t(on ? 'saved' : 'save'); save.className = on ? 'saved' : ''; save.setAttribute('aria-pressed', on); if (on && draw) tearOut(c); else { stopTear(); outline(c); } };
   mark(false);
   const deep = el('div', { className: 'deep', inert: true });
-  const move = (on) => { stopTear(); c.classList.toggle('open', on); deep.inert = !on; (on ? deep.querySelector('.back') : more).focus({ preventScroll: true }); };
+  const move = (on, pulled) => { stopTear(); if (!pulled) { c.classList.remove('pulled'); c.style.removeProperty('--settle'); } c.style.setProperty('--pull', on ? 1 : 0); c.classList.toggle('open', on); deep.inert = !on; if (!pulled) (on ? deep.querySelector('.back') : more).focus({ preventScroll: true }); };
   const more = el('button', { type: 'button', className: 'more-btn', onclick: () => move(true) }, t('deeper'), arrow());
   deep.append(el('div', { className: 'top' }, el('button', { type: 'button', className: 'back', onclick: () => move(false) }, arrow(true), t('back')), el('h3', {}, ...title(a))),
     el('div', { className: 'facts' }, ...a[lang].facts.map((f) => el('p', { textContent: f }))), wordCard(a), el('a', { className: 'go', href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('read') }));
@@ -127,9 +127,35 @@ function card(a, n, all) {
     el('div', { className: 'sheet' }, el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title })), el('div', { className: 'text' }, el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame),
     el('div', { className: 'acts' }, more, save, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('orig') })), deep);
   // a sideways swipe opens and closes the second page; two quick taps clip the story
-  let x, y, last = 0;
-  c.addEventListener('touchstart', (e) => { [x, y] = e.touches.length === 1 ? [e.touches[0].clientX, e.touches[0].clientY] : []; }, { passive: true });
-  c.addEventListener('touchend', (e) => { if (x == null) return; const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.6 && x > 24) move(dx < 0); }, { passive: true });
+  let last = 0, drag = null;
+  const pull = (v) => c.style.setProperty('--pull', v.toFixed(4));
+  // the second page stays under the finger: it follows every move and settles from where you let go
+  c.addEventListener('touchstart', (e) => {
+    drag = null; if (e.touches.length !== 1) return;
+    const { clientX: x, clientY: y } = e.touches[0];
+    if (x > 20) drag = { x, y, from: c.classList.contains('open') ? 1 : 0, on: false, v: 0, at: x, time: e.timeStamp };
+  }, { passive: true });
+  c.addEventListener('touchmove', (e) => {
+    if (!drag) return;
+    if (e.touches.length !== 1) return settle(drag.from === 1);
+    const { clientX: x, clientY: y } = e.touches[0], dx = x - drag.x, dy = y - drag.y;
+    if (!drag.on) {
+      if (Math.abs(dx) < 7 && Math.abs(dy) < 7) return;
+      if (Math.abs(dx) < Math.abs(dy) * 1.15 || (drag.from ? dx < 0 : dx > 0)) { drag = null; return; }
+      drag.on = true; drag.x = x; drag.wide = deep.offsetWidth || innerWidth; stopTear(); pull(drag.from); c.classList.add('drag', 'pulled');
+    }
+    if (e.cancelable) e.preventDefault();
+    const gap = e.timeStamp - drag.time; if (gap > 0) { drag.v = drag.v * .4 + (x - drag.at) / gap * .6; drag.at = x; drag.time = e.timeStamp; }
+    drag.now = Math.max(0, Math.min(1, drag.from - (x - drag.x) / drag.wide)); pull(drag.now);
+  }, { passive: false });
+  const settle = (on) => {
+    const d = drag; drag = null; if (!d?.on) return;
+    const left = Math.abs((on ? 1 : 0) - d.now) * d.wide; // a quick flick lands quickly
+    c.style.setProperty('--settle', Math.round(Math.max(130, Math.min(340, left / Math.max(.9, Math.abs(d.v)) * 1.5))) + 'ms');
+    c.offsetWidth; c.classList.remove('drag'); pull(on ? 1 : 0); move(on, true);
+  };
+  c.addEventListener('touchend', (e) => { if (!drag?.on) { drag = null; return; } if (e.timeStamp - drag.time > 90) drag.v = 0; settle(Math.abs(drag.v) > .3 ? drag.v < 0 : drag.now > .42); }, { passive: true });
+  c.addEventListener('touchcancel', () => settle(drag?.from === 1), { passive: true });
   c.addEventListener('click', (e) => { if (e.target.closest('a,button,.deep')) return; if (e.timeStamp - last < 420) { last = 0; if (isSaved(a)) tearOut(c); else { toggle(a); mark(true); } } else last = e.timeStamp; });
   return c;
 }
@@ -343,7 +369,7 @@ function paint(tone) { for (const e of [document.documentElement, document.body,
 let hinted = store.get('swiped', false);
 function hint() {
   if (hinted || calm() || innerWidth >= 900) return;
-  setTimeout(() => { if (hinted || now.view !== 'feed' || $('reel').scrollTop > 5) return; $('reel').animate([{ transform: 'none' }, { transform: 'translateY(-34px)' }, { transform: 'none' }, { transform: 'translateY(-16px)' }, { transform: 'none' }], { duration: 1300, easing: 'ease-in-out' }); }, 3200);
+  setTimeout(() => { if (hinted || now.view !== 'feed' || $('reel').scrollTop > 5 || document.querySelector('.drag,.open')) return; $('reel').animate([{ transform: 'none' }, { transform: 'translateY(-34px)' }, { transform: 'none' }, { transform: 'translateY(-16px)' }, { transform: 'none' }], { duration: 1300, easing: 'ease-in-out' }); }, 3200);
 }
 // pages: each row rises as it comes into view
 const rise = new IntersectionObserver((es) => es.filter((e) => e.isIntersecting).forEach((e, i) => { rise.unobserve(e.target); e.target.style.setProperty('--i', i); e.target.classList.add('in'); }), { rootMargin: '0px 0px -5% 0px' });

@@ -77,8 +77,14 @@ em.ko>span{background-position:0 97%}
 .saved{color:var(--red)}
 
 /* the second page of an article */
-.deep{position:absolute;inset:0;padding:0 var(--edge) 18px;display:flex;flex-direction:column;overflow-y:auto;background:url(assets/paper/grain.webp) 0 0/360px,var(--tone);transform:translateX(102%);visibility:hidden;transition:transform .32s cubic-bezier(.2,.7,.2,1),visibility 0s .32s}
+.deep{position:absolute;inset:0;padding:0 var(--edge) 18px;display:flex;flex-direction:column;overflow-y:auto;background:url(assets/paper/grain.webp) 0 0/360px,var(--tone);transform:translateX(104%);visibility:hidden;transition:transform var(--settle,.38s) cubic-bezier(.2,.7,.2,1),visibility 0s var(--settle,.38s)}
 .open .deep{transform:none;visibility:visible;transition-delay:0s}
+/* the edge of the page casts a shadow, and the page below gives way a little */
+.deep{box-shadow:0 0 0 rgba(50,28,10,0)}.open .deep,.drag .deep{box-shadow:-2px 0 3px rgba(50,28,10,.16),-14px 0 28px rgba(50,28,10,.2)}
+.card>:not(.deep){transition:transform var(--settle,.38s) cubic-bezier(.2,.7,.2,1)}
+.drag .deep{transform:translateX(calc((1 - var(--pull,0))*104%));visibility:visible;will-change:transform}
+.drag.card>*{transition:none}
+@media (max-width:899px){.drag.card>:not(.deep),.open.card>:not(.deep){transform:translateX(calc(var(--pull,0)*-24%))}}
 .top{flex:none}
 .back{flex:none;height:48px;align-self:flex-start;display:flex;align-items:center;gap:6px;font-weight:700}
 .deep h3{font-size:21px;line-height:1.35;margin:2px 0 14px}
@@ -198,7 +204,7 @@ em.ko>span{background-position:0 97%}
 @media (max-width:350px){.front h1{font-size:48px}.dateline{font-size:12px}}
 
 /* paper */
-:root{--scrap:polygon(0 3%,9% 1%,22% 3%,37% 0,52% 2%,68% .5%,83% 3%,100% 1%,99.300% 22%,100% 45%,99.100% 71%,99.800% 98%,86% 99%,71% 97%,55% 100%,38% 98%,21% 99.500%,8% 97.500%,.4% 99%,1% 74%,0 49%,.8% 25%)}.card{touch-action:manipulation;background:url(assets/paper/grain.webp) 0 0/360px}
+:root{--scrap:polygon(0 3%,9% 1%,22% 3%,37% 0,52% 2%,68% .5%,83% 3%,100% 1%,99.300% 22%,100% 45%,99.100% 71%,99.800% 98%,86% 99%,71% 97%,55% 100%,38% 98%,21% 99.500%,8% 97.500%,.4% 99%,1% 74%,0 49%,.8% 25%)}.card{touch-action:pan-y pinch-zoom;background:url(assets/paper/grain.webp) 0 0/360px}
 .end .pic{background:none}
 .headline h2,.lead-story h2{position:relative}
 #nav{background-color:inherit}
@@ -244,7 +250,7 @@ em.ko>span{background-position:0 97%}
 .acts button:active,.acts a:active,#nav a:active svg{transform:scale(.88)}.acts button,.acts a,#nav svg{transition:transform .25s var(--go)}
 #nav a[aria-current] svg{animation:tab .45s var(--go)}
 .more-btn svg{animation:nudge 1.8s ease-in-out infinite}
-.open .facts p,.open .word,.open .deep h3{animation:up .7s var(--go) both .12s}.open .facts p:nth-child(2){animation-delay:.2s}.open .facts p:nth-child(3){animation-delay:.28s}.open .word{animation-delay:.38s}
+.open:not(.pulled) .facts p,.open:not(.pulled) .deep .word,.open:not(.pulled) .deep h3{animation:up .7s var(--go) both .12s}.open .facts p:nth-child(2){animation-delay:.2s}.open .facts p:nth-child(3){animation-delay:.28s}.open .word{animation-delay:.38s}
 /* pages */
 .front h1 span{display:inline-block;animation:stamp .5s var(--go) both calc(var(--i)*45ms)}
 .front .dateline{animation:rule .8s var(--go) both .3s}
@@ -276,5 +282,5 @@ em.ko>span{background-position:0 97%}
 @keyframes up{from{opacity:0;transform:translateY(26px)}}
 @keyframes stamp{from{opacity:0;transform:translateY(-34%) rotate(-12deg) scale(1.3)}}
 @keyframes rule{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
-@media (prefers-reduced-motion:reduce){.deep{transition:none}.enter{transform:none}}
+@media (prefers-reduced-motion:reduce){.deep,.card>:not(.deep){transition:none}.enter{transform:none}}
 @media print{body{overflow:visible}}
