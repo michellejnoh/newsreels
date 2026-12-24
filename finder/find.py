@@ -288,7 +288,8 @@ def main():
     today = NOW.astimezone(KST).date()
     seen = set()  # nothing shown on the site in the last 45 days comes back
     for p in (ROOT / "editions").glob("20??-??-??*.json"):
-        if p.stem != today.isoformat() and (today - dt.date.fromisoformat(p.stem)).days <= 45:
+        day = p.stem[:10]  # the sets behind the + button are called 2026-12-24.2
+        if day != today.isoformat() and (today - dt.date.fromisoformat(day)).days <= 45:
             seen |= {i["url"] for i in json.loads(p.read_text("utf-8"))["items"]}
     log = {"feeds": [], "found": {}, "signals": {}}
     found = collect(cfg, seen, log)

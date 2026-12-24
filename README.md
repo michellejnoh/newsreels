@@ -9,6 +9,9 @@
 1. 새벽 4시 43분쯤 GitHub가 새 기사를 모아 점수를 매긴다 (`finder/find.py`, 결과는 `data/latest.json`).
 2. 아침에 Claude 예약 작업이 그중 열 편을 읽고 영어와 한국어로 요약해 올린다 (`GUIDE.md`, 결과는 `editions/`).
 
+## + 버튼
+버튼을 누르면 `relay/`의 작은 중계소가 암호를 확인하고 Claude 작업을 시작시킨다. 중계소는 Cloudflare에 따로 올리며, Claude 열쇠와 암호는 그곳에만 저장된다. 이 저장소에는 절대 적지 않는다. 새 기사가 올라오면 사이트가 알아서 붙인다.
+
 ## 바꾸고 싶을 때
 - 출처: `finder/sources.json`
 - 요약 방식: `GUIDE.md`
