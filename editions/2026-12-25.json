@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-25",
+ "items": [
+  {
+   "cat": "society",
+   "source": "Associated Press / WMUR",
+   "date": "2026-12-24",
+   "url": "https://www.wmur.com/article/us-china-tariff-truce-extended-until-2027/74785538",
+   "pic": "hourglass",
+   "word": "tariff",
+   "ipa": "/ˈtærɪf/",
+   "en": {
+    "title": "US and China add six months to their trade truce",
+    "body": "The pause in their tariff fight was due to end on January 10. It now runs to July 10, 2027. Washington announced it first, and Beijing confirmed it a day later.",
+    "facts": [
+     "In early 2025, US tariffs on Chinese goods climbed as high as 145 percent. Trump and Xi agreed on a one-year truce in Busan, South Korea, late that year.",
+     "US officials say the extension avoids harm to the economy. China’s commerce ministry says the two sides will keep up constructive communication.",
+     "Congress passed a bill this week to limit China’s access to advanced chips. Trump has not said if he will sign it, and Beijing has warned of possible countermeasures."
+    ],
+    "def": "A tax on goods brought in from another country.",
+    "em": "six months",
+    "line": "now runs to July 10, 2027"
+   },
+   "ko": {
+    "title": "미국과 중국, 무역 휴전 여섯 달 연장",
+    "body": "1월 10일에 끝날 예정이던 관세 휴전이 2027년 7월 10일까지 이어진다. 미국이 먼저 발표했고, 중국은 하루 뒤 확인했다.",
+    "facts": [
+     "2025년 초 미국이 중국산 물건에 매긴 관세는 한때 145%까지 올랐다. 두 정상은 그해 말 부산에서 만나 1년 휴전에 합의했다.",
+     "미국 정부는 경제에 불필요한 혼란을 막는 조치라고 했고, 중국 상무부는 건설적인 소통을 이어 가겠다고 했다.",
+     "미국 의회는 이번 주 중국의 첨단 칩 확보를 제한하는 법안을 통과시켰다. 트럼프는 서명 여부를 밝히지 않았고, 중국은 맞대응을 경고했다."
+    ],
+    "def": "다른 나라에서 들여오는 물건에 매기는 세금.",
+    "em": "여섯 달 연장",
+    "line": "2027년 7월 10일까지"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "OfficeChai",
+   "date": "2026-12-15",
+   "url": "https://officechai.com/ai/what-is-beals-conjecture-the-1-million-math-problem-openai-has-just-solved/",
+   "pic": "dice",
+   "word": "counterexample",
+   "ipa": "/ˈkaʊntərɪɡˌzæmpəl/",
+   "en": {
+    "title": "A banker’s million-dollar puzzle may be solved",
+    "body": "OpenAI says its AI has proved Beal’s conjecture, posed in 1993 by Andrew Beal, a Dallas banker. It is about adding two powers to make a third.",
+    "facts": [
+     "Take whole numbers with powers of 3 or more, like 7⁶ + 7⁷ = 98³. The claim is that all three bases must share a prime factor. Here it is 7.",
+     "With squares it fails: 3² + 4² = 5², and 3, 4 and 5 share nothing. Fermat’s Last Theorem, proved in 1994, is a special case of Beal’s idea.",
+     "The 45-page paper has a computer-checked version but no peer review yet. OpenAI itself warns of possible errors, and the prize needs a reviewed publication."
+    ],
+    "def": "A case that shows a general claim is false.",
+    "em": "million-dollar puzzle",
+    "line": "adding two powers to make a third"
+   },
+   "ko": {
+    "title": "은행가가 낸 100만 달러 수학 문제, 풀렸을까",
+    "body": "OpenAI가 AI로 빌 추측을 증명했다고 밝혔다. 댈러스의 은행가 앤드루 빌이 1993년에 낸, 거듭제곱 둘을 더해 또 다른 거듭제곱을 만드는 문제다.",
+    "facts": [
+     "7⁶ + 7⁷ = 98³처럼 지수가 모두 3 이상이면, 밑이 되는 세 수는 반드시 같은 소수로 나누어진다는 추측이다. 여기서는 7이다.",
+     "제곱에서는 성립하지 않는다. 3² + 4² = 5²에서 3, 4, 5는 공통인 소수가 없다. 1994년에 증명된 페르마의 마지막 정리는 이 추측의 한 경우다.",
+     "45쪽 논문을 컴퓨터로 검사한 증명도 나왔지만 동료 심사는 아직이다. OpenAI도 오류가 있을 수 있다고 알렸다. 상금은 심사를 거쳐야 받는다."
+    ],
+    "def": "어떤 주장이 틀렸음을 보여 주는 예.",
+    "em": "100만 달러",
+    "line": "거듭제곱 둘을 더해"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Texas A&M University",
+   "date": "2026-12-23",
+   "url": "https://stories.tamu.edu/news/2026/12/23/the-hidden-language-barrier-of-math-word-problems/",
+   "pic": "stack",
+   "word": "ambiguous",
+   "ipa": "/æmˈbɪɡjuəs/",
+   "en": {
+    "title": "When a math problem is really a language problem",
+    "body": "Three packs of pencils, each with 24 pencils of red, blue and green, are shared by six students. Is that 24 in all, or 24 of each color? The words do not say.",
+    "facts": [
+     "If a pack holds 24, each student gets 12 pencils. If it holds 24 of each color, each student gets 36. Clearer wording would not make the math any easier.",
+     "Michelle Kwok’s team at Texas A&M studied 56 two-step problems written by future teachers. Vague settings, missing links and loose wording can add extra hurdles.",
+     "The study looked at how problems are written. The university’s report does not show that clearer wording raises students’ scores."
+    ],
+    "def": "Having more than one possible meaning.",
+    "em": "language problem",
+    "line": "24 in all, or 24 of each color"
+   },
+   "ko": {
+    "title": "수학 문제가 사실은 언어 문제일 때",
+    "body": "빨강, 파랑, 초록 연필이 24자루씩 든 세 묶음을 여섯 명이 나눈다. 한 묶음이 24자루일까, 색깔마다 24자루일까? 문장만으로는 알 수 없다.",
+    "facts": [
+     "한 묶음이 24자루면 한 명이 12자루, 색깔마다 24자루면 36자루를 받는다. 문장을 분명하게 고쳐도 수학이 쉬워지지는 않는다.",
+     "텍사스 A&M 대학의 미셸 콱 연구팀은 예비 교사들이 만든 두 단계 문제 56개를 살폈다. 흐릿한 상황과 부정확한 낱말이 걸림돌이 될 수 있다.",
+     "문제가 어떻게 쓰였는지를 본 연구다. 분명한 문장이 학생의 점수를 올린다는 결과는 대학의 발표에 나오지 않는다."
+    ],
+    "def": "뜻이 둘 이상으로 읽힐 수 있는.",
+    "em": "언어 문제",
+    "line": "색깔마다 24자루"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "Duke University",
+   "date": "2026-12-21",
+   "url": "https://cspd.law.duke.edu/publicdomainday/2027",
+   "pic": "columns",
+   "word": "copyright",
+   "ipa": "/ˈkɑːpiraɪt/",
+   "en": {
+    "title": "‘As Time Goes By’ is about to belong to everyone",
+    "body": "On January 1, songs published in 1931 lose their copyright in the United States. Anyone there may play, change or record them without asking.",
+    "facts": [
+     "The list includes Mood Indigo, All of Me and Minnie the Moocher. Books and films from 1931 join them, among them Dracula and Frankenstein.",
+     "Only the music and words become free. Later recordings, such as Frank Sinatra’s, stay protected. The recordings being freed are from 1926.",
+     "This is US law. Many other places, including the EU, protect a song for 70 years after its writer’s death, so the same tune may not be free there."
+    ],
+    "def": "The legal right to control who may copy a work.",
+    "em": "belong to everyone",
+    "line": "lose their copyright"
+   },
+   "ko": {
+    "title": "‘As Time Goes By’, 곧 모두의 노래가 된다",
+    "body": "1931년에 발표된 노래들의 저작권이 1월 1일 미국에서 끝난다. 미국에서는 누구나 허락 없이 연주하고 바꾸고 녹음할 수 있다.",
+    "facts": [
+     "‘무드 인디고’, ‘올 오브 미’, ‘미니 더 무처’도 들어 있다. ‘드라큘라’와 ‘프랑켄슈타인’ 등 1931년의 영화와 책도 함께 풀린다.",
+     "자유로워지는 것은 곡과 가사뿐이다. 프랭크 시나트라 같은 가수의 녹음은 계속 보호된다. 이번에 풀리는 녹음은 1926년 것이다.",
+     "미국 법에 따른 이야기다. 유럽연합을 비롯한 많은 곳은 작가가 죽은 뒤 70년까지 보호하므로, 같은 노래도 자유롭지 않을 수 있다."
+    ],
+    "def": "작품을 베끼거나 쓰는 일을 정할 수 있는 법적 권리.",
+    "em": "모두의 노래",
+    "line": "저작권이 1월 1일 미국에서 끝난다"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Literary Hub",
+   "date": "2026-12-23",
+   "url": "https://lithub.com/what-nathaniel-hawthornes-notebooks-reveal-about-his-creative-process/",
+   "pic": "candle",
+   "word": "posthumous",
+   "ipa": "/ˈpɑːstʃəməs/",
+   "en": {
+    "title": "The strange little ideas in Hawthorne’s notebooks",
+    "body": "The author of The Scarlet Letter filled notebooks with odd story seeds. Scholar Robert S. Levine says these scraps can be read as tiny works of art.",
+    "facts": [
+     "One entry imagines a man who grows younger instead of older. F. Scott Fitzgerald published a story on that idea in 1922. Hawthorne never developed his.",
+     "In 1949, Jorge Luis Borges said Hawthorne pointed the way to Kafka. Levine agrees, and sees a more daring writer than the stern moralist many know.",
+     "His widow, Sophia, copied out the notebooks for print after he died in 1864. Critics fault her for cutting lines on drinking; Levine calls her work heroic."
+    ],
+    "def": "Happening or published after a person’s death.",
+    "em": "strange little ideas",
+    "line": "tiny works of art"
+   },
+   "ko": {
+    "title": "호손의 공책에 적힌 이상한 생각들",
+    "body": "‘주홍 글씨’의 작가 호손은 공책에 기묘한 이야기 씨앗을 적어 두었다. 학자 로버트 S. 러빈은 이 조각글을 작은 예술 작품으로 읽을 수 있다고 말한다.",
+    "facts": [
+     "점점 젊어지는 남자를 떠올린 메모도 있다. 피츠제럴드는 1922년에 그런 이야기를 발표했지만, 호손은 메모를 더 키우지 않았다.",
+     "보르헤스는 1949년에 호손이 카프카를 앞서 보여 주었다고 했다. 러빈도 호손을 엄격한 도덕가보다 훨씬 실험적인 작가로 본다.",
+     "1864년 호손이 죽은 뒤 아내 소피아가 공책을 옮겨 적어 펴냈다. 술 이야기 등을 뺐다는 비판이 있지만, 러빈은 영웅적인 일이라고 평가한다."
+    ],
+    "def": "사람이 죽은 뒤에 일어나거나 출판된.",
+    "em": "이상한 생각들",
+    "line": "작은 예술 작품"
+   }
+  },
+  {
+   "cat": "society",
+   "source": "Financial News",
+   "date": "2026-12-24",
+   "url": "https://en.fnnews.com/news/202612241552017661",
+   "pic": "scale",
+   "word": "filibuster",
+   "ipa": "/ˈfɪləbʌstər/",
+   "en": {
+    "title": "Korea’s parliament is stuck over its chief justice",
+    "body": "Lawmakers voted on December 10 to impeach Chief Justice Cho Hee-dae. The dispute has now stalled other bills a week before the year ends.",
+    "facts": [
+     "The Democratic Party called the vote a grave decision. A scholar it invited says Cho failed in his duties during martial law; his side reportedly says it had a statement opposing it.",
+     "The People Power Party stayed out of the vote, calling it an impeachment of the Constitution. It wants the motion withdrawn and is boycotting the year-end schedule.",
+     "Eight laws that expire this year need extending. Both parties agree on the need, but the report says filibusters could make passing them all in time nearly impossible."
+    ],
+    "def": "A very long speech used to delay a vote.",
+    "em": "chief justice",
+    "line": "stalled other bills"
+   },
+   "ko": {
+    "title": "대법원장 탄핵을 두고 멈춰 선 국회",
+    "body": "국회는 12월 10일 조희대 대법원장 탄핵소추안을 통과시켰다. 이를 둘러싼 대립으로 한 해를 일주일 남기고 다른 법안 처리가 멈췄다.",
+    "facts": [
+     "민주당은 무거운 결단이라고 했다. 민주당이 부른 학자는 조 대법원장이 계엄 때 책무를 다하지 않았다고 했고, 조 대법원장 측은 반대 입장문을 준비했었다고 한다.",
+     "국민의힘은 헌법에 대한 탄핵이라며 표결에 불참했다. 소추안을 거두라고 요구하며 연말 국회 일정을 거부하고 있다.",
+     "올해로 효력이 끝나는 법 여덟 건을 연장해야 한다. 양당 모두 필요하다고 보지만, 필리버스터가 이어지면 연내 처리는 어렵다고 기사는 전한다."
+    ],
+    "def": "표결을 늦추려고 아주 길게 하는 연설.",
+    "em": "대법원장 탄핵",
+    "line": "다른 법안 처리가 멈췄다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Monash University",
+   "date": "2026-10-21",
+   "url": "https://www.monash.edu/science/news-events/news/2026/a-single-edge-can-tie-any-knot,-mathematicians-find",
+   "pic": "torus",
+   "word": "tetrahedron",
+   "ipa": "/ˌtɛtrəˈhiːdrən/",
+   "en": {
+    "title": "One edge is enough to tie any knot",
+    "body": "Mathematicians often build space from pyramid-shaped blocks. A team in Australia shows the blocks can be glued so that a single edge forms any knot you choose.",
+    "facts": [
+     "Take any knot, however tangled. The team’s recipe starts from a drawing of it and builds a space around it, with the knot running along one edge.",
+     "You might expect to need a long chain of edges. Jonathan Spreer of the University of Sydney says one is enough if space is cut up the right way.",
+     "The work may help computers tell apart different ways of cutting up space. The university’s report does not say how many blocks a knot needs."
+    ],
+    "def": "A solid shape with four triangle faces.",
+    "em": "any knot",
+    "line": "a single edge forms any knot"
+   },
+   "ko": {
+    "title": "모서리 하나로 어떤 매듭이든 만든다",
+    "body": "수학자들은 삼각뿔 블록을 이어 붙여 공간을 나타내곤 한다. 호주 연구팀은 블록을 잘 붙이면 모서리 하나가 원하는 매듭이 된다는 것을 보였다.",
+    "facts": [
+     "아무리 엉킨 매듭이라도 된다. 매듭 그림에서 출발해, 그 매듭이 모서리 하나를 따라 지나가는 공간을 만드는 방법을 내놓았다.",
+     "모서리를 길게 이어야 할 것 같지만, 시드니 대학의 조너선 스프리어는 알맞게 배치하면 하나로 충분하다고 말한다.",
+     "공간을 나누는 여러 방법을 컴퓨터로 구별하는 데 도움이 될 수 있다. 블록이 몇 개나 필요한지는 대학의 발표에 나오지 않는다."
+    ],
+    "def": "삼각형 면 네 개로 이루어진 입체.",
+    "em": "어떤 매듭",
+    "line": "모서리 하나가 원하는 매듭이 된다"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "University of Osaka / EurekAlert",
+   "date": "2026-12-21",
+   "url": "https://www.eurekalert.org/news-releases/1156967",
+   "pic": "globe",
+   "word": "omit",
+   "ipa": "/oʊˈmɪt/",
+   "en": {
+    "title": "Why many babies learn nouns first, but not equally",
+    "body": "Researchers compared young children’s words in 32 languages and dialects. Names for things led almost everywhere, but how strongly depended on the language.",
+    "facts": [
+     "Languages that can drop the subject of a sentence, such as Japanese, tended to show a weaker lead for nouns. Kiswahili was the one exception to the pattern.",
+     "Grammar and how often adults use a word explained more than culture did. The data covered children aged 12 to 36 months and came from reports by parents.",
+     "The study only observes, so it cannot prove causes. Hiromichi Hagihara of Osaka led it, bringing together data that others had made public."
+    ],
+    "def": "To leave something out.",
+    "em": "nouns first",
+    "line": "32 languages and dialects"
+   },
+   "ko": {
+    "title": "아기들은 왜 명사부터 배울까, 언어마다 다른 까닭",
+    "body": "연구진이 언어와 방언 32가지에서 어린아이가 익힌 낱말을 견주었다. 거의 어디서나 명사가 앞섰지만, 앞서는 정도는 언어마다 달랐다.",
+    "facts": [
+     "일본어처럼 주어를 뺄 수 있는 언어에서는 명사가 앞서는 정도가 약한 편이었다. 스와힐리어에서는 이런 경향이 나타나지 않았다.",
+     "문화보다 문법, 그리고 어른이 그 낱말을 얼마나 자주 쓰는지가 더 많은 것을 설명했다. 생후 12~36개월 아이의 부모가 답한 자료다.",
+     "관찰한 연구여서 원인을 증명하지는 못한다. 오사카 대학의 하기하라 히로미치가 이미 공개된 여러 자료를 모아 이끌었다."
+    ],
+    "def": "빼거나 빠뜨리다.",
+    "em": "명사부터",
+    "line": "거의 어디서나 명사가 앞섰지만"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "The Guardian / AOL",
+   "date": "2026-12-22",
+   "url": "https://www.aol.co.uk/articles/christmas-ritual-little-london-jazz-120002000.html",
+   "pic": "vinyl",
+   "word": "reissue",
+   "ipa": "/ˌriːˈɪʃuː/",
+   "en": {
+    "title": "Thirty years of Christmas records with an aunt",
+    "body": "Every December, writer Phil Hebblethwaite and his aunt Sara meet at Ray’s Jazz in London and buy each other a record. They have done it for over 30 years.",
+    "facts": [
+     "This year’s find was a reissue of Inception, a 1962 album by the pianist McCoy Tyner. Sara, now in her 80s, still teaches art history.",
+     "Ray Smith gave the shop his name in 1983. When he retired in 2002, it moved into Foyles, a big bookshop, where it is now one small section.",
+     "He thinks the shop has been pushed into a corner, and misses being able to listen before buying. They have thought of going elsewhere, but he says loyalty brings them back."
+    ],
+    "def": "An old record or book that is released again.",
+    "em": "Christmas records",
+    "line": "buy each other a record"
+   },
+   "ko": {
+    "title": "숙모와 함께한 30년, 성탄절의 레코드",
+    "body": "글쓴이 필 헤블스웨이트는 12월마다 런던의 레이스 재즈에서 숙모 세라를 만나 서로에게 레코드를 사 준다. 30년 넘게 이어 온 일이다.",
+    "facts": [
+     "올해 고른 것은 피아니스트 매코이 타이너의 1962년 음반 ‘인셉션’의 재발매판이다. 80대인 세라는 지금도 미술사를 가르친다.",
+     "레이 스미스가 1983년에 자기 이름을 붙인 가게다. 그가 2002년에 은퇴하면서 대형 서점 포일스 안으로 옮겼고, 지금은 작은 코너로 남았다.",
+     "그는 가게가 구석으로 밀려났다고 느끼고, 사기 전에 들어 볼 수 없게 된 것을 아쉬워한다. 다른 가게도 생각해 봤지만 의리 때문에 다시 찾는다고 한다."
+    ],
+    "def": "예전에 나온 음반이나 책을 다시 낸 것.",
+    "em": "성탄절의 레코드",
+    "line": "서로에게 레코드를 사 준다"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Literary Hub",
+   "date": "2026-12-23",
+   "url": "https://lithub.com/bringing-the-mind-to-life-mrs-dalloway-on-screen/",
+   "pic": "umbrella",
+   "word": "adaptation",
+   "ipa": "/ˌædæpˈteɪʃən/",
+   "en": {
+    "title": "Three new films try to get inside Mrs Dalloway",
+    "body": "Virginia Woolf’s 1925 novel happens mostly in people’s minds, which is hard to film. Critic Meg Walters looks at three attempts, all from 2026.",
+    "facts": [
+     "Clarissa, by Arie and Chuko Esiri, moves the story to Lagos today. Big Ben’s chimes become the call to prayer. Walters calls it perhaps the most faithful.",
+     "The Last Day follows a mother near New York planning a Fourth of July party. In The Residence, a blocked writer works with an AI helper named Dalloway.",
+     "Woolf doubted such films. In a 1925 essay she said screen versions of Anna Karenina showed looks, not inner life. Walters calls The Residence formulaic."
+    ],
+    "def": "A film or play made from a book.",
+    "em": "inside Mrs Dalloway",
+    "line": "mostly in people’s minds"
+   },
+   "ko": {
+    "title": "‘댈러웨이 부인’의 마음속을 찍으려는 영화 세 편",
+    "body": "버지니아 울프의 1925년 소설은 주로 사람의 마음속에서 펼쳐져 영화로 옮기기 어렵다. 평론가 메그 월터스가 2026년에 나온 세 편을 살폈다.",
+    "facts": [
+     "아리에·추코 에시리의 ‘클라리사’는 무대를 오늘의 라고스로 옮겼다. 빅벤 종소리는 기도 시간을 알리는 소리가 된다. 원작에 가장 충실한 편이라고 한다.",
+     "‘더 라스트 데이’는 독립기념일 파티를 준비하는 뉴욕 교외의 엄마를, ‘더 레지던스’는 댈러웨이라는 AI와 일하는, 글이 막힌 작가를 그린다.",
+     "울프는 이런 영화를 미더워하지 않았다. 1925년 글에서 화면은 겉모습만 보여 준다고 했다. 월터스도 ‘더 레지던스’는 틀에 박혔다고 평한다."
+    ],
+    "def": "책을 영화나 연극으로 옮긴 작품.",
+    "em": "마음속",
+    "line": "사람의 마음속에서 펼쳐져"
+   }
+  }
+ ]
+}
