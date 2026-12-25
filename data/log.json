@@ -26,11 +26,11 @@
   },
   {
    "url": "https://en.yna.co.kr/RSS/news.xml",
-   "items": 92
+   "items": 97
   },
   {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-   "items": 25
+   "items": 26
   },
   {
    "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
@@ -90,15 +90,15 @@
   },
   {
    "url": "https://rss.dw.com/rdf/rss-en-world",
-   "items": 11
+   "items": 13
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
-   "items": 36
+   "items": 32
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-   "items": 53
+   "items": 55
   },
   {
    "url": "https://terrytao.wordpress.com/feed/",
@@ -240,10 +240,10 @@
  ],
  "found": {
   "linguistics": 5,
-  "music": 74,
-  "society": 145,
-  "math": 11,
-  "literature": 60
+  "music": 71,
+  "society": 135,
+  "math": 13,
+  "literature": 57
  },
  "signals": {
   "mastodon": "ok, 60 links",
