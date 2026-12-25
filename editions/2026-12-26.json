@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-26",
+ "items": [
+  {
+   "cat": "society",
+   "source": "ABC News Australia",
+   "date": "2026-12-25",
+   "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+   "pic": "mic",
+   "word": "violation",
+   "ipa": "/ˌvaɪəˈleɪʃən/",
+   "en": {
+    "title": "Russia and Ukraine trade blame over Christmas truce",
+    "body": "The 48-hour pause, arranged by the US, was due to end late on December 25. Each side accused the other of breaking it, but no major long-range strikes were reported.",
+    "facts": [
+     "Ukraine says Russian attacks on Christmas Eve killed two people and wounded six. Russia’s defense ministry counted 3,210 Ukrainian violations in a day. That count has not been verified.",
+     "President Zelenskyy says he offered to keep the truce going without a break. The Kremlin says it received no concrete proposals and will not negotiate through the media.",
+     "Two more pauses are planned: December 31 to January 2, and January 6 to 8 for Orthodox Christmas. The US military says it is watching how the truce is kept."
+    ],
+    "def": "An act that breaks a rule or an agreement.",
+    "em": "Christmas truce",
+    "line": "Each side accused the other"
+   },
+   "ko": {
+    "title": "러시아와 우크라이나, 성탄절 휴전 놓고 서로 비난",
+    "body": "미국이 중재한 48시간 휴전은 12월 25일 밤늦게 끝날 예정이었다. 양쪽은 상대가 휴전을 어겼다고 했지만, 큰 장거리 공격은 보고되지 않았다.",
+    "facts": [
+     "우크라이나는 성탄 전야 러시아의 공격으로 2명이 숨지고 6명이 다쳤다고 했다. 러시아는 하루에 위반이 3,210건 있었다고 했으나 검증된 수는 아니다.",
+     "젤렌스키 대통령은 휴전을 끊지 말고 이어 가자고 제안했다고 했다. 크렘린은 구체적인 제안을 받지 못했으며 언론을 통해 협상하지는 않겠다고 했다.",
+     "휴전은 두 번 더 예정되어 있다. 12월 31일부터 1월 2일까지, 그리고 정교회 성탄절인 1월 6일부터 8일까지다. 미군은 이행 상황을 지켜본다고 밝혔다."
+    ],
+    "def": "규칙이나 약속을 어기는 일.",
+    "em": "성탄절 휴전",
+    "line": "상대가 휴전을 어겼다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Quanta Magazine",
+   "date": "2026-12-14",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "pic": "spark",
+   "word": "interpretable",
+   "ipa": "/ɪnˈtɜːrprətəbəl/",
+   "en": {
+    "title": "A biologist’s advice to mathematicians facing AI",
+    "body": "Mohammed AlQuraishi worked on how proteins fold until DeepMind’s AI leapt ahead of his team. He tells mathematicians there is no point in fighting the change.",
+    "facts": [
+     "AlphaFold beat its rivals in 2018. Its 2020 version was over 90 percent accurate. Quanta says a similar shock has now reached mathematics.",
+     "He expects science to split in two: results made by AI that people may not be able to follow, and simpler accounts of them written for human readers.",
+     "This is one scientist’s view. Mathematician Terence Tao has said AI proofs may be correct yet skip the useful questions people meet on the way to an answer."
+    ],
+    "def": "Possible to explain or understand.",
+    "em": "advice to mathematicians",
+    "line": "no point in fighting the change"
+   },
+   "ko": {
+    "title": "AI를 먼저 겪은 생물학자가 수학자에게 하는 말",
+    "body": "모하메드 알쿠라이시는 단백질이 접히는 방식을 연구하다가 딥마인드의 AI에 추월당했다. 그는 수학자들에게 변화와 싸워도 소용없다고 말한다.",
+    "facts": [
+     "알파폴드는 2018년에 경쟁자들을 앞질렀고, 2020년 판은 정확도가 90%를 넘었다. 콴타는 비슷한 충격이 이제 수학에 닿았다고 전한다.",
+     "그는 과학이 둘로 나뉠 것으로 본다. 사람이 이해하지 못할 수도 있는 AI의 결과와, 그것을 사람이 읽을 수 있게 풀어 쓴 이야기다.",
+     "어디까지나 한 과학자의 의견이다. 수학자 테렌스 타오는 AI의 증명이 맞더라도, 사람이 답을 찾다가 만나는 질문들을 건너뛸 수 있다고 말한 바 있다."
+    ],
+    "def": "설명하거나 이해할 수 있는.",
+    "em": "먼저 겪은 생물학자",
+    "line": "변화와 싸워도 소용없다"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "University of Edinburgh",
+   "date": "2026-12-17",
+   "url": "https://www.ed.ac.uk/news/new-ai-signs-created-for-british-sign-language-users",
+   "pic": "hourglass",
+   "word": "glossary",
+   "ipa": "/ˈɡlɑːsəri/",
+   "en": {
+    "title": "British Sign Language gets 100 new signs for AI",
+    "body": "Until now, signers had to spell out words like deepfake one letter at a time. A new video glossary gives each term its own sign.",
+    "facts": [
+     "The list includes chatbot, hallucination, data bias and AI slop. Experts in deaf education, sign language and computing worked out the signs together in workshops.",
+     "Audrey Cameron, who leads the project at Edinburgh, says deaf people are shaping AI, not just receiving it. The Royal Society supported the work.",
+     "Shared signs could also help people who build translation tools. The university’s report does not say how widely the new signs are being used."
+    ],
+    "def": "A list of special words and what they mean.",
+    "em": "100 new signs",
+    "line": "one letter at a time"
+   },
+   "ko": {
+    "title": "영국 수어에 생긴 AI 낱말 100개",
+    "body": "지금까지 영국 수어에서는 ‘딥페이크’ 같은 말을 한 글자씩 손으로 써야 했다. 새 영상 용어집은 낱말마다 고유한 수어를 정해 주었다.",
+    "facts": [
+     "챗봇, 환각, 데이터 편향, AI 슬롭 등이 들어 있다. 농인 교육, 수어, 컴퓨터 전문가들이 워크숍에서 함께 만들었다.",
+     "에든버러 대학에서 사업을 이끄는 오드리 캐머런은 농인이 AI를 받아들이기만 하는 것이 아니라 함께 만들어 간다고 말한다. 왕립학회가 지원했다.",
+     "공통된 수어는 번역 도구를 만드는 사람에게도 도움이 될 수 있다. 새 수어가 얼마나 널리 쓰이는지는 대학의 발표에 나오지 않는다."
+    ],
+    "def": "특별한 낱말과 그 뜻을 모은 목록.",
+    "em": "AI 낱말 100개",
+    "line": "한 글자씩 손으로 써야 했다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "USA Today / The Spokesman-Review",
+   "date": "2026-12-20",
+   "url": "https://www.spokesman.com/stories/2026/dec/20/frankie-valli-four-seasons-singer-who-defined-an-e/",
+   "pic": "wave",
+   "word": "falsetto",
+   "ipa": "/fɔːlˈsɛtoʊ/",
+   "en": {
+    "title": "Frankie Valli, the high voice of the Four Seasons, dies",
+    "body": "The singer of Sherry and Can’t Take My Eyes Off You was 92. His family called his voice unlike any other.",
+    "facts": [
+     "He was born Francesco Castelluccio in Newark, New Jersey. The group took its name from a bowling-alley lounge, and Sherry was No. 1 for five weeks in 1962.",
+     "His hits sold more than 100 million copies, USA Today says, though critics did not always praise them. His only Grammy was an honorary one, given in 2025.",
+     "His life inspired Jersey Boys, a musical that ran on Broadway from 2005 to 2017. Bob Gaudio, his partner for over six decades, also paid tribute to him."
+    ],
+    "def": "A very high singing voice above the normal range.",
+    "em": "high voice",
+    "line": "unlike any other"
+   },
+   "ko": {
+    "title": "포시즌스의 높은 목소리, 프랭키 밸리 별세",
+    "body": "‘셰리’와 ‘캔트 테이크 마이 아이즈 오프 유’를 부른 가수 프랭키 밸리가 92세로 세상을 떠났다. 가족은 그 누구와도 다른 목소리였다고 했다.",
+    "facts": [
+     "본명은 프란체스코 카스텔루초, 고향은 뉴저지주 뉴어크다. 그룹 이름은 볼링장 라운지에서 따왔고, ‘셰리’는 1962년에 5주 동안 1위를 지켰다.",
+     "USA 투데이에 따르면 음반은 1억 장 넘게 팔렸지만, 평론가들이 늘 좋게 본 것은 아니다. 하나뿐인 그래미는 2025년에 받은 공로상이다.",
+     "그의 삶은 2005년부터 2017년까지 브로드웨이에 오른 뮤지컬 ‘저지 보이스’가 되었다. 60년 넘게 함께한 밥 고디오도 그를 추모했다."
+    ],
+    "def": "보통 음역보다 훨씬 높게 내는 노랫소리.",
+    "em": "높은 목소리",
+    "line": "그 누구와도 다른 목소리"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "The Independent / Newswav",
+   "date": "2026-12-23",
+   "url": "https://newswav.com/article/sir-michael-holroyd-celebrated-london-born-writer-who-ushered-in-biography-A2612_LRIun4",
+   "pic": "stack",
+   "word": "biographer",
+   "ipa": "/baɪˈɑːɡrəfər/",
+   "en": {
+    "title": "Michael Holroyd, who changed how lives are written",
+    "body": "The British biographer has died at 91. He wrote long, frank books about Lytton Strachey, Augustus John and George Bernard Shaw.",
+    "facts": [
+     "His first Strachey volume came out in 1967. A friend, writing in The Independent, calls it the first fully truthful life of a gay man. Some of Strachey’s circle were annoyed.",
+     "His Shaw contract was reported at £625,000, said to be a record. Spread over the years of work, his friend says, it came to no more than a decent wage.",
+     "He also wrote about his own confusing family in Basil Street Blues. He was knighted in 2007, and leaves his wife, the novelist Margaret Drabble."
+    ],
+    "def": "A person who writes the story of someone’s life.",
+    "em": "how lives are written",
+    "line": "long, frank books"
+   },
+   "ko": {
+    "title": "전기 쓰는 법을 바꾼 작가, 마이클 홀로이드",
+    "body": "영국의 전기 작가 홀로이드가 91세로 세상을 떠났다. 리턴 스트레이치, 오거스터스 존, 버나드 쇼의 삶을 길고 솔직하게 썼다.",
+    "facts": [
+     "스트레이치 전기 첫 권은 1967년에 나왔다. 인디펜던트에 추모 글을 쓴 친구는 동성애자의 삶을 온전히 사실대로 쓴 첫 전기라고 평했다. 언짢아한 지인도 있었다.",
+     "쇼 전기의 계약금은 62만 5천 파운드로, 최고 기록이라고들 했다. 친구는 작업한 햇수로 나누면 괜찮은 월급 정도였다고 말한다.",
+     "복잡한 자기 가족 이야기는 ‘바질 스트리트 블루스’에 담았다. 2007년에 기사 작위를 받았고, 소설가인 아내 마거릿 드래블이 곁에 남았다."
+    ],
+    "def": "다른 사람의 삶을 글로 쓰는 작가.",
+    "em": "전기 쓰는 법",
+    "line": "길고 솔직하게"
+   }
+  },
+  {
+   "cat": "society",
+   "source": "Xinhua",
+   "date": "2026-12-25",
+   "url": "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html",
+   "pic": "columns",
+   "word": "bond",
+   "ipa": "/bɑːnd/",
+   "en": {
+    "title": "Japan’s cabinet approves its largest budget ever",
+    "body": "The draft for the year from April 2027 totals 151.66 trillion yen, about 940 billion dollars. It is nearly 30 trillion yen above this year’s first budget.",
+    "facts": [
+     "Welfare costs such as care for older people take 41.47 trillion yen. Paying off debt takes 34.67 trillion, up 10.8 percent as interest rates rise. Defense gets 13.39 trillion.",
+     "Prime Minister Takaichi calls her policy responsible and proactive. New bonds stay at 39.51 trillion yen, under the 40 trillion limit her government promised.",
+     "Kyodo News says there is no clear plan to pay for a tax cut on food due in April. It says that, with higher spending, this could raise worries about Japan’s finances."
+    ],
+    "def": "A loan that people make to a government or company.",
+    "em": "largest budget ever",
+    "line": "nearly 30 trillion yen above"
+   },
+   "ko": {
+    "title": "일본 내각, 역대 가장 큰 예산안 승인",
+    "body": "2027년 4월부터 쓸 예산안은 151조 6600억 엔, 약 9400억 달러다. 올해 처음 짠 예산보다 30조 엔 가까이 많다.",
+    "facts": [
+     "고령자 돌봄 같은 사회보장비가 41조 4700억 엔이다. 빚을 갚는 돈은 금리가 올라 10.8% 늘어난 34조 6700억 엔, 방위비는 13조 3900억 엔이다.",
+     "다카이치 총리는 책임 있고 적극적인 재정이라고 말한다. 새로 발행할 국채는 39조 5100억 엔으로, 정부가 약속한 40조 엔 아래다.",
+     "교도통신은 4월로 계획된 식료품 소비세 인하에 쓸 재원이 뚜렷하지 않다고 짚었다. 지출까지 늘어 재정에 대한 걱정이 커질 수 있다고 했다."
+    ],
+    "def": "정부나 회사가 돈을 빌리며 내주는 증서.",
+    "em": "가장 큰 예산안",
+    "line": "30조 엔 가까이 많다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Energy Radio",
+   "date": "2026-12-10",
+   "url": "https://energyradio.uk/gchq-christmas-puzzle-challenge-2026/",
+   "pic": "type",
+   "word": "cipher",
+   "ipa": "/ˈsaɪfər/",
+   "en": {
+    "title": "A spy agency’s Christmas card hides number puzzles",
+    "body": "Each year Britain’s GCHQ puts puzzles on its Christmas card. This year seven number answers, plotted on a grid, led to one secret message.",
+    "facts": [
+     "In the first puzzle, the missing numbers were 6, 15, 21 and 18. Count through the alphabet, with A as 1, and they spell FOUR. So the answer is 4.",
+     "Another joined prime numbers to powers of two, starting with 3 and 1, 5 and 2, 7 and 4. The answer was 1732, which is 17 followed by 32.",
+     "The last step was a cipher that gave the words “We complete the picture.” The report explains some answers only briefly, so not every step is clear."
+    ],
+    "def": "A way of writing a message so that it stays secret.",
+    "em": "number puzzles",
+    "line": "one secret message"
+   },
+   "ko": {
+    "title": "정보기관의 성탄 카드에 숨은 숫자 퍼즐",
+    "body": "영국 정보기관 GCHQ는 해마다 성탄 카드에 퍼즐을 싣는다. 올해는 숫자로 된 답 일곱 개를 격자에 찍으면 비밀 문장 하나가 나왔다.",
+    "facts": [
+     "첫 문제의 빈칸은 6, 15, 21, 18이었다. A를 1로 놓고 알파벳을 세면 FOUR라는 낱말이 된다. 그래서 답은 4다.",
+     "소수와 2의 거듭제곱을 이어 붙이는 문제도 있었다. 3과 1, 5와 2, 7과 4로 시작한다. 답은 1732, 곧 17 뒤에 32를 붙인 수다.",
+     "마지막 암호를 풀면 ‘우리가 그림을 완성한다’는 문장이 나온다. 다만 기사의 풀이가 짧아서 모든 과정을 알 수는 없다."
+    ],
+    "def": "뜻을 숨겨서 글을 쓰는 방법.",
+    "em": "숫자 퍼즐",
+    "line": "비밀 문장 하나"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Stockholm University / EurekAlert",
+   "date": "2026-12-01",
+   "url": "https://www.eurekalert.org/news-releases/1154155",
+   "pic": "orange",
+   "word": "edible",
+   "ipa": "/ˈɛdəbəl/",
+   "en": {
+    "title": "Seven languages sort smells in much the same way",
+    "body": "Researchers asked 456 people to describe smells. In every language studied, the words split along two lines: pleasant or not, and food or not.",
+    "facts": [
+     "The speakers used English, Spanish, Russian, Polish, Cantonese, Turkish and Swedish. Words like fruity and sweet worked in similar ways across them.",
+     "There were differences too. Turkish speakers used few abstract smell words, while Cantonese speakers agreed with one another more often.",
+     "People only imagined the smells, which is a limit. Thomas Hörberg’s team is now working with 25 labs, 23 languages and 60 real smells."
+    ],
+    "def": "Safe or good to eat.",
+    "em": "sort smells",
+    "line": "pleasant or not, and food or not"
+   },
+   "ko": {
+    "title": "일곱 언어가 냄새를 나누는 방식은 닮았다",
+    "body": "연구진이 456명에게 냄새를 말로 나타내 달라고 했다. 살펴본 모든 언어에서 낱말은 좋은지 싫은지, 먹을 것인지 아닌지로 갈렸다.",
+    "facts": [
+     "영어, 스페인어, 러시아어, 폴란드어, 광둥어, 튀르키예어, 스웨덴어 사용자가 참여했다. ‘과일 향’이나 ‘달콤한’ 같은 말의 쓰임이 서로 비슷했다.",
+     "다른 점도 있었다. 튀르키예어 사용자는 추상적인 냄새 낱말을 적게 썼고, 광둥어 사용자는 서로 같은 표현을 쓰는 일이 더 많았다.",
+     "실제로 맡지 않고 상상한 냄새라는 한계가 있다. 토마스 회르베리 연구팀은 25개 연구실과 함께 23개 언어, 진짜 냄새 60가지로 후속 연구를 한다."
+    ],
+    "def": "먹어도 되는, 먹을 수 있는.",
+    "em": "냄새를 나누는 방식",
+    "line": "먹을 것인지 아닌지"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "Georgia Tech",
+   "date": "2026-12-18",
+   "url": "https://news.gatech.edu/news/2026/12/18/its-beginning-sound-lot-christmas-science-behind-holiday-music",
+   "pic": "cassette",
+   "word": "nostalgia",
+   "ipa": "/nəˈstældʒə/",
+   "en": {
+    "title": "Why holiday songs feel good, until they don’t",
+    "body": "The brain likes what it knows, says Claire Arthur, who studies music and the mind at Georgia Tech. Holiday songs come back every year, so they feel familiar.",
+    "facts": [
+     "Memories of these songs blend into a general feeling of the season, she says, instead of one single day. Many are shared by several generations, which is rare for modern music.",
+     "Too much can spoil it. The tipping point depends on how often you hear a song, how recently, and whether you chose to play it yourself.",
+     "Her lab thinks tunes stick when they are easy to predict and keep repeating. This is one expert’s account, and the article does not name the studies behind it."
+    ],
+    "def": "A warm or sad feeling about the past.",
+    "em": "holiday songs",
+    "line": "The brain likes what it knows"
+   },
+   "ko": {
+    "title": "성탄절 노래는 왜 반갑다가도 지겨워질까",
+    "body": "뇌는 아는 것을 좋아한다고 조지아 공대에서 음악과 마음을 연구하는 클레어 아서는 말한다. 성탄절 노래는 해마다 돌아와 귀에 익는다.",
+    "facts": [
+     "이런 노래의 기억은 어느 하루가 아니라 그 계절의 느낌으로 뭉뚱그려진다고 한다. 여러 세대가 함께 아는 노래가 많은 것도 요즘 음악에서는 드문 일이다.",
+     "너무 많이 들으면 싫어진다. 얼마나 자주, 얼마나 최근에 들었는지, 스스로 골라 틀었는지에 따라 그 시점이 달라진다.",
+     "아서의 연구실은 예상하기 쉽고 되풀이되는 가락이 머리에 맴돈다고 본다. 전문가 한 사람의 설명이며, 근거가 된 연구의 이름은 글에 나오지 않는다."
+    ],
+    "def": "지난날을 그리워하는 마음.",
+    "em": "성탄절 노래",
+    "line": "뇌는 아는 것을 좋아한다"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Literary Hub",
+   "date": "2026-12-23",
+   "url": "https://lithub.com/whats-up-with-all-the-eve-babitz-references-on-the-lowdown/",
+   "pic": "book",
+   "word": "disparate",
+   "ipa": "/ˈdɪspərət/",
+   "en": {
+    "title": "Why a TV crime drama is full of Eve Babitz books",
+    "body": "In The Lowdown, Ethan Hawke plays a bookshop owner in Tulsa. Writer Tobias Carroll asks why the Los Angeles author Eve Babitz keeps turning up.",
+    "facts": [
+     "The hero gives his daughter Babitz’s Slow Days, Fast Company, and she reads it in the season finale. Another character has Sex and Rage in her living room.",
+     "Carroll’s answer is that Babitz builds stories out of many disparate details, and wrote about fathers. He thinks the show, made by Sterlin Harjo, works in a similar way.",
+     "This is Carroll’s own reading. The essay does not quote the show’s makers on why they picked Babitz. The novelist S.E. Hinton also appears, as an unhappy customer."
+    ],
+    "def": "Very different from one another.",
+    "em": "Eve Babitz",
+    "line": "keeps turning up"
+   },
+   "ko": {
+    "title": "드라마 속 책장에 이브 배비츠가 자꾸 나오는 까닭",
+    "body": "드라마 ‘더 로다운’에서 이선 호크는 털사의 책방 주인을 연기한다. 작가 토비아스 캐럴은 왜 이브 배비츠의 책이 자꾸 나오는지 묻는다.",
+    "facts": [
+     "주인공은 딸에게 로스앤젤레스 작가 배비츠의 ‘슬로 데이스, 패스트 컴퍼니’를 준다. 딸은 시즌 마지막 회에서 그 책을 읽는다. 다른 인물의 거실에도 배비츠의 책이 있다.",
+     "캐럴은 배비츠가 서로 다른 세부를 쌓아 이야기를 만들고 아버지에 관해서도 썼다고 말한다. 스털린 하조가 만든 이 드라마도 비슷하다는 것이다.",
+     "캐럴 개인의 해석이다. 제작진이 배비츠를 고른 이유는 글에 나오지 않는다. 소설가 S. E. 힌턴도 불만 있는 손님으로 출연한다."
+    ],
+    "def": "서로 아주 다른.",
+    "em": "이브 배비츠",
+    "line": "책이 자꾸 나오는지"
+   }
+  }
+ ]
+}
