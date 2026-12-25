@@ -35,7 +35,7 @@ function el(tag, props = {}, ...kids) {
 const svg = (box, inner, cls) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', box); s.setAttribute('aria-hidden', 'true'); if (cls) s.setAttribute('class', cls); s.innerHTML = inner; return s; };
 const arrow = (left) => { const a = svg('0 0 16 16', '<path d="M2 8.300c4-.6 7-.4 11-.2M9.200 4.200c1.400 1.500 2.600 2.700 4 3.900-1.500 1-2.900 2.300-4.100 3.800" fill="none" stroke="currentColor" stroke-width="1.700"/>'); a.setAttribute('width', 16); a.setAttribute('height', 16); if (left) a.style.transform = 'scaleX(-1)'; return a; };
 const web = (u) => /^https?:\/\//.test(u) ? u : '#';
-const pic = (a, eager) => el('img', { src: `assets/pics/${String(a.pic).replace(/[^a-z]/g, '')}.webp?v=6`, alt: '', loading: eager ? 'eager' : 'lazy', decoding: 'async' });
+const pic = (a, eager) => el('img', { src: `assets/pics/${String(a.pic).replace(/[^a-z]/g, '')}.webp?v=7`, alt: '', loading: eager ? 'eager' : 'lazy', decoding: 'async' });
 const day = (iso) => { const [y, m, d] = iso.split('-').map(Number); return lang === 'ko' ? `${m}월 ${d}일` : new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'short', day: 'numeric' }); };
 const full = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString(lang === 'ko' ? 'ko-KR' : 'en-US', { weekday: innerWidth < 380 ? undefined : innerWidth < 900 && lang === 'en' ? 'short' : 'long', year: 'numeric', month: 'long', day: 'numeric' }); };
 const number = (iso) => dates.length - dates.indexOf(iso);
@@ -69,7 +69,7 @@ const SCENES = { // size: share of the frame's height; no size: fills the frame.
   press: { size: 1.35, y: 74, parts: [[null, 'float', '50% 50%', 4]] }
 };
 function moving(name, eager) {
-  const key = String(name).replace(/[^a-z]/g, ''), s = SCENES[key] || { y: 50, parts: [[null]] }, src = `assets/pics/${key}.webp?v=6`;
+  const key = String(name).replace(/[^a-z]/g, ''), s = SCENES[key] || { y: 50, parts: [[null]] }, src = `assets/pics/${key}.webp?v=7`;
   const stage = el('div', { className: 'stage' + (s.size ? ' free' : ''), style: `--size:${s.size || 1};--y:${s.y / 100};--zoom:${s.zoom || 1}` }, ...(s.strips || []).map(([x, w, secs, wait]) => el('div', { className: 'strip pulse', style: `left:${x.toFixed(2)}%;width:${w}%;animation-duration:${secs}s;animation-delay:${wait}s` }, el('img', { src, alt: '', style: `width:${10000 / w}%;left:${-100 * x / w}%` }))),
     ...(s.parts || []).map(([shape, go, at, secs, wait]) =>
     el('img', { src, alt: '', loading: eager ? 'eager' : 'lazy', decoding: 'async', className: go || '', style: `${shape ? `clip-path:${shape};` : ''}${at ? `transform-origin:${at};` : ''}${secs ? `animation-duration:${secs}s;animation-delay:${wait || 0}s` : ''}` })));
@@ -365,14 +365,22 @@ function front(d) {
 }
 // back issues: one line per day; a section picks its headlines out of every issue
 const watch = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { watch.unobserve(e.target); e.target.fill(); } }), { rootMargin: '300px' });
+const months = new Map(); // a month of headlines is one small file, so a day is only loaded when you open it
+async function heads(date) {
+  const m = date.slice(0, 7), key = m + fresh;
+  if (!months.has(key)) months.set(key, json(`editions/heads/${m}.json?t=${fresh}.${opened[fresh] || 1}`).catch(() => { months.delete(key); return {}; }));
+  const h = await months.get(key), sets = [date, ...Array.from({ length: (opened[date] || 1) - 1 }, (_, i) => `${date}.${i + 2}`)];
+  if (sets.every((k) => h[k])) return sets.flatMap((k) => h[k]).map(([cat, en, ko]) => ({ cat, en, ko }));
+  return (await read(date)).items.map((a) => ({ cat: a.cat, en: a.en.title, ko: a.ko.title }));
+}
 function issue(date) {
   const lead = el('span'), box = el('div', { className: 'issue' }, el('a', { href: date === fresh ? '#' : '#' + date }, el('b', { textContent: full(date) }), el('i', { textContent: `No. ${number(date)}` }), lead));
   box.fill = async () => {
     try {
-      const d = await read(date), pre = date === fresh ? '#feed/' : `#${date}/feed/`;
-      if (now.cat === 'all') { lead.textContent = d.items[0][lang].title; return; }
-      const rows = d.items.map((a, n) => [a, n + 1]).filter(([a]) => a.cat === now.cat); lead.remove();
-      box.append(...(rows.length ? rows.map(([a, n]) => el('a', { className: 'line', href: pre + n, textContent: a[lang].title })) : [el('p', { textContent: t('nothing') })]));
+      const all = await heads(date), pre = date === fresh ? '#feed/' : `#${date}/feed/`;
+      if (now.cat === 'all') { lead.textContent = all[0][lang]; return; }
+      const rows = all.map((a, n) => [a, n + 1]).filter(([a]) => a.cat === now.cat); lead.remove();
+      box.append(...(rows.length ? rows.map(([a, n]) => el('a', { className: 'line', href: pre + n, textContent: a[lang] })) : [el('p', { textContent: t('nothing') })]));
     } catch { lead.textContent = t('fail'); }
   };
   watch.observe(box); return box;

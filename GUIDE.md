@@ -7,7 +7,7 @@
 2. 분야마다 두 편, 모두 10편을 고른다. `pick`이 true인 기사가 우선이고, 읽을 수 없으면 같은 분야의 다음 기사로 바꾼다. `read`가 false인 출처는 본문을 읽을 수 없으니, 그 소식을 다룬 다른 언론 기사를 찾는다.
 3. 기사마다 제목으로 **WebSearch를 먼저** 하고, 검색 결과에 나온 주소를 WebFetch로 읽는다. 검색 없이 주소를 바로 열면 승인 창이 떠서 멈춘다. 검색과 읽기를 합쳐 하루 60번을 넘지 않는다.
 4. 읽은 내용으로만 쓴다. 본문을 읽지 못한 기사는 싣지 않는다. 한 분야가 비면 있는 만큼만 싣는다(최소 5편).
-5. `python3 finder/check_edition.py 오늘날짜`가 통과할 때까지 고친다. 이 명령이 `editions/index.json`도 새로 만든다.
+5. `python3 finder/check_edition.py 오늘날짜`가 통과할 때까지 고친다. 이 명령이 `editions/index.json`과 제목 목록 `editions/heads/`도 새로 만든다.
 6. `editions/`만 커밋해 main에 올린다. 다른 파일은 고치지 않는다.
 
 ## + 버튼 (Michelle이 누를 때만 실행되는 Claude를 위한 안내)

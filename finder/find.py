@@ -329,6 +329,9 @@ def main():
     DATA.mkdir(exist_ok=True)
     text = json.dumps(out, ensure_ascii=False, indent=1)
     (DATA / f"{today}.json").write_text(text, "utf-8")
+    for p in DATA.glob("20??-??-??.json"):  # a week of lists is enough
+        if (today - dt.date.fromisoformat(p.stem)).days >= 7:
+            p.unlink()
     (DATA / "latest.json").write_text(text, "utf-8")
     (DATA / "log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), "utf-8")
     for c, rows in out["categories"].items():

@@ -56,6 +56,18 @@ def problems(d, name):
     return out
 
 
+def headlines():
+    """One small file a month with every headline, so the back issues need not load whole editions."""
+    months = {}
+    for p in sorted(ED.glob("20??-??-??*.json")):
+        rows = [[i["cat"], i["en"]["title"], i["ko"]["title"]] for i in json.loads(p.read_text("utf-8"))["items"]]
+        months.setdefault(p.stem[:7], {})[p.stem] = rows
+    (ED / "heads").mkdir(exist_ok=True)
+    for month, sets in months.items():
+        lines = ",\n".join(json.dumps(k) + ":" + json.dumps(v, ensure_ascii=False, separators=(",", ":")) for k, v in sets.items())
+        (ED / "heads" / f"{month}.json").write_text("{\n" + lines + "\n}\n", "utf-8")
+
+
 def main():
     name = sys.argv[1]
     d = json.loads((ED / f"{name}.json").read_text("utf-8"))
@@ -73,6 +85,7 @@ def main():
         sys.exit("\n".join(out))
     dates = sorted((p.stem for p in ED.glob("20??-??-??.json")), reverse=True)
     (ED / "index.json").write_text(json.dumps(dates), "utf-8")
+    headlines()
     print(f"{name}: {len(d['items'])} stories, ready")
 
 
