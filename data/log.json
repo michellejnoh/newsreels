@@ -26,7 +26,7 @@
   },
   {
    "url": "https://en.yna.co.kr/RSS/news.xml",
-   "items": 94
+   "items": 92
   },
   {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -94,7 +94,7 @@
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
-   "items": 35
+   "items": 36
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
@@ -241,13 +241,13 @@
  "found": {
   "linguistics": 5,
   "music": 74,
-  "society": 148,
+  "society": 145,
   "math": 11,
-  "literature": 59
+  "literature": 60
  },
  "signals": {
   "mastodon": "ok, 60 links",
-  "wikipedia": "ok, 796 names from 2026-12-23",
+  "wikipedia": "ok, 787 names from 2026-12-24",
   "hacker_news": "0 failed"
  }
 }
