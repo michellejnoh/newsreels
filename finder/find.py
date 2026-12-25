@@ -287,9 +287,8 @@ def main():
     cfg = json.loads((ROOT / "finder/sources.json").read_text("utf-8"))["categories"]
     today = NOW.astimezone(KST).date()
     seen = set()  # nothing shown on the site in the last 45 days comes back
-    for p in (ROOT / "editions").glob("20??-??-??*.json"):
-        day = p.stem[:10]  # the sets behind the + button are called 2026-12-24.2
-        if day != today.isoformat() and (today - dt.date.fromisoformat(day)).days <= 45:
+    for p in (ROOT / "editions").glob("20??-??-??.json"):
+        if p.stem != today.isoformat() and (today - dt.date.fromisoformat(p.stem)).days <= 45:
             seen |= {i["url"] for i in json.loads(p.read_text("utf-8"))["items"]}
     log = {"feeds": [], "found": {}, "signals": {}}
     found = collect(cfg, seen, log)
@@ -328,10 +327,6 @@ def main():
         sys.exit("no articles found: yesterday's list is kept")
     DATA.mkdir(exist_ok=True)
     text = json.dumps(out, ensure_ascii=False, indent=1)
-    (DATA / f"{today}.json").write_text(text, "utf-8")
-    for p in DATA.glob("20??-??-??.json"):  # a week of lists is enough
-        if (today - dt.date.fromisoformat(p.stem)).days >= 7:
-            p.unlink()
     (DATA / "latest.json").write_text(text, "utf-8")
     (DATA / "log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), "utf-8")
     for c, rows in out["categories"].items():

@@ -1,12 +1,8 @@
 'use strict';
 const CATS = ['linguistics', 'music', 'society', 'math', 'literature'];
 const T = {
-  en: { all: 'All', linguistics: 'Linguistics', music: 'Music', society: 'Society', math: 'Math', literature: 'Literature', deeper: 'Read on', save: 'Clip', saved: 'Clipped', orig: 'Original', back: 'Back', word: 'Word of the day', facts: 'In brief', read: 'Read the original', end: 'That’s all for today', endPast: 'End of this issue', next: 'You’ve reached the back page. The next issue arrives tomorrow morning.', nextPast: 'You are reading a back issue.', top: 'Start again', older: 'Previous issue', home: 'Home', feed: 'Feed', every: 'All sections', issueOf: (d) => `Issue of ${d}`, count: (n) => `${n} stories`, today: 'Today’s paper', issues: 'Back issues', issuesNote: 'Every issue is kept here by date.', clips: 'Clippings', none: 'Nothing clipped yet. Press Clip on an article and it stays here, on this device.', remove: 'Remove', more: 'Show older issues', nothing: 'No article in this section that day.', fail: 'The paper could not be loaded. Check the connection and try again.', retry: 'Try again', cats: 'Sections', nav: 'Pages', plus: '10 more stories', got: (n) => `${n} new stories`, none2: 'You have read everything prepared for this day. New stories arrive tomorrow morning.', nonePast: 'There are no more stories for this issue.', offline: 'The new stories could not be loaded. Check the connection and try again.',
-    code: 'Passcode', codeNote: 'New stories are written by Claude, so only the owner can order them. You enter this once on this device.', codeBad: 'That passcode is not right.', go: 'Find 10 stories', cancel: 'Cancel',
-    ordered: 'Claude is looking for 10 new stories. They will appear here by themselves in a few minutes.', still: (m) => `Claude is still working. Started ${m} min ago.`, came: (n) => `${n} new stories are here`, late: 'The new stories did not arrive. Press + to try again.', noStart: 'Claude could not be started. Try again in a little while.', limit: 'Too many orders for now. Try again later.', full: 'This day’s paper is full. New stories arrive tomorrow morning.', newDay: 'Today’s paper is here' },
-  ko: { all: '전체', linguistics: '언어학', music: '음악', society: '사회', math: '수학', literature: '문학', deeper: '더 읽기', save: '스크랩', saved: '스크랩함', orig: '원문', back: '돌아가기', word: '오늘의 단어', facts: '간추린 소식', read: '원문 읽기', end: '오늘은 여기까지', endPast: '이 호는 여기까지', next: '마지막 면이에요. 다음 호는 내일 아침에 나옵니다.', nextPast: '지난 호를 읽고 있어요.', top: '처음부터', older: '이전 호', home: '홈', feed: '피드', every: '전체 보기', issueOf: (d) => `${d} 호`, count: (n) => `기사 ${n}편`, today: '오늘 신문', issues: '지난 호', issuesNote: '모든 호를 날짜별로 모아 두었어요.', clips: '스크랩', none: '아직 스크랩한 기사가 없어요. 기사에서 스크랩을 누르면 이 기기에 남습니다.', remove: '지우기', more: '더 오래된 호 보기', nothing: '이날은 이 분야 기사가 없어요.', fail: '신문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', retry: '다시 시도', cats: '분야', nav: '화면', plus: '새 기사 10편 더', got: (n) => `새 기사 ${n}편`, none2: '오늘 준비한 기사를 모두 펼쳤어요. 새 기사는 내일 아침에 나옵니다.', nonePast: '이 호에는 더 준비된 기사가 없어요.', offline: '새 기사를 불러오지 못했어요. 인터넷 연결을 확인해 주세요.',
-    code: '암호', codeNote: '새 기사는 Claude가 쓰기 때문에 주인만 부를 수 있어요. 이 기기에서 한 번만 넣으면 됩니다.', codeBad: '암호가 맞지 않아요.', go: '새 기사 10편 찾기', cancel: '취소',
-    ordered: 'Claude가 새 기사 10편을 찾고 있어요. 몇 분 뒤 여기에 저절로 나타납니다.', still: (m) => `아직 찾고 있어요. ${m}분 전에 시작했어요.`, came: (n) => `새 기사 ${n}편이 도착했어요`, late: '새 기사가 오지 않았어요. +를 다시 눌러 주세요.', noStart: 'Claude를 시작하지 못했어요. 잠시 뒤 다시 눌러 주세요.', limit: '지금은 너무 많이 불렀어요. 나중에 다시 눌러 주세요.', full: '오늘 신문이 꽉 찼어요. 새 기사는 내일 아침에 나옵니다.', newDay: '오늘 신문이 나왔어요' }
+  en: { all: 'All', linguistics: 'Linguistics', music: 'Music', society: 'Society', math: 'Math', literature: 'Literature', deeper: 'Read on', save: 'Clip', saved: 'Clipped', orig: 'Original', back: 'Back', word: 'Word of the day', facts: 'In brief', read: 'Read the original', end: 'That’s all for today', endPast: 'End of this issue', next: 'You’ve reached the back page. The next issue arrives tomorrow morning.', nextPast: 'You are reading a back issue.', top: 'Start again', older: 'Previous issue', home: 'Home', feed: 'Feed', every: 'All sections', issueOf: (d) => `Issue of ${d}`, count: (n) => `${n} stories`, today: 'Today’s paper', issues: 'Back issues', issuesNote: 'Every issue is kept here by date.', clips: 'Clippings', none: 'Nothing clipped yet. Press Clip on an article and it stays here, on this device.', remove: 'Remove', more: 'Show older issues', nothing: 'No article in this section that day.', fail: 'The paper could not be loaded. Check the connection and try again.', retry: 'Try again', cats: 'Sections', nav: 'Pages', newDay: 'Today’s paper is here' },
+  ko: { all: '전체', linguistics: '언어학', music: '음악', society: '사회', math: '수학', literature: '문학', deeper: '더 읽기', save: '스크랩', saved: '스크랩함', orig: '원문', back: '돌아가기', word: '오늘의 단어', facts: '간추린 소식', read: '원문 읽기', end: '오늘은 여기까지', endPast: '이 호는 여기까지', next: '마지막 면이에요. 다음 호는 내일 아침에 나옵니다.', nextPast: '지난 호를 읽고 있어요.', top: '처음부터', older: '이전 호', home: '홈', feed: '피드', every: '전체 보기', issueOf: (d) => `${d} 호`, count: (n) => `기사 ${n}편`, today: '오늘 신문', issues: '지난 호', issuesNote: '모든 호를 날짜별로 모아 두었어요.', clips: '스크랩', none: '아직 스크랩한 기사가 없어요. 기사에서 스크랩을 누르면 이 기기에 남습니다.', remove: '지우기', more: '더 오래된 호 보기', nothing: '이날은 이 분야 기사가 없어요.', fail: '신문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', retry: '다시 시도', cats: '분야', nav: '화면', newDay: '오늘 신문이 나왔어요' }
 };
 const PAPER = '#f4e3da'; // newsprint pink for the pages; each section has its own paper in the feed
 const TONE = { society: '#ead7a4', math: '#c3d3df', linguistics: '#d5cbe0', music: '#e8c0b9', literature: '#c9d5bd' };
@@ -231,7 +227,7 @@ function tearOut(c) {
 function endCard() {
   const past = now.date !== fresh, older = dates[dates.indexOf(now.date) + 1];
   return el('section', { className: 'end' }, moving('press', false),
-    el('h2', { textContent: t(past ? 'endPast' : 'end') }), el('p', { textContent: t(past ? 'nextPast' : 'next') }), plus(true),
+    el('h2', { textContent: t(past ? 'endPast' : 'end') }), el('p', { textContent: t(past ? 'nextPast' : 'next') }),
     el('footer', {}, el('button', { type: 'button', textContent: t('top'), onclick: () => $('reel').scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' }) }),
       past ? el('a', { href: '#feed', textContent: t('today') }) : older ? el('a', { href: `#${older}/feed`, textContent: t('older') }) : el('a', { href: '#', textContent: t('home') })));
 }
@@ -257,90 +253,11 @@ const ICONS = {
 function nav() {
   const on = now.date !== fresh ? 'issues' : now.view, item = (k, href, label) => { const a = el('a', { href, title: label, innerHTML: ICONS[k] + '<span>' + label + '</span>' }); if (k === on) a.setAttribute('aria-current', 'page'); return a; };
   $('nav').setAttribute('aria-label', t('nav'));
-  $('nav').replaceChildren(el('a', { href: '#', className: 'logo', textContent: 'Newsreels' }), item('home', '#', t('home')), item('feed', '#feed', t('feed')), plus(), item('issues', '#issues', t('issues')), item('clips', '#clips', t('clips')), langs());
+  $('nav').replaceChildren(el('a', { href: '#', className: 'logo', textContent: 'Newsreels' }), item('home', '#', t('home')), item('feed', '#feed', t('feed')), item('issues', '#issues', t('issues')), item('clips', '#clips', t('clips')), langs());
 }
-// "+": each day may have more batches of ten, kept as DATE.2.json, DATE.3.json. Once opened they stay part of that day's paper.
-let opened = store.get('opened', {});
-const batch = async (d, n) => { const more = await json(`editions/${d.date}.${n}.json?t=${Date.now()}`), have = new Set(d.items.map((a) => a.url)); d.items = [...d.items, ...more.items.filter((a) => !have.has(a.url))]; d.batches = n; };
 async function read(date) {
-  if (!issues.has(date)) {
-    const d = await json(`editions/${date}.json`); d.batches = 1;
-    try { while (d.batches < (opened[date] || 1)) await batch(d, d.batches + 1); } catch { /* the day's own ten are enough */ }
-    issues.set(date, d);
-  }
+  if (!issues.has(date)) issues.set(date, await json(`editions/${date}.json`));
   return issues.get(date);
-}
-let asking = false;
-const keepOpened = (date, n) => { opened = Object.fromEntries(Object.entries({ ...opened, [date]: n }).sort().slice(-40)); store.set('opened', opened); };
-async function moreStories() {
-  if (asking || !fresh) return;
-  if (order) return say(T[lang].still(Math.max(1, Math.round((Date.now() - order.at) / 6e4))), true);
-  asking = true; document.querySelectorAll('.plus').forEach((b) => b.classList.add('busy'));
-  const date = now.view === 'feed' ? now.date : fresh, wait = new Promise((ok) => setTimeout(ok, calm() ? 0 : 520));
-  try {
-    const d = await read(date), had = d.items.length;
-    await Promise.all([batch(d, d.batches + 1), wait]);
-    keepOpened(date, d.batches);
-    reelKey = ''; delete places[`${date}/all`];
-    const to = '#' + (date === fresh ? '' : date + '/') + `feed/${had + 1}`;
-    if (location.hash === to) await route(); else location.hash = to;
-    say(T[lang].got(d.items.length - had));
-  } catch (e) {
-    if (e.status !== 404) say(t('offline'), true);
-    else if (date !== fresh) say(t('nonePast'), true);
-    else await orderMore(date, issues.get(date).batches + 1);
-  }
-  asking = false; waiting();
-}
-// Nothing prepared is left: Claude is asked to write the next ten. The page looks for them and adds them by itself.
-const RELAY = ''; // address of the messenger in relay/
-let order = store.get('order', null);
-const waiting = () => document.querySelectorAll('.plus').forEach((b) => { b.classList.toggle('busy', asking); b.classList.toggle('wait', !!order && !asking); });
-const setOrder = (o) => { store.set('order', order = o); waiting(); };
-async function orderMore(date, n) {
-  if (!RELAY) return say(t('none2'), true);
-  if (n > 9) return say(t('full'), true);
-  let code = store.get('code', ''), wrong = false;
-  for (;;) {
-    if (!code) code = await askCode(wrong);
-    if (!code) return;
-    let res; try { res = await fetch(RELAY, { method: 'POST', body: JSON.stringify({ code, date, n }) }); } catch { return say(t('noStart'), true); }
-    if (res.status === 401) { store.set('code', code = ''); wrong = true; continue; }
-    store.set('code', code);
-    if (!res.ok) return say(t(res.status === 429 ? 'limit' : 'noStart'), true);
-    setOrder({ date, n, at: Date.now() }); say(t('ordered'), true); return;
-  }
-}
-function askCode(wrong) {
-  return new Promise((done) => {
-    const box = el('input', { type: 'password', id: 'code', autocomplete: 'current-password', required: true });
-    const d = el('dialog', { className: 'ask' }, el('form', { method: 'dialog', onsubmit: () => d.close(box.value.trim()) }, el('label', { htmlFor: 'code', textContent: t('code') }), el('p', { textContent: t(wrong ? 'codeBad' : 'codeNote') }), box, el('div', {}, el('button', { type: 'submit', textContent: t('go') }), el('button', { type: 'button', textContent: t('cancel'), onclick: () => d.close('') }))));
-    d.addEventListener('close', () => { const v = d.returnValue; d.remove(); done(v); });
-    document.body.append(d); d.showModal();
-  });
-}
-let looking = false;
-async function look() {
-  if (!order || looking || document.hidden) return;
-  looking = true; const { date, n, at: since } = order;
-  try {
-    const d = await read(date), had = d.items.length;
-    if (d.batches < n) await batch(d, n);
-    keepOpened(date, d.batches); setOrder(null); arrived(d, had);
-  } catch { if (Date.now() - since > 30 * 6e4) { setOrder(null); say(t('late'), true); } }
-  looking = false;
-}
-setInterval(look, 15000);
-// the new cards go behind the ones you have, so the page you are reading stays where it is
-function arrived(d, had) {
-  const pre = d.date === fresh ? '#' : `#${d.date}/`, to = `${pre}feed/${had + 1}`;
-  if (now.view === 'feed' && now.date === d.date) {
-    const r = $('reel'), rows = d.items.filter((a) => now.cat === 'all' || a.cat === now.cat), old = r.querySelectorAll('.card').length;
-    const cards = rows.slice(old).map((a, i) => card(a, old + i, rows)); r.querySelector('.end').before(...cards);
-    r.querySelectorAll('.card .kick i').forEach((x, i) => { x.textContent = `${i + 1}/${rows.length}`; });
-    posters(); cards.forEach((c) => seen.observe(c)); sweep();
-  } else { reelKey = ''; if (now.view === 'home' && now.date === d.date) route(true); }
-  say(T[lang].came(d.items.length - had), true, to);
 }
 // a slip of paper with a short message; with an address it can be tapped
 let slipTimer = 0;
@@ -349,8 +266,6 @@ function say(text, long, to) {
   const s = el('p', { className: 'slip', role: 'status' }, to ? el('a', { href: to, onclick: () => { s.remove(); if (location.hash === to) route(); } }, text, arrow()) : text); document.body.append(s);
   slipTimer = setTimeout(() => s.remove(), to ? 9000 : long ? 4600 : 2000);
 }
-const plus = (label) => { const b = el('button', { type: 'button', className: 'plus' + (asking ? ' busy' : order ? ' wait' : ''), title: t('plus'), onclick: moreStories }, svg('0 0 24 24', '<path d="M12 5v14M5 12h14"/>'), el('span', { textContent: t('plus') })); if (label) b.classList.add('wide'); return b; };
-
 // home: the front page of an issue
 function front(d) {
   const [lead, ...rest] = d.items, open = (a) => link('feed', String(d.items.indexOf(a) + 1)), source = (a) => el('small', { textContent: `${a.source}, ${day(a.date)}` });
@@ -368,9 +283,9 @@ const watch = new IntersectionObserver((es) => es.forEach((e) => { if (e.isInter
 const months = new Map(); // a month of headlines is one small file, so a day is only loaded when you open it
 async function heads(date) {
   const m = date.slice(0, 7), key = m + fresh;
-  if (!months.has(key)) months.set(key, json(`editions/heads/${m}.json?t=${fresh}.${opened[fresh] || 1}`).catch(() => { months.delete(key); return {}; }));
-  const h = await months.get(key), sets = [date, ...Array.from({ length: (opened[date] || 1) - 1 }, (_, i) => `${date}.${i + 2}`)];
-  if (sets.every((k) => h[k])) return sets.flatMap((k) => h[k]).map(([cat, en, ko]) => ({ cat, en, ko }));
+  if (!months.has(key)) months.set(key, json(`editions/heads/${m}.json?t=${fresh}`).catch(() => { months.delete(key); return {}; }));
+  const h = await months.get(key);
+  if (h[date]) return h[date].map(([cat, en, ko]) => ({ cat, en, ko }));
   return (await read(date)).items.map((a) => ({ cat: a.cat, en: a.en.title, ko: a.ko.title }));
 }
 function issue(date) {
@@ -486,7 +401,7 @@ $('reel').addEventListener('scroll', () => { if (now.view === 'feed' && !$('reel
 $('page').addEventListener('scroll', () => { if (!$('page').hidden) heights[location.hash] = $('page').scrollTop; }, { passive: true });
 document.fonts?.addEventListener?.('loadingdone', posters);
 addEventListener('resize', () => { stopTear(); if (now.view === 'feed') posters(); if (now.view === 'feed') $('reel').scrollTop = (places[reelKey] || 0) * $('reel').clientHeight; });
-// The page keeps itself up to date: a new issue, ordered stories, and new versions of the site itself.
+// The page keeps itself up to date: a new issue and new versions of the site itself.
 const VERSION = document.querySelector('script[src*="app.js"]').src.split('v=')[1];
 if (new URLSearchParams(location.search).has('new')) history.replaceState(null, '', location.pathname + location.hash);
 async function renew() {
@@ -498,8 +413,9 @@ async function renew() {
     location.replace(`${location.pathname}?new=${v}${hash}`);
   } catch { /* offline: later */ }
 }
-const refresh = async (back) => { if (document.hidden) return; await start(); look(); if (back || now.view !== 'feed') renew(); };
+const refresh = async (back) => { if (document.hidden) return; await start(); if (back || now.view !== 'feed') renew(); };
 document.addEventListener('visibilitychange', () => refresh(true));
 addEventListener('pageshow', (e) => { if (e.persisted) refresh(true); });
 setInterval(refresh, 3 * 60 * 1000);
-nav(); start().then(look);
+for (const k of ['opened', 'order', 'code', 'folders']) try { localStorage.removeItem('newsreels.' + k); } catch { /* left over from the old + button */ }
+nav(); start();
