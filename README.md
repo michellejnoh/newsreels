@@ -6,7 +6,7 @@
 - 기사 후보와 점수: https://michellejnoh.github.io/newsreels/finder.html
 
 ## 매일 일어나는 일
-1. 새벽 4시 43분쯤 GitHub가 새 기사를 모아 점수를 매긴다 (`finder/find.py`, 결과는 `data/latest.json`).
+1. 전날 밤 11시 7분쯤 GitHub가 다음 날 신문에 쓸 새 기사를 모아 점수를 매긴다 (`finder/find.py`, 결과는 `data/latest.json`).
 2. 아침에 Claude 예약 작업이 그중 열 편을 읽고 영어와 한국어로 요약해 올린다 (`GUIDE.md`, 결과는 `editions/`).
 
 ## 바꾸고 싶을 때

@@ -1,7 +1,7 @@
 name: Find articles
 on:
   schedule:
-    - cron: "43 19 * * *" # 04:43 in Seoul
+    - cron: "7 14 * * *" # 23:07 in Seoul, for the next morning; GitHub can start hours late
   workflow_dispatch:
   push:
     paths: ["finder/find.py", "finder/sources.json", ".github/workflows/find.yml"]
