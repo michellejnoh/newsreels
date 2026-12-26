@@ -1,0 +1,335 @@
+{
+ "date": "2026-12-27",
+ "items": [
+  {
+   "cat": "society",
+   "source": "AP / PBS News",
+   "date": "2026-12-26",
+   "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
+   "pic": "hourglass",
+   "word": "expire",
+   "ipa": "/ɪkˈspaɪər/",
+   "en": {
+    "title": "Missiles hit Kyiv soon after the Christmas truce ends",
+    "body": "The 48-hour pause ran out late on December 25. About an hour later, Kyiv’s mayor reported a missile attack. Ukraine says one person died there and 13 went to hospital.",
+    "facts": [
+     "Russia says it hit a heat and power plant that supplied Ukraine’s military. Kyiv’s mayor says parts of the city lost water. Neither side’s account has been independently checked.",
+     "Officials reported deaths elsewhere too: three in Zaporizhzhia and Sloviansk, and a truck driver in Russian-held Luhansk, where the Russian-backed leader blamed a Ukrainian drone.",
+     "Russia says the truce was observed overall. Ukraine says Russia broke it many times and is now storing missiles for a bigger strike. The next pause is planned for December 31."
+    ],
+    "def": "To come to an end after a set time.",
+    "em": "Christmas truce",
+    "line": "The 48-hour pause ran out"
+   },
+   "ko": {
+    "title": "성탄절 휴전이 끝나자 키이우에 미사일",
+    "body": "48시간 휴전이 12월 25일 밤늦게 끝났다. 한 시간쯤 뒤 키이우 시장이 미사일 공격을 알렸다. 우크라이나는 1명이 숨지고 13명이 입원했다고 밝혔다.",
+    "facts": [
+     "러시아는 우크라이나군에 전력을 대던 열병합 발전소를 쳤다고 했다. 키이우 시장은 일부 지역의 물이 끊겼다고 했다. 양쪽 말 모두 따로 검증되지는 않았다.",
+     "다른 곳에서도 사망 보고가 나왔다. 자포리자와 슬로비안스크에서 3명, 러시아가 점령한 루한스크에서는 트럭 기사 1명이다. 그곳 친러 당국은 우크라이나 드론 탓이라고 했다.",
+     "러시아는 휴전이 대체로 지켜졌다고 했다. 우크라이나는 러시아가 여러 번 어겼고 더 큰 공격을 위해 미사일을 모은다고 했다. 다음 휴전은 12월 31일로 잡혀 있다."
+    ],
+    "def": "정해진 기간이 지나 끝나다.",
+    "em": "성탄절 휴전",
+    "line": "48시간 휴전이 12월 25일 밤늦게 끝났다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "The Conversation / ScienceDaily",
+   "date": "2026-12-26",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+   "pic": "wave",
+   "word": "formalize",
+   "ipa": "/ˈfɔːrməlaɪz/",
+   "en": {
+    "title": "A 17-million-line proof that no human understands yet",
+    "body": "Levent Alpöge, a mathematician at the AI company Anthropic, says he has proved the generalized Riemann hypothesis with AI help. It is a famous idea linked to prime numbers.",
+    "facts": [
+     "He gave the proof as over 17 million lines of Lean, a language that lets a computer check each step. His tries at writing it in English passed 250,000 pages.",
+     "Groups behind Lean say they believe it is correct. Mathematician Daniel Litt calls it very likely right, but adds that no human understands it yet.",
+     "Passing a computer check is not the final word, writes Melissa Lee of Monash University, as the question may have been typed in wrongly. A 940-page human proof also ran into problems."
+    ],
+    "def": "To write something in exact rules, so that each step can be checked.",
+    "em": "17-million-line proof",
+    "line": "proved the generalized Riemann hypothesis"
+   },
+   "ko": {
+    "title": "아직 아무도 이해하지 못한 1700만 줄 증명",
+    "body": "AI 회사 앤트로픽의 수학자 레벤트 알푀게가 AI의 도움으로 일반화된 리만 가설을 증명했다고 밝혔다. 소수와 이어진 유명한 문제다.",
+    "facts": [
+     "증명은 컴퓨터가 단계마다 맞는지 확인하는 언어 ‘린’으로 1700만 줄이 넘는다. 영어로 풀어 쓰려 했더니 25만 쪽을 넘겼다고 한다.",
+     "린을 만들고 가꾸는 단체들은 증명이 맞다고 본다. 수학자 대니얼 리트도 맞을 가능성이 아주 크다고 했지만, 아직 이해한 사람은 없다고 덧붙였다.",
+     "글을 쓴 모내시대의 멀리사 리는 컴퓨터 검사만으로는 부족하다고 말한다. 문제를 잘못 옮겨 적었을 수도 있어서다. 사람이 쓴 940쪽짜리 증명에서도 문제가 나왔다."
+    ],
+    "def": "단계마다 확인할 수 있게 엄밀히 쓰다.",
+    "em": "1700만 줄 증명",
+    "line": "일반화된 리만 가설을 증명했다"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Language Magazine",
+   "date": "2026-12-23",
+   "url": "https://languagemagazine.com/2026/12/23/multilingual-public-resources-erased",
+   "pic": "type",
+   "word": "rescind",
+   "ipa": "/rɪˈsɪnd/",
+   "en": {
+    "title": "US agencies take down pages in other languages",
+    "body": "A report by an immigrant rights group counted 5,144 government resources in languages other than English. By May 2026, 1,984 of them were gone.",
+    "facts": [
+     "The National Immigration Law Center says the number of languages fell from 123 to 96. It reports that the housing department removed everything it had in other languages.",
+     "The change follows a March 2025 order making English the official language. The Justice Department says fewer translations will cut costs and help newcomers learn English and fit in.",
+     "The center wants Congress to reverse the order. Services required by law, such as those for voting and health care, must stay. The article includes no reply from the government."
+    ],
+    "def": "To officially end a law, rule or decision.",
+    "em": "other languages",
+    "line": "1,984 of them were gone"
+   },
+   "ko": {
+    "title": "미국 정부 누리집에서 사라지는 다른 언어들",
+    "body": "한 이민자 권리 단체가 영어 아닌 언어로 된 정부 자료 5,144건을 살폈다. 2026년 5월까지 그 가운데 1,984건이 사라졌다.",
+    "facts": [
+     "전국이민법센터는 자료에 쓰인 언어가 123개에서 96개로 줄었다고 했다. 주택도시개발부는 다른 언어로 된 자료를 모두 없앴다고 한다.",
+     "2025년 3월 영어를 공용어로 정한 행정명령에 따른 변화다. 법무부는 번역을 줄이면 비용이 덜 들고 새로 온 사람들이 영어를 배워 어울리는 데 도움이 된다고 말한다.",
+     "센터는 의회가 명령을 되돌리기를 바란다. 투표나 의료처럼 법이 정한 언어 지원은 남겨야 한다. 이 기사에는 정부의 답변이 실려 있지 않다."
+    ],
+    "def": "법이나 결정을 공식으로 거두다.",
+    "em": "다른 언어",
+    "line": "1,984건이 사라졌다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "PsyPost",
+   "date": "2026-12-22",
+   "url": "https://www.psypost.org/trained-musicians-vs-untrained-listeners-psychologists-found-the-gap-vanishes-on-a-skill-most-people-assume-takes-lessons/",
+   "pic": "keys",
+   "word": "intuitive",
+   "ipa": "/ɪnˈtuːɪtɪv/",
+   "en": {
+    "title": "You may know where a tune is going without lessons",
+    "body": "Researchers cut up piano pieces by Tchaikovsky and mixed the parts. People with no training picked the right ending as well as musicians did.",
+    "facts": [
+     "The University of Rochester team tested 108 adults in each experiment. Half were musicians with at least five years of training. Longer unbroken stretches helped both groups.",
+     "Training still mattered. Musicians remembered the music better overall, and they were better at saying how badly a piece had been mixed up.",
+     "The study used only Western classical piano, so other kinds of music are untested. It appeared in the journal Psychological Science."
+    ],
+    "def": "Known or understood by feeling, without needing to think it through.",
+    "em": "without lessons",
+    "line": "picked the right ending as well as musicians did"
+   },
+   "ko": {
+    "title": "배우지 않아도 다음 가락을 알아맞히는 귀",
+    "body": "연구진이 차이콥스키의 피아노곡을 잘라 뒤섞었다. 음악을 배운 적 없는 사람도 이어질 끝부분을 음악가만큼 잘 골라냈다.",
+    "facts": [
+     "로체스터 대학 연구진은 실험마다 어른 108명을 시험했다. 절반은 5년 넘게 배운 음악가였다. 끊기지 않은 부분이 길수록 두 집단 모두 더 잘 맞혔다.",
+     "그래도 배운 차이는 있었다. 음악가는 곡을 전반적으로 더 잘 기억했고, 곡이 얼마나 심하게 뒤섞였는지도 더 잘 알아챘다.",
+     "서양 클래식 피아노곡만 썼기 때문에 다른 음악에서도 같은지는 알 수 없다. 연구는 학술지 ‘사이컬로지컬 사이언스’에 실렸다."
+    ],
+    "def": "따져 보지 않고도 느낌으로 아는.",
+    "em": "다음 가락",
+    "line": "음악가만큼 잘 골라냈다"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "The Marginalian",
+   "date": "2026-12-23",
+   "url": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
+   "pic": "spark",
+   "word": "enchantment",
+   "ipa": "/ɪnˈtʃæntmənt/",
+   "en": {
+    "title": "What Tolkien and Auden knew about being enchanted",
+    "body": "Essayist Maria Popova asks how to tell a true spell from a false one when we fall in love. Her main guide is Patrick Curry’s book Art and Enchantment.",
+    "facts": [
+     "Tolkien thought people need enchantment as much as the body needs sunlight. The poet W.H. Auden warned that true spells fade, while a false one can last a lifetime.",
+     "Curry says enchantment happens to you and cannot be forced. He thinks it grows from difference, not sameness, and that enchanted love does not try to own the other person.",
+     "This is a personal essay built on other writers’ words, not on studies. Popova offers no opposing view."
+    ],
+    "def": "A feeling of being under a spell, full of wonder.",
+    "em": "being enchanted",
+    "line": "a true spell from a false one"
+   },
+   "ko": {
+    "title": "톨킨과 오든이 말하는 ‘마법에 걸린 마음’",
+    "body": "에세이스트 마리아 포포바는 사랑에 빠질 때 진짜 마법과 가짜 마법을 어떻게 가릴지 묻는다. 패트릭 커리의 책 ‘예술과 매혹’이 길잡이다.",
+    "facts": [
+     "톨킨은 몸에 햇빛이 필요하듯 사람에게는 매혹이 필요하다고 보았다. 시인 오든은 진짜 마법은 옅어지지만 가짜는 평생 갈 수도 있다고 경고했다.",
+     "커리는 매혹이 저절로 찾아오며 억지로 만들 수 없다고 말한다. 또 닮음이 아니라 다름에서 생기고, 매혹된 사랑은 상대를 가지려 하지 않는다고 본다.",
+     "연구 결과가 아니라 다른 작가들의 말을 엮어 쓴 개인적인 에세이다. 다른 의견은 따로 다루지 않는다."
+    ],
+    "def": "마법에 걸린 듯 마음을 빼앗긴 상태.",
+    "em": "마법에 걸린 마음",
+    "line": "진짜 마법과 가짜 마법"
+   }
+  },
+  {
+   "cat": "society",
+   "source": "AFP / Dawn",
+   "date": "2026-12-26",
+   "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile",
+   "pic": "globe",
+   "word": "exile",
+   "ipa": "/ˈɛɡzaɪl/",
+   "en": {
+    "title": "Bangladesh is tense as Sheikh Hasina plans a return",
+    "body": "The former prime minister’s party says she will try to cross from India on Monday. She fled in 2024, and a court has since sentenced her to death while she was away.",
+    "facts": [
+     "The case is about the 2024 crackdown on protests, in which the UN estimates about 1,400 people were killed. Hasina, 79, denies the charges and calls the trial a legal joke.",
+     "Police say about 15,000 of her supporters gathered in Faridpur, some with weapons. Her party called for a big turnout. A local leader of the rival BNP says its side is on standby.",
+     "Police and rights groups say political clashes have killed at least 26 people since November. New checkpoints stand near the border. It is not certain that she will come."
+    ],
+    "def": "Living outside your own country because you cannot safely go back.",
+    "em": "plans a return",
+    "line": "she will try to cross from India"
+   },
+   "ko": {
+    "title": "하시나 전 총리 귀국 예고에 긴장한 방글라데시",
+    "body": "셰이크 하시나 전 총리의 당은 그가 월요일에 인도에서 국경을 넘으려 한다고 밝혔다. 그는 2024년에 나라를 떠났고, 법원은 본인 없이 사형을 선고했다.",
+    "facts": [
+     "2024년 시위 진압을 두고 열린 재판이다. 유엔은 당시 약 1,400명이 숨진 것으로 추산한다. 79세인 하시나는 혐의를 부인하며 재판이 법의 웃음거리라고 말한다.",
+     "경찰은 파리드푸르에 지지자 약 1만 5천 명이 모였고 일부는 무기를 들었다고 했다. 당은 많이 나와 달라고 했다. 경쟁 정당 BNP의 지역 간부는 막을 준비를 했다고 한다.",
+     "경찰과 인권 단체는 11월부터 정치 충돌로 적어도 26명이 숨졌다고 말한다. 국경 근처에는 검문소가 새로 생겼다. 그가 정말 올지는 확실하지 않다."
+    ],
+    "def": "돌아갈 수 없어 다른 나라에서 사는 일.",
+    "em": "귀국 예고",
+    "line": "인도에서 국경을 넘으려 한다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "arXiv",
+   "date": "2026-11-12",
+   "url": "https://arxiv.org/pdf/2611.16527",
+   "pic": "columns",
+   "word": "proposition",
+   "ipa": "/ˌprɑːpəˈzɪʃən/",
+   "en": {
+    "title": "AI rewrote all of Euclid, and it has its own style",
+    "body": "Researchers asked AI models to prove all 465 statements in Euclid’s Elements again. The models resembled one another more than they resembled Euclid.",
+    "facts": [
+     "About 40 percent of the AI’s references went back to basic definitions and rules. In the human text it was 13 percent. The authors call this building from the ground up.",
+     "The AI proofs were usually longer. One model averaged 702 words and another 375, against 314 in the English translation of Euclid.",
+     "The human side is just one old book in one translation, and an AI helped sort the proofs. The authors say modern math still needs testing. This is an early paper on arXiv."
+    ],
+    "def": "A statement in math that is to be proved.",
+    "em": "its own style",
+    "line": "resembled one another more"
+   },
+   "ko": {
+    "title": "유클리드를 다시 증명한 AI에게는 버릇이 있다",
+    "body": "연구진이 AI 모델들에게 유클리드 ‘원론’의 명제 465개를 모두 다시 증명하게 했다. AI끼리는 서로 닮았지만 유클리드와는 덜 닮았다.",
+    "facts": [
+     "AI가 근거로 든 것의 약 40%는 정의와 공리 같은 맨 처음 규칙이었다. 사람의 글에서는 13%였다. 연구진은 이를 바닥부터 쌓아 올리는 방식이라고 부른다.",
+     "AI의 증명은 대체로 더 길었다. 한 모델은 평균 702단어, 다른 모델은 375단어를 썼다. 유클리드의 영어 번역본은 평균 314단어다.",
+     "사람 쪽 자료는 옛 책 한 권의 번역본 하나뿐이고, 증명을 분류할 때도 AI를 썼다. 연구진은 현대 수학에서도 같은지 더 살펴야 한다고 말한다. 아카이브에 먼저 올린 논문이다."
+    ],
+    "def": "수학에서 증명해야 할 문장.",
+    "em": "버릇",
+    "line": "AI끼리는 서로 닮았지만"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Mental Floss",
+   "date": "2026-12-01",
+   "url": "https://mentalfloss.com/language/words/slopaganda-oxford-word-year-2026",
+   "pic": "mic",
+   "word": "portmanteau",
+   "ipa": "/pɔːrtˈmæntoʊ/",
+   "en": {
+    "title": "Oxford’s word of the year is ‘slopaganda’",
+    "body": "It joins slop and propaganda. Oxford uses it for poor-quality propaganda that is made with AI and spread widely online.",
+    "facts": [
+     "The word is older than it looks. Mental Floss traces it to a 1925 magazine, where it was about Hollywood gossip. An academic paper gave it the AI meaning in 2025.",
+     "It beat doomerism, microdrama and post-literate. Oxford studies billions of words and also holds a public vote. Last year’s choice was rage bait.",
+     "Oxford’s Casper Grathwohl says it shows growing worry about AI content that plays on feelings. Other dictionaries chose differently: Cambridge went with human."
+    ],
+    "def": "A new word made by joining parts of two words.",
+    "em": "slopaganda",
+    "line": "It joins slop and propaganda"
+   },
+   "ko": {
+    "title": "옥스퍼드가 뽑은 올해의 단어 ‘슬로파간다’",
+    "body": "‘슬롭’과 ‘프로파간다’를 합친 말이다. 옥스퍼드는 AI로 만들어 온라인에 널리 퍼뜨리는 질 낮은 선전물을 이렇게 부른다.",
+    "facts": [
+     "보기보다 오래된 말이다. 멘털 플로스에 따르면 1925년 한 잡지에서 할리우드 소문을 가리켜 처음 썼다. AI와 이어진 뜻은 2025년 학술 논문에서 나왔다.",
+     "둠어리즘, 마이크로드라마, 포스트 리터럿을 제치고 뽑혔다. 옥스퍼드는 수십억 개의 낱말을 살피고 대중 투표도 한다. 지난해 단어는 ‘분노 미끼’였다.",
+     "옥스퍼드의 캐스퍼 그래스월은 감정을 건드리는 AI 콘텐츠에 대한 걱정이 담겼다고 말한다. 다른 사전의 선택은 달라서, 케임브리지는 ‘인간’을 골랐다."
+    ],
+    "def": "두 낱말의 일부를 합쳐 만든 말.",
+    "em": "슬로파간다",
+    "line": "질 낮은 선전물"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "The Quietus",
+   "date": "2026-12-23",
+   "url": "https://thequietus.com/culture/books/lingua-ignota-shaman/",
+   "pic": "candle",
+   "word": "alter ego",
+   "ipa": "/ˌɔːltər ˈiːɡoʊ/",
+   "en": {
+    "title": "Can a singer do the work of a shaman?",
+    "body": "From 2017 to 2023, Kristin Hayter sang about deep personal pain under the name Lingua Ignota. Writer David Bramwell hears her songs as a journey into the dark and back.",
+    "facts": [
+     "The name comes from the medieval nun Hildegard of Bingen. For newcomers, Bramwell suggests starting with the album Caligula.",
+     "Hayter calls her songs survivor anthems. She ended the project, saying she was retiring the pain with it. In 2023 she returned as Reverend Kristin Michael Hayter with the album Saved!",
+     "The essay comes from Bramwell’s book Ghosts of the Medicine Show. He writes as a devoted fan, and the shaman idea is his way of listening, not something he proves."
+    ],
+    "def": "A second self or character that a person takes on.",
+    "em": "work of a shaman",
+    "line": "a journey into the dark and back"
+   },
+   "ko": {
+    "title": "가수가 샤먼의 일을 할 수 있을까",
+    "body": "크리스틴 헤이터는 2017년부터 2023년까지 ‘링구아 이그노타’라는 이름으로 깊은 아픔을 노래했다. 작가 데이비드 브램웰은 이를 어둠에 다녀오는 여행으로 듣는다.",
+    "facts": [
+     "이름은 중세 수녀 힐데가르트 폰 빙엔에게서 따왔다. 브램웰은 처음 듣는 사람에게 음반 ‘칼리굴라’를 권한다.",
+     "헤이터는 자기 노래를 살아남은 이들의 노래라고 부른다. 아픔도 함께 내려놓겠다며 활동을 끝낸 뒤, 2023년에 새 이름으로 음반 ‘세이브드!’를 냈다.",
+     "브램웰의 책 ‘고스츠 오브 더 메디신 쇼’에서 뽑은 글이다. 그는 열렬한 팬으로서 썼고, 샤먼이라는 말은 증명이 아니라 그가 음악을 듣는 방식이다."
+    ],
+    "def": "한 사람이 내세우는 또 다른 자아.",
+    "em": "샤먼의 일",
+    "line": "어둠에 다녀오는 여행"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "The Film Stage",
+   "date": "2026-12-09",
+   "url": "https://thefilmstage.com/quentin-tarantinos-novel-the-adventures-of-cliff-booth-is-the-darker-greater-sequel-to-once-upon-a-time-in-hollywood/",
+   "pic": "cassette",
+   "word": "sequel",
+   "ipa": "/ˈsiːkwəl/",
+   "en": {
+    "title": "Tarantino’s Cliff Booth novel, set beside the film",
+    "body": "David Fincher directed the film about the stuntman Cliff Booth. Quentin Tarantino, who wrote it, also wrote the novel. Critic Nick Newman prefers the book.",
+    "facts": [
+     "The script began at 230 pages, and the film runs 140 minutes. The 246-page novel has room for longer fights and gives Cliff’s fate a stronger reason, Newman says.",
+     "The book feels closer to Once Upon a Time in Hollywood, he writes, because the actor Rick Dalton appears again. One chapter comes from a made-up book about Rick.",
+     "Newman has complaints too. He calls the first chapter just cute and wishes the book strayed further from the film. This is one critic’s opinion."
+    ],
+    "def": "A book or film that continues an earlier story.",
+    "em": "Cliff Booth novel",
+    "line": "prefers the book"
+   },
+   "ko": {
+    "title": "타란티노의 새 소설, 영화와 나란히 읽기",
+    "body": "스턴트맨 클리프 부스를 그린 영화는 데이비드 핀처가 감독했다. 각본을 쓴 쿠엔틴 타란티노는 소설도 썼다. 평론가 닉 뉴먼은 소설이 더 낫다고 말한다.",
+    "facts": [
+     "각본은 처음에 230쪽이었고 영화는 140분이다. 246쪽 소설은 싸움 장면을 더 길게 담고, 클리프의 운명에도 더 묵직한 이유를 준다고 뉴먼은 말한다.",
+     "배우 릭 돌턴이 다시 나와서 ‘원스 어폰 어 타임 인 할리우드’와 더 곧게 이어진다고 한다. 릭을 다룬 가상의 책에서 가져온 장도 하나 있다.",
+     "아쉬운 점도 짚었다. 첫 장은 그저 귀여운 정도이고, 영화에서 더 멀리 벗어났어도 좋았다는 것이다. 평론가 한 사람의 의견이다."
+    ],
+    "def": "앞선 이야기를 이어 가는 작품.",
+    "em": "새 소설",
+    "line": "소설이 더 낫다고"
+   }
+  }
+ ]
+}
