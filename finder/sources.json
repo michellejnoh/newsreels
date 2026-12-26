@@ -381,24 +381,6 @@
           "trust": 8
         },
         {
-          "name": "Yonhap News",
-          "url": "https://en.yna.co.kr/RSS/politics.xml",
-          "trust": 8,
-          "home": true
-        },
-        {
-          "name": "The Korea Times",
-          "url": "https://feed.koreatimes.co.kr/k/politics.xml",
-          "trust": 7,
-          "home": true
-        },
-        {
-          "name": "Korea JoongAng Daily",
-          "url": "https://koreajoongangdaily.joins.com/xmls/joins",
-          "trust": 7,
-          "home": true
-        },
-        {
           "name": "The Hankyoreh",
           "url": "https://english.hani.co.kr/rss/english_edition/",
           "trust": 7,
@@ -655,14 +637,8 @@
         },
         {
           "name": "Daily Dot",
-          "url": "https://www.dailydot.com/feed/",
-          "trust": 6
-        },
-        {
-          "name": "Daily Dot",
           "url": "https://www.dailydot.com/memes/feed/",
-          "trust": 6,
-          "all": true
+          "trust": 6
         },
         {
           "name": "Mashable",
