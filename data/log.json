@@ -25,16 +25,34 @@
    "items": 10
   },
   {
+   "url": "https://en.sedaily.com/rss/politics",
+   "items": 50
+  },
+  {
    "url": "https://en.yna.co.kr/RSS/news.xml",
    "items": 97
   },
   {
+   "url": "https://en.yna.co.kr/RSS/politics.xml",
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://english.hani.co.kr/rss/english_edition/",
+   "items": 30
+  },
+  {
+   "url": "https://feed.koreatimes.co.kr/k/politics.xml",
+   "items": 0,
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-   "items": 27
+   "items": 30
   },
   {
    "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-   "items": 72
+   "items": 71
   },
   {
    "url": "https://feeds.npr.org/1004/rss.xml",
@@ -57,12 +75,29 @@
    "items": 10
   },
   {
+   "url": "https://gogumafarm.kr/feed/",
+   "items": 12
+  },
+  {
+   "url": "https://knowyourmeme.com/newsfeed.rss",
+   "items": 4
+  },
+  {
+   "url": "https://koreajoongangdaily.joins.com/xmls/joins",
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  {
    "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
    "items": 13
   },
   {
    "url": "https://lithub.com/feed/",
    "items": 10
+  },
+  {
+   "url": "https://mashable.com/feeds/rss/all",
+   "items": 100
   },
   {
    "url": "https://news.mit.edu/rss/topic/language",
@@ -94,11 +129,11 @@
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
-   "items": 31
+   "items": 30
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-   "items": 54
+   "items": 53
   },
   {
    "url": "https://terrytao.wordpress.com/feed/",
@@ -139,6 +174,14 @@
   {
    "url": "https://www.cbsnews.com/latest/rss/world",
    "items": 30
+  },
+  {
+   "url": "https://www.dailydot.com/feed/",
+   "items": 10
+  },
+  {
+   "url": "https://www.dailydot.com/memes/feed/",
+   "items": 10
   },
   {
    "url": "https://www.france24.com/en/rss",
@@ -226,6 +269,10 @@
    "items": 20
   },
   {
+   "url": "https://www.theguardian.com/technology/internet/rss",
+   "items": 20
+  },
+  {
    "url": "https://www.theguardian.com/world/rss",
    "items": 45
   },
@@ -239,11 +286,12 @@
   }
  ],
  "found": {
-  "linguistics": 6,
-  "music": 65,
-  "society": 107,
-  "math": 12,
-  "literature": 47
+  "linguistics": 3,
+  "music": 59,
+  "politics": 124,
+  "math": 7,
+  "literature": 44,
+  "memes": 18
  },
  "signals": {
   "mastodon": "ok, 60 links",
