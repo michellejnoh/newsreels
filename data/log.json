@@ -33,18 +33,8 @@
    "items": 97
   },
   {
-   "url": "https://en.yna.co.kr/RSS/politics.xml",
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
-  {
    "url": "https://english.hani.co.kr/rss/english_edition/",
    "items": 30
-  },
-  {
-   "url": "https://feed.koreatimes.co.kr/k/politics.xml",
-   "items": 0,
-   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
   },
   {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
@@ -81,11 +71,6 @@
   {
    "url": "https://knowyourmeme.com/newsfeed.rss",
    "items": 4
-  },
-  {
-   "url": "https://koreajoongangdaily.joins.com/xmls/joins",
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   {
    "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
@@ -174,10 +159,6 @@
   {
    "url": "https://www.cbsnews.com/latest/rss/world",
    "items": 30
-  },
-  {
-   "url": "https://www.dailydot.com/feed/",
-   "items": 10
   },
   {
    "url": "https://www.dailydot.com/memes/feed/",
@@ -291,7 +272,7 @@
   "politics": 124,
   "math": 7,
   "literature": 44,
-  "memes": 18
+  "memes": 8
  },
  "signals": {
   "mastodon": "ok, 60 links",
