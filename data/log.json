@@ -26,15 +26,15 @@
   },
   {
    "url": "https://en.yna.co.kr/RSS/news.xml",
-   "items": 98
+   "items": 97
   },
   {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-   "items": 23
+   "items": 27
   },
   {
    "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-   "items": 73
+   "items": 72
   },
   {
    "url": "https://feeds.npr.org/1004/rss.xml",
@@ -90,15 +90,15 @@
   },
   {
    "url": "https://rss.dw.com/rdf/rss-en-world",
-   "items": 12
+   "items": 13
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
-   "items": 30
+   "items": 31
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-   "items": 53
+   "items": 54
   },
   {
    "url": "https://terrytao.wordpress.com/feed/",
@@ -146,7 +146,7 @@
   },
   {
    "url": "https://www.koreaherald.com/rss/newsAll",
-   "items": 50
+   "items": 33
   },
   {
    "url": "https://www.livescience.com/feeds/all",
@@ -240,14 +240,14 @@
  ],
  "found": {
   "linguistics": 6,
-  "music": 67,
-  "society": 121,
-  "math": 13,
-  "literature": 52
+  "music": 65,
+  "society": 107,
+  "math": 12,
+  "literature": 47
  },
  "signals": {
   "mastodon": "ok, 60 links",
-  "wikipedia": "ok, 787 names from 2026-12-24",
+  "wikipedia": "ok, 829 names from 2026-12-25",
   "hacker_news": "0 failed"
  }
 }
