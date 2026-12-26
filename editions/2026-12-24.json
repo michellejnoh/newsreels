@@ -2,7 +2,8 @@
  "date": "2026-12-24",
  "items": [
   {
-   "cat": "society",
+   "cat": "politics",
+   "area": "world",
    "source": "Al Jazeera",
    "date": "2026-12-23",
    "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire",
@@ -167,7 +168,8 @@
    }
   },
   {
-   "cat": "society",
+   "cat": "politics",
+   "area": "world",
    "source": "Al Jazeera",
    "date": "2026-12-20",
    "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government",

@@ -27,6 +27,8 @@ KST = dt.timezone(dt.timedelta(hours=9))
 NOW = dt.datetime.now(dt.timezone.utc)
 MAX_BYTES = 6_000_000
 PER_CATEGORY, PICKS, OPENED, MIN_QUALITY = 8, 2, 20, 25
+KOREA = re.compile(r"\b(south korea\w*|seoul|lee jae.?myung|people power party|democratic party of korea|cheong wa dae|blue house|yoon suk.?yeol)\b", re.I)
+KOREA_AT_HOME = re.compile(KOREA.pattern + r"|\b(president lee|national assembly|assembly|ppp|dpk?|prosecut\w+|chief justice|constitutional court|ruling party|opposition)\b", re.I)
 
 # Gossip, crime and deaths are kept out everywhere but the news category, where they can be the news.
 GRIM = re.compile(r"\b(dies|dead at|death of|obituary|murder|arrest(ed)?|lawsuit|sues|suing|charged with|shooting|shot|killed|stabb\w+)\b", re.I)
@@ -146,11 +148,14 @@ def collect(cfg, seen, log):
                                    "date": f["date"].astimezone(KST).date().isoformat(), "blurb": f["text"].strip(), "tags": f["tags"],
                                    "fit": min(hits(head + " " + f["text"][:600], c["keywords"]), 4), "words": len(f["text"].split()),
                                    "evidence": 0, "opened": False, "read": s.get("read", True)}
+                if c.get("areas"):  # news from Korea and news from the rest of the world are chosen side by side
+                    home = KOREA_AT_HOME.search(f["title"]) if s.get("home") else None
+                    rows[f["link"]]["area"] = "kr" if home or KOREA.search(f["title"]) else "world"
         rows = list(rows.values())
         for a in rows:  # how many of our own outlets are on the same story right now
             a["near"] = len({b["source"] for b in rows if b is a or near_story(a, b)})
         new = [a for a in rows if a["age"] <= c["fresh_days"]]
-        out[cat] = new if len(new) >= 5 else rows  # a quiet week: look further back
+        out[cat] = rows if c.get("steady") and len(new) < 5 else new  # music and literature look further back in a quiet week
         log["found"][cat] = len(out[cat])
     return out
 
@@ -295,31 +300,34 @@ def main():
     links, names = mastodon(log), wikipedia(log)
     taken, result, hn_bad = set(), {}, 0
     # narrow categories choose first, so a language story in a general feed lands in linguistics
-    for cat in sorted(cfg, key=lambda c: ["math", "linguistics", "literature", "music", "society"].index(c)):
+    for cat in sorted(cfg, key=lambda c: ["math", "linguistics", "memes", "literature", "music", "politics"].index(c)):
         rows = [a for a in found[cat] if a["url"] not in taken]
         for a in rows:
             a["masto"], a["wiki"] = links.get(a["url"], 0), looked_up(a, names)
             score(a)
-        rows = sorted(rows, key=lambda r: -r["score"])
-        short, per = [], {}
-        for a in rows:
-            # half of the places are for sources that can be summarised
-            room = sum(b["read"] == a["read"] for b in short) < OPENED // 2 or len(short) >= OPENED
-            if per.get(a["source"], 0) < 4 and room and len(short) < OPENED:
-                short.append(a)
-                per[a["source"]] = per.get(a["source"], 0) + 1
-        with cf.ThreadPoolExecutor(6) as ex:
-            list(ex.map(open_article, short))
-        for a in short:
-            try:
-                a["hn"], a["hn_comments"] = hacker_news(a)
-            except Exception:
-                hn_bad += 1
-            score(a)
-        result[cat] = choose(short)
+        result[cat], every = [], rows
+        for area in (("kr", "world") if cfg[cat].get("areas") else (None,)):
+            rows = [a for a in every if a.get("area") == area]
+            rows = sorted(rows, key=lambda r: -r["score"])
+            short, per = [], {}
+            for a in rows:
+                # half of the places are for sources that can be summarised
+                room = sum(b["read"] == a["read"] for b in short) < OPENED // 2 or len(short) >= OPENED
+                if per.get(a["source"], 0) < 4 and room and len(short) < OPENED:
+                    short.append(a)
+                    per[a["source"]] = per.get(a["source"], 0) + 1
+            with cf.ThreadPoolExecutor(6) as ex:
+                list(ex.map(open_article, short))
+            for a in short:
+                try:
+                    a["hn"], a["hn_comments"] = hacker_news(a)
+                except Exception:
+                    hn_bad += 1
+                score(a)
+            result[cat] += choose(short)
         taken |= {a["url"] for a in result[cat]}
     log["signals"]["hacker_news"] = f"{hn_bad} failed"
-    keep = ("title", "url", "source", "date", "score", "quality", "heat", "words", "opened", "read", "hn", "hn_comments", "near", "wiki", "masto", "parts", "pick")
+    keep = ("title", "url", "source", "date", "score", "quality", "heat", "words", "opened", "read", "hn", "hn_comments", "near", "wiki", "masto", "parts", "pick", "area")
     out = {"date": today.isoformat(), "made": NOW.isoformat(timespec="seconds"),
            "categories": {c: [{k: a[k] for k in keep if k in a} for a in result[c]] for c in cfg}}
     if not any(out["categories"].values()):

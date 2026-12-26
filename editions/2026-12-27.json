@@ -2,7 +2,8 @@
  "date": "2026-12-27",
  "items": [
   {
-   "cat": "society",
+   "cat": "politics",
+   "area": "world",
    "source": "AP / PBS News",
    "date": "2026-12-26",
    "url": "https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1",
@@ -101,6 +102,39 @@
    }
   },
   {
+   "cat": "memes",
+   "source": "Mobiinside",
+   "date": "2026-12-21",
+   "url": "https://www.mobiinside.co.kr/2026/12/21/ijangnim-meme-brand-script-template/",
+   "pic": "smile",
+   "word": "quirk",
+   "ipa": "/kwɜːrk/",
+   "en": {
+    "title": "In this town, your favorite person is the village chief",
+    "body": "Koreans are filling in one sentence: ‘In this town, the chief is ___.’ The chief’s small habits then become the rules of an imaginary village.",
+    "facts": [
+     "It began with a Roblox video on TikTok on November 13 that opened with ‘In this town…’. It reportedly passed 36 million views in six days.",
+     "How to use it: name a person, a pet or a character as chief, then add a few odd rules only that village would have. Admitting one weakness makes it funnier.",
+     "Official accounts such as ENHYPEN and TVING have joined in. The writer warns that a month-old joke is harder to stand out with, and that real people should be asked first."
+    ],
+    "def": "A small, unusual habit that makes someone different.",
+    "em": "village chief",
+    "line": "small habits then become the rules"
+   },
+   "ko": {
+    "title": "이 마을에서는 이장님이 내 최애임",
+    "body": "‘이 마을에서는 이장님이 ○○임’의 빈칸을 채우는 놀이다. 이장님의 사소한 버릇이 상상 속 마을의 규칙이 된다.",
+    "facts": [
+     "11월 13일 틱톡에 올라온 로블록스 영상이 시작이다. ‘In this town…’으로 말문을 열며, 6일 만에 3,600만 회를 넘겼다고 전해진다.",
+     "쓰는 법: 사람이나 반려동물, 캐릭터를 이장님으로 세우고 그 마을에만 있는 규칙을 몇 줄 붙인다. 약점을 하나 고백하면 더 재미있다.",
+     "엔하이픈과 티빙 같은 공식 계정도 따라 했다. 글쓴이는 나온 지 한 달이 넘어 눈에 띄기 어렵고, 실존 인물은 동의를 구하라고 말한다."
+    ],
+    "def": "그 사람만의 작고 별난 버릇.",
+    "em": "이장님",
+    "line": "사소한 버릇이 상상 속 마을의 규칙"
+   }
+  },
+  {
    "cat": "music",
    "source": "PsyPost",
    "date": "2026-12-22",
@@ -167,102 +201,70 @@
    }
   },
   {
-   "cat": "society",
-   "source": "AFP / Dawn",
+   "cat": "politics",
+   "area": "kr",
+   "source": "Financial News",
    "date": "2026-12-26",
-   "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile",
-   "pic": "globe",
-   "word": "exile",
-   "ipa": "/ˈɛɡzaɪl/",
-   "en": {
-    "title": "Bangladesh is tense as Sheikh Hasina plans a return",
-    "body": "The former prime minister’s party says she will try to cross from India on Monday. She fled in 2024, and a court has since sentenced her to death while she was away.",
-    "facts": [
-     "The case is about the 2024 crackdown on protests, in which the UN estimates about 1,400 people were killed. Hasina, 79, denies the charges and calls the trial a legal joke.",
-     "Police say about 15,000 of her supporters gathered in Faridpur, some with weapons. Her party called for a big turnout. A local leader of the rival BNP says its side is on standby.",
-     "Police and rights groups say political clashes have killed at least 26 people since November. New checkpoints stand near the border. It is not certain that she will come."
-    ],
-    "def": "Living outside your own country because you cannot safely go back.",
-    "em": "plans a return",
-    "line": "she will try to cross from India"
-   },
-   "ko": {
-    "title": "하시나 전 총리 귀국 예고에 긴장한 방글라데시",
-    "body": "셰이크 하시나 전 총리의 당은 그가 월요일에 인도에서 국경을 넘으려 한다고 밝혔다. 그는 2024년에 나라를 떠났고, 법원은 본인 없이 사형을 선고했다.",
-    "facts": [
-     "2024년 시위 진압을 두고 열린 재판이다. 유엔은 당시 약 1,400명이 숨진 것으로 추산한다. 79세인 하시나는 혐의를 부인하며 재판이 법의 웃음거리라고 말한다.",
-     "경찰은 파리드푸르에 지지자 약 1만 5천 명이 모였고 일부는 무기를 들었다고 했다. 당은 많이 나와 달라고 했다. 경쟁 정당 BNP의 지역 간부는 막을 준비를 했다고 한다.",
-     "경찰과 인권 단체는 11월부터 정치 충돌로 적어도 26명이 숨졌다고 말한다. 국경 근처에는 검문소가 새로 생겼다. 그가 정말 올지는 확실하지 않다."
-    ],
-    "def": "돌아갈 수 없어 다른 나라에서 사는 일.",
-    "em": "귀국 예고",
-    "line": "인도에서 국경을 넘으려 한다"
-   }
-  },
-  {
-   "cat": "math",
-   "source": "arXiv",
-   "date": "2026-11-12",
-   "url": "https://arxiv.org/pdf/2611.16527",
+   "url": "https://en.fnnews.com/news/202612262212382573",
    "pic": "columns",
-   "word": "proposition",
-   "ipa": "/ˌprɑːpəˈzɪʃən/",
+   "word": "filibuster",
+   "ipa": "/ˈfɪlɪbʌstər/",
    "en": {
-    "title": "AI rewrote all of Euclid, and it has its own style",
-    "body": "Researchers asked AI models to prove all 465 statements in Euclid’s Elements again. The models resembled one another more than they resembled Euclid.",
+    "title": "Eight Korean laws may run out in a year-end standoff",
+    "body": "President Lee asked the main opposition to stop its filibuster on December 26. Eight bills that extend expiring laws, one on youth jobs, are waiting for a vote.",
     "facts": [
-     "About 40 percent of the AI’s references went back to basic definitions and rules. In the human text it was 13 percent. The authors call this building from the ground up.",
-     "The AI proofs were usually longer. One model averaged 702 words and another 375, against 314 in the English translation of Euclid.",
-     "The human side is just one old book in one translation, and an AI helped sort the proofs. The authors say modern math still needs testing. This is an early paper on arXiv."
+     "The People Power Party decided on December 23 to filibuster all eight bills. It is protesting the impeachment of Chief Justice Cho Hee-dae, which it calls unconstitutional.",
+     "The ruling Democratic Party says the two sides had agreed to pass the bills in December. It accuses the opposition of holding young people’s jobs hostage.",
+     "The opposition says the president and the ruling party caused the deadlock. A session is expected on December 29, but passing all eight by the end of the year would be difficult."
     ],
-    "def": "A statement in math that is to be proved.",
-    "em": "its own style",
-    "line": "resembled one another more"
+    "def": "A very long speech or debate used to delay a vote.",
+    "em": "year-end standoff",
+    "line": "one on youth jobs"
    },
    "ko": {
-    "title": "유클리드를 다시 증명한 AI에게는 버릇이 있다",
-    "body": "연구진이 AI 모델들에게 유클리드 ‘원론’의 명제 465개를 모두 다시 증명하게 했다. AI끼리는 서로 닮았지만 유클리드와는 덜 닮았다.",
+    "title": "연말 대치에 갇힌 법 8건, 곧 효력 잃나",
+    "body": "이재명 대통령이 12월 26일 국민의힘에 필리버스터를 거둬 달라고 했다. 청년 고용법 등 곧 끝나는 법을 연장할 법안 8건이 표결을 기다린다.",
     "facts": [
-     "AI가 근거로 든 것의 약 40%는 정의와 공리 같은 맨 처음 규칙이었다. 사람의 글에서는 13%였다. 연구진은 이를 바닥부터 쌓아 올리는 방식이라고 부른다.",
-     "AI의 증명은 대체로 더 길었다. 한 모델은 평균 702단어, 다른 모델은 375단어를 썼다. 유클리드의 영어 번역본은 평균 314단어다.",
-     "사람 쪽 자료는 옛 책 한 권의 번역본 하나뿐이고, 증명을 분류할 때도 AI를 썼다. 연구진은 현대 수학에서도 같은지 더 살펴야 한다고 말한다. 아카이브에 먼저 올린 논문이다."
+     "국민의힘은 23일 여덟 건 모두에 필리버스터를 하기로 했다. 조희대 대법원장 탄핵에 대한 항의이며, 탄핵이 위헌이라고 주장한다.",
+     "민주당은 12월 안에 처리하기로 이미 합의했었다고 말한다. 야당이 청년 일자리를 볼모로 잡았다고 비판했다.",
+     "국민의힘은 대통령과 여당에 책임이 있다고 맞선다. 본회의는 29일로 예상되지만 여덟 건을 연말까지 다 통과시키기는 어렵다."
     ],
-    "def": "수학에서 증명해야 할 문장.",
-    "em": "버릇",
-    "line": "AI끼리는 서로 닮았지만"
+    "def": "표결을 늦추려고 길게 이어 가는 토론.",
+    "em": "연말 대치",
+    "line": "곧 끝나는 법을 연장할 법안 8건"
    }
   },
   {
-   "cat": "linguistics",
-   "source": "Mental Floss",
-   "date": "2026-12-01",
-   "url": "https://mentalfloss.com/language/words/slopaganda-oxford-word-year-2026",
-   "pic": "mic",
-   "word": "portmanteau",
-   "ipa": "/pɔːrtˈmæntoʊ/",
+   "cat": "memes",
+   "source": "Sommer Yard",
+   "date": "2026-12-15",
+   "url": "https://www.sommer-yard.com/en/blog/third-option-theory-meme-explained/",
+   "pic": "phone",
+   "word": "deadpan",
+   "ipa": "/ˈdedpæn/",
    "en": {
-    "title": "Oxford’s word of the year is ‘slopaganda’",
-    "body": "It joins slop and propaganda. Oxford uses it for poor-quality propaganda that is made with AI and spread widely online.",
+    "title": "Accept, decline or sicnorp? The joke of a third option",
+    "body": "Take a familiar pair, invent a third choice, and explain it with a straight face. That is Third Option Theory, and its words mean nothing real.",
     "facts": [
-     "The word is older than it looks. Mental Floss traces it to a 1925 magazine, where it was about Hollywood gossip. An academic paper gave it the AI meaning in 2025.",
-     "It beat doomerism, microdrama and post-literate. Oxford studies billions of words and also holds a public vote. Last year’s choice was rage bait.",
-     "Oxford’s Casper Grathwohl says it shows growing worry about AI content that plays on feelings. Other dictionaries chose differently: Cambridge went with human."
+     "Sicnorp is a third way to answer a call. Pord is a temperature that is neither hot nor cold. Trian is a part of the day that is neither day nor night.",
+     "The jokes spread on X in the second half of 2026 and reached TikTok in early December. Pord and sicnorp appeared one day apart, on November 26 and 27.",
+     "Nobody has settled who first used the name. The credits come from a fan wiki, and this explainer’s publisher also sells books about the meme."
     ],
-    "def": "A new word made by joining parts of two words.",
-    "em": "slopaganda",
-    "line": "It joins slop and propaganda"
+    "def": "Joking while looking and sounding completely serious.",
+    "em": "sicnorp",
+    "line": "invent a third choice"
    },
    "ko": {
-    "title": "옥스퍼드가 뽑은 올해의 단어 ‘슬로파간다’",
-    "body": "‘슬롭’과 ‘프로파간다’를 합친 말이다. 옥스퍼드는 AI로 만들어 온라인에 널리 퍼뜨리는 질 낮은 선전물을 이렇게 부른다.",
+    "title": "받기, 거절, 그리고 ‘식놉’? 없는 세 번째 선택",
+    "body": "익숙한 짝에 없는 세 번째를 지어내고 진지하게 설명하는 밈이다. 이름은 ‘세 번째 선택 이론’, 낱말에는 진짜 뜻이 없다.",
     "facts": [
-     "보기보다 오래된 말이다. 멘털 플로스에 따르면 1925년 한 잡지에서 할리우드 소문을 가리켜 처음 썼다. AI와 이어진 뜻은 2025년 학술 논문에서 나왔다.",
-     "둠어리즘, 마이크로드라마, 포스트 리터럿을 제치고 뽑혔다. 옥스퍼드는 수십억 개의 낱말을 살피고 대중 투표도 한다. 지난해 단어는 ‘분노 미끼’였다.",
-     "옥스퍼드의 캐스퍼 그래스월은 감정을 건드리는 AI 콘텐츠에 대한 걱정이 담겼다고 말한다. 다른 사전의 선택은 달라서, 케임브리지는 ‘인간’을 골랐다."
+     "‘sicnorp’는 전화를 받지도 거절하지도 않는 버튼이다. ‘pord’는 뜨겁지도 차갑지도 않은 온도, ‘trian’은 낮도 밤도 아닌 때다.",
+     "2026년 하반기 X에서 퍼져 12월 초 틱톡으로 갔다. pord와 sicnorp는 11월 26일과 27일, 하루 차이로 나왔다.",
+     "이 이름을 누가 처음 썼는지는 분명하지 않다. 만든 사람 기록은 팬 위키에서 왔고, 이 글을 낸 곳은 관련 책도 판다."
     ],
-    "def": "두 낱말의 일부를 합쳐 만든 말.",
-    "em": "슬로파간다",
-    "line": "질 낮은 선전물"
+    "def": "아주 진지한 얼굴로 하는 농담.",
+    "em": "세 번째 선택",
+    "line": "없는 세 번째를 지어내고"
    }
   },
   {
@@ -329,6 +331,73 @@
     "def": "앞선 이야기를 이어 가는 작품.",
     "em": "새 소설",
     "line": "소설이 더 낫다고"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "AFP / Dawn",
+   "date": "2026-12-26",
+   "url": "https://www.dawn.com/news/2053919/thousands-protest-in-bangladesh-as-ousted-ex-pm-hasina-plans-return-from-exile",
+   "pic": "globe",
+   "word": "exile",
+   "ipa": "/ˈɛɡzaɪl/",
+   "en": {
+    "title": "Bangladesh is tense as Sheikh Hasina plans a return",
+    "body": "The former prime minister’s party says she will try to cross from India on Monday. She fled in 2024, and a court has since sentenced her to death while she was away.",
+    "facts": [
+     "The case is about the 2024 crackdown on protests, in which the UN estimates about 1,400 people were killed. Hasina, 79, denies the charges and calls the trial a legal joke.",
+     "Police say about 15,000 of her supporters gathered in Faridpur, some with weapons. Her party called for a big turnout. A local leader of the rival BNP says its side is on standby.",
+     "Police and rights groups say political clashes have killed at least 26 people since November. New checkpoints stand near the border. It is not certain that she will come."
+    ],
+    "def": "Living outside your own country because you cannot safely go back.",
+    "em": "plans a return",
+    "line": "she will try to cross from India"
+   },
+   "ko": {
+    "title": "하시나 전 총리 귀국 예고에 긴장한 방글라데시",
+    "body": "셰이크 하시나 전 총리의 당은 그가 월요일에 인도에서 국경을 넘으려 한다고 밝혔다. 그는 2024년에 나라를 떠났고, 법원은 본인 없이 사형을 선고했다.",
+    "facts": [
+     "2024년 시위 진압을 두고 열린 재판이다. 유엔은 당시 약 1,400명이 숨진 것으로 추산한다. 79세인 하시나는 혐의를 부인하며 재판이 법의 웃음거리라고 말한다.",
+     "경찰은 파리드푸르에 지지자 약 1만 5천 명이 모였고 일부는 무기를 들었다고 했다. 당은 많이 나와 달라고 했다. 경쟁 정당 BNP의 지역 간부는 막을 준비를 했다고 한다.",
+     "경찰과 인권 단체는 11월부터 정치 충돌로 적어도 26명이 숨졌다고 말한다. 국경 근처에는 검문소가 새로 생겼다. 그가 정말 올지는 확실하지 않다."
+    ],
+    "def": "돌아갈 수 없어 다른 나라에서 사는 일.",
+    "em": "귀국 예고",
+    "line": "인도에서 국경을 넘으려 한다"
+   }
+  },
+  {
+   "cat": "memes",
+   "source": "Trend Rundown",
+   "date": "2026-12-26",
+   "url": "https://trendrundown.com/x/new-memes-this-week",
+   "pic": "laugh",
+   "word": "punchline",
+   "ipa": "/ˈpʌntʃlaɪn/",
+   "en": {
+    "title": "The bird meme you will ‘understand in 2027’ is almost due",
+    "body": "Since 2023, people have shared an AI picture of a shaggy white bird on a snowy peak. The caption says you will get it in 2027. That is days away.",
+    "facts": [
+     "There is no hidden meaning. The years of waiting are the whole joke, and countdown posts have spread as New Year’s Day comes closer.",
+     "It has company this week: ‘2027 is the new 2017’ brings back old filters, outfits and fidget spinners, a sequel to this year’s ‘2026 is the new 2016’.",
+     "The list these come from is updated several times a day and gives no numbers for the bird, so how big the meme really is remains unclear."
+    ],
+    "def": "The last line of a joke, the part that makes it funny.",
+    "em": "understand in 2027",
+    "line": "you will get it in 2027"
+   },
+   "ko": {
+    "title": "‘2027년에 이해된다’던 새, 드디어 때가 왔다",
+    "body": "2023년부터 눈 덮인 산에 선 하얀 새의 AI 그림이 돌았다. 2027년이 되면 이해된다는 말과 함께. 그날이 며칠 안 남았다.",
+    "facts": [
+     "숨은 뜻은 없다. 몇 해를 기다리는 것 자체가 농담이고, 새해가 다가오며 날짜를 세는 글이 늘었다.",
+     "함께 도는 말은 ‘2027은 새로운 2017’이다. 옛 필터와 옷, 피젯 스피너를 다시 꺼낸다. 올해의 ‘2026은 새로운 2016’의 다음 편이다.",
+     "이 목록은 하루에도 여러 번 바뀌고 새 밈의 조회수는 밝히지 않았다. 실제로 얼마나 유행하는지는 분명하지 않다."
+    ],
+    "def": "농담에서 마지막에 웃음을 터뜨리는 말.",
+    "em": "2027년에 이해된다",
+    "line": "2027년이 되면 이해된다"
    }
   }
  ]

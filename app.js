@@ -1,19 +1,19 @@
 'use strict';
-const CATS = ['linguistics', 'music', 'society', 'math', 'literature'];
+const CATS = ['politics', 'math', 'linguistics', 'memes', 'music', 'literature'];
 const T = {
-  en: { all: 'All', linguistics: 'Linguistics', music: 'Music', society: 'Society', math: 'Math', literature: 'Literature', deeper: 'Read on', save: 'Clip', saved: 'Clipped', orig: 'Original', back: 'Back', word: 'Word of the day', facts: 'In brief', read: 'Read the original', end: 'That’s all for today', endPast: 'End of this issue', next: 'You’ve reached the back page. The next issue arrives tomorrow morning.', nextPast: 'You are reading a back issue.', top: 'Start again', older: 'Previous issue', home: 'Home', feed: 'Feed', every: 'All sections', issueOf: (d) => `Issue of ${d}`, count: (n) => `${n} stories`, today: 'Today’s paper', issues: 'Back issues', issuesNote: 'Every issue is kept here by date.', clips: 'Clippings', none: 'Nothing clipped yet. Press Clip on an article and it stays here, on this device.', remove: 'Remove', more: 'Show older issues', nothing: 'No article in this section that day.', fail: 'The paper could not be loaded. Check the connection and try again.', retry: 'Try again', cats: 'Sections', nav: 'Pages', newDay: 'Today’s paper is here' },
-  ko: { all: '전체', linguistics: '언어학', music: '음악', society: '사회', math: '수학', literature: '문학', deeper: '더 읽기', save: '스크랩', saved: '스크랩함', orig: '원문', back: '돌아가기', word: '오늘의 단어', facts: '간추린 소식', read: '원문 읽기', end: '오늘은 여기까지', endPast: '이 호는 여기까지', next: '마지막 면이에요. 다음 호는 내일 아침에 나옵니다.', nextPast: '지난 호를 읽고 있어요.', top: '처음부터', older: '이전 호', home: '홈', feed: '피드', every: '전체 보기', issueOf: (d) => `${d} 호`, count: (n) => `기사 ${n}편`, today: '오늘 신문', issues: '지난 호', issuesNote: '모든 호를 날짜별로 모아 두었어요.', clips: '스크랩', none: '아직 스크랩한 기사가 없어요. 기사에서 스크랩을 누르면 이 기기에 남습니다.', remove: '지우기', more: '더 오래된 호 보기', nothing: '이날은 이 분야 기사가 없어요.', fail: '신문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', retry: '다시 시도', cats: '분야', nav: '화면', newDay: '오늘 신문이 나왔어요' }
+  en: { all: 'All', linguistics: 'Linguistics', music: 'Music', politics: 'Politics', memes: 'Memes', kr: 'Korea', world: 'World', math: 'Math', literature: 'Literature', deeper: 'Read on', save: 'Clip', saved: 'Clipped', orig: 'Original', back: 'Back', word: 'Word of the day', facts: 'In brief', read: 'Read the original', end: 'That’s all for today', endPast: 'End of this issue', next: 'You’ve reached the back page. The next issue arrives tomorrow morning.', nextPast: 'You are reading a back issue.', top: 'Start again', older: 'Previous issue', home: 'Home', feed: 'Feed', every: 'All sections', issueOf: (d) => `Issue of ${d}`, count: (n) => `${n} stories`, today: 'Today’s paper', issues: 'Back issues', issuesNote: 'Every issue is kept here by date.', clips: 'Clippings', none: 'Nothing clipped yet. Press Clip on an article and it stays here, on this device.', remove: 'Remove', more: 'Show older issues', nothing: 'No article in this section that day.', fail: 'The paper could not be loaded. Check the connection and try again.', retry: 'Try again', cats: 'Sections', nav: 'Pages', newDay: 'Today’s paper is here' },
+  ko: { all: '전체', linguistics: '언어학', music: '음악', politics: '정치', memes: '밈', kr: '국내', world: '국제', math: '수학', literature: '문학', deeper: '더 읽기', save: '스크랩', saved: '스크랩함', orig: '원문', back: '돌아가기', word: '오늘의 단어', facts: '간추린 소식', read: '원문 읽기', end: '오늘은 여기까지', endPast: '이 호는 여기까지', next: '마지막 면이에요. 다음 호는 내일 아침에 나옵니다.', nextPast: '지난 호를 읽고 있어요.', top: '처음부터', older: '이전 호', home: '홈', feed: '피드', every: '전체 보기', issueOf: (d) => `${d} 호`, count: (n) => `기사 ${n}편`, today: '오늘 신문', issues: '지난 호', issuesNote: '모든 호를 날짜별로 모아 두었어요.', clips: '스크랩', none: '아직 스크랩한 기사가 없어요. 기사에서 스크랩을 누르면 이 기기에 남습니다.', remove: '지우기', more: '더 오래된 호 보기', nothing: '이날은 이 분야 기사가 없어요.', fail: '신문을 불러오지 못했어요. 인터넷 연결을 확인해 주세요.', retry: '다시 시도', cats: '분야', nav: '화면', newDay: '오늘 신문이 나왔어요' }
 };
 const PAPER = '#f4e3da'; // newsprint pink for the pages; each section has its own paper in the feed
-const TONE = { society: '#ead7a4', math: '#c3d3df', linguistics: '#d5cbe0', music: '#e8c0b9', literature: '#c9d5bd' };
-const DEEP = { society: '#dbb966', math: '#9fbdd2', linguistics: '#b9a4d0', music: '#dc9b90', literature: '#a6bd93' }; // under the headlines
+const TONE = { memes: '#efc39a', politics: '#ead7a4', math: '#c3d3df', linguistics: '#d5cbe0', music: '#e8c0b9', literature: '#c9d5bd' };
+const DEEP = { memes: '#e39f63', politics: '#dbb966', math: '#9fbdd2', linguistics: '#b9a4d0', music: '#dc9b90', literature: '#a6bd93' }; // under the headlines
 const $ = (id) => document.getElementById(id);
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem('newsreels.' + k)) ?? d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem('newsreels.' + k, JSON.stringify(v)); } catch { /* private window: keep it for this visit */ } }
 };
 let lang = store.get('lang', 'en') === 'ko' ? 'ko' : 'en';
-let saved = store.get('saved', []), dates = [], fresh = '', shown = 21;
+let saved = store.get('saved', []).map((a) => a.cat === 'society' ? { ...a, cat: 'politics' } : a), dates = [], fresh = '', shown = 21;
 let now = { view: 'home', date: '', cat: 'all', n: 0 }; // what the address asks for
 let reelKey = '', turn = 0;
 const places = {}, heights = {}; // where you were in each feed and on each page
@@ -62,6 +62,7 @@ const SCENES = { // size: share of the frame's height; no size: fills the frame.
   type: { y: 50, zoom: 1.24, parts: [[null, 'pan', '50% 50%', 9]] },
   columns: { y: 52, zoom: 1.02, parts: [[null, 'near', '50% 40%', 9]] },
   book: { size: 1.08, y: 52, parts: [[null, 'rock', '50% 90%', 6]] },
+  phone: { size: 1, y: 50, parts: [[null, 'nod', '50% 92%', 3]] }, laugh: { size: 1, y: 50, parts: [[null, 'rock', '50% 90%', 3.2]] }, smile: { size: 1.1, y: 50, parts: [['inset(86% 0 0 0)', 'shade', '50% 90%', 4], ['inset(0 0 14% 0)', 'rock', '50% 82%', 3.6]] },
   press: { size: 1.35, y: 74, parts: [[null, 'float', '50% 50%', 4]] }
 };
 function moving(name, eager) {
@@ -123,7 +124,7 @@ function card(a, n, all) {
   deep.append(el('div', { className: 'top' }, el('button', { type: 'button', className: 'back', onclick: () => move(false) }, arrow(true), t('back')), el('h3', {}, ...title(a))),
     el('div', { className: 'facts' }, ...a[lang].facts.map((f) => el('p', { textContent: f }))), wordCard(a), el('a', { className: 'go', href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('read') }));
   c.move = move;
-  c.append(el('div', { className: 'kick' }, el('b', { textContent: t(a.cat) }), now.date !== fresh ? el('span', { textContent: T[lang].issueOf(day(now.date)) }) : null, now.cat !== 'all' ? el('a', { href: link('feed'), textContent: t('every') }) : null, el('i', { textContent: `${n + 1}/${all.length}` })),
+  c.append(el('div', { className: 'kick' }, el('b', { textContent: t(a.cat) }), a.area ? el('span', { textContent: t(a.area) }) : null, now.date !== fresh ? el('span', { textContent: T[lang].issueOf(day(now.date)) }) : null, now.cat !== 'all' ? el('a', { href: link('feed'), textContent: t('every') }) : null, el('i', { textContent: `${n + 1}/${all.length}` })),
     el('div', { className: 'sheet' }, el('div', { className: 'headline' }, el('h2', { 'data-text': a[lang].title, 'data-em': a[lang].em || '', textContent: a[lang].title })), el('div', { className: 'text' }, el('p', { className: 'say' }, ...rich(a[lang].body, a[lang].line)), el('p', { className: 'by', textContent: `${a.source}, ${day(a.date)}` }), wordCard(a)), frame),
     el('div', { className: 'acts' }, more, save, el('a', { href: web(a.url), target: '_blank', rel: 'noopener', textContent: t('orig') })), deep);
   // a sideways swipe opens and closes the second page; two quick taps clip the story
@@ -241,6 +242,7 @@ const link = (...parts) => '#' + [now.date === fresh ? '' : now.date, ...parts].
 function parse() {
   const h = location.hash.slice(1).split('/').filter(Boolean), date = dates.includes(h[0]) ? h.shift() : fresh;
   const view = ['feed', 'issues', 'clips'].includes(h[0]) ? h[0] : 'home';
+  if (h[1] === 'society') h[1] = 'politics'; // its old name
   return { view, date, cat: CATS.includes(h[1]) ? h[1] : 'all', n: /^\d+$/.test(h[1] || '') ? +h[1] : 0 };
 }
 const langs = () => el('div', { className: 'langs' }, ...[['en', 'EN'], ['ko', '한국어']].map(([k, n]) => choice(n, k === lang, () => { lang = k; store.set('lang', k); route(true); })));
@@ -268,14 +270,14 @@ function say(text, long, to) {
 }
 // home: the front page of an issue
 function front(d) {
-  const [lead, ...rest] = d.items, open = (a) => link('feed', String(d.items.indexOf(a) + 1)), source = (a) => el('small', { textContent: `${a.source}, ${day(a.date)}` });
+  const [lead, ...rest] = d.items, open = (a) => link('feed', String(d.items.indexOf(a) + 1)), source = (a, where) => el('small', { textContent: `${where && a.area ? t(a.area) + ', ' : ''}${a.source}, ${day(a.date)}` });
   return el('div', { className: 'front' },
     el('header', {}, el('h1', { 'aria-label': 'Newsreels' }, ...[...'Newsreels'].map((x, i) => el('span', { 'aria-hidden': 'true', style: `--i:${i}`, textContent: x }))), el('div', { className: 'dateline' }, el('span', { textContent: `No. ${number(d.date)}` }), el('b', { textContent: full(d.date) }), el('span', { className: 'count', textContent: T[lang].count(d.items.length) }), langs())),
     d.date !== fresh ? el('a', { className: 'today', href: '#', textContent: t('today') }) : null,
     el('a', { className: 'lead-story', href: open(lead) }, el('h2', {}, ...title(lead)), moving(lead.pic, true), el('div', {}, el('p', {}, ...rich(lead[lang].body, lead[lang].line)), source(lead))),
-    el('div', { className: 'sections' }, ...['society', 'math', 'linguistics', 'music', 'literature'].map((k) => {
+    el('div', { className: 'sections n' + CATS.filter((k) => rest.some((a) => a.cat === k)).length }, ...CATS.map((k) => {
       const rows = rest.filter((a) => a.cat === k); if (!rows.length) return null;
-      return el('section', { style: `--tone:${TONE[k]};--deep:${DEEP[k]}` }, el('h3', {}, el('a', { href: link('feed', k) }, t(k), arrow())), ...rows.map((a, i) => el('a', { className: 'story' + (i ? '' : ' first'), href: open(a) }, el('b', {}, ...title(a)), i ? null : pic(a), source(a))));
+      return el('section', { style: `--tone:${TONE[k]};--deep:${DEEP[k]}` }, el('h3', {}, el('a', { href: link('feed', k) }, t(k), arrow())), ...rows.map((a, i) => el('a', { className: 'story' + (i ? '' : ' first'), href: open(a) }, el('b', {}, ...title(a)), i ? null : pic(a), source(a, true))));
     }).filter(Boolean)));
 }
 // back issues: one line per day; a section picks its headlines out of every issue

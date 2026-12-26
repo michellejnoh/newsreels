@@ -2,7 +2,8 @@
  "date": "2026-12-26",
  "items": [
   {
-   "cat": "society",
+   "cat": "politics",
+   "area": "world",
    "source": "ABC News Australia",
    "date": "2026-12-25",
    "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
@@ -167,7 +168,8 @@
    }
   },
   {
-   "cat": "society",
+   "cat": "politics",
+   "area": "world",
    "source": "Xinhua",
    "date": "2026-12-25",
    "url": "https://english.news.cn/20261225/9653c6a11d3645859858ad22a7d8486a/c.html",

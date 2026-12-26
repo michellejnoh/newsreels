@@ -33,7 +33,7 @@ p{margin:4px 0 0}.why{color:#5c5c5c;font-size:15px}
 <div id="list"><p>기사를 불러오는 중이에요.</p></div>
 </main>
 <script>
-const NAMES = { linguistics: '언어학', music: '음악', society: '정치·국제', math: '수학', literature: '문학' };
+const NAMES = { linguistics: '언어학', music: '음악', politics: '정치', math: '수학', literature: '문학', memes: '밈' };
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 function why(a) {
   const w = [];
@@ -54,7 +54,7 @@ function draw() {
       const r = el('article'), box = el('div'), h = el('h3'), l = el('a', '', a.title);
       if (/^https?:\/\//.test(a.url)) { l.href = a.url; l.target = '_blank'; l.rel = 'noopener'; }
       h.append(l);
-      const src = el('p', '', `${a.source}, ${a.date}  `); if (a.pick) src.append(el('span', 'pick', '오늘의 기사'));
+      const src = el('p', '', `${a.area ? (a.area === 'kr' ? '국내, ' : '국제, ') : ''}${a.source}, ${a.date}  `); if (a.pick) src.append(el('span', 'pick', '오늘의 기사'));
       box.append(h, src, el('p', 'why', `품질 ${Math.round(a.quality)}/45, 화제 ${Math.round(a.heat)}/55. ${why(a)}`));
       r.append(el('div', 'score', Math.round(a.score)), box); s.append(r);
     }

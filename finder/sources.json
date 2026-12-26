@@ -1,5 +1,5 @@
 {
-  "설명": "출처를 더하거나 빼려면 이 파일만 고치면 됩니다. trust는 출처의 믿을 만한 정도(0~10), must는 제목이나 꼬리표에 있어야 하는 단어, all이 true인 출처는 그 확인을 건너뜁니다. read가 false인 출처는 Claude가 본문을 읽을 수 없는 곳이라 화제성 계산에만 쓰고 오늘의 기사로 뽑지 않습니다.",
+  "설명": "출처를 더하거나 빼려면 이 파일만 고치면 됩니다. trust는 출처의 믿을 만한 정도(0~10), must는 제목이나 꼬리표에 있어야 하는 단어, all이 true인 출처는 그 확인을 건너뜁니다. read가 false인 출처는 Claude가 본문을 읽을 수 없는 곳이라 화제성 계산에만 쓰고 오늘의 기사로 뽑지 않습니다. home은 한국 언론, areas는 국내와 국제를 나누어 고르는 분야, steady는 새 소식이 적은 주에 더 예전 글까지 찾아보는 분야입니다.",
   "categories": {
     "linguistics": {
       "keywords": [
@@ -23,7 +23,7 @@
         "word",
         "words"
       ],
-      "fresh_days": 14,
+      "fresh_days": 7,
       "sources": [
         {
           "name": "Language Log",
@@ -246,9 +246,10 @@
         "melod",
         "jazz",
         "composer"
-      ]
+      ],
+      "steady": true
     },
-    "society": {
+    "politics": {
       "keywords": [
         "president",
         "election",
@@ -339,12 +340,14 @@
         {
           "name": "Yonhap News",
           "url": "https://en.yna.co.kr/RSS/news.xml",
-          "trust": 8
+          "trust": 8,
+          "home": true
         },
         {
           "name": "The Korea Herald",
           "url": "https://www.koreaherald.com/rss/newsAll",
-          "trust": 7
+          "trust": 7,
+          "home": true
         },
         {
           "name": "Politico Europe",
@@ -376,6 +379,36 @@
           "name": "TIME",
           "url": "https://time.com/feed/",
           "trust": 8
+        },
+        {
+          "name": "Yonhap News",
+          "url": "https://en.yna.co.kr/RSS/politics.xml",
+          "trust": 8,
+          "home": true
+        },
+        {
+          "name": "The Korea Times",
+          "url": "https://feed.koreatimes.co.kr/k/politics.xml",
+          "trust": 7,
+          "home": true
+        },
+        {
+          "name": "Korea JoongAng Daily",
+          "url": "https://koreajoongangdaily.joins.com/xmls/joins",
+          "trust": 7,
+          "home": true
+        },
+        {
+          "name": "The Hankyoreh",
+          "url": "https://english.hani.co.kr/rss/english_edition/",
+          "trust": 7,
+          "home": true
+        },
+        {
+          "name": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/rss/politics",
+          "trust": 7,
+          "home": true
         }
       ],
       "must": [
@@ -415,8 +448,15 @@
         "refugee",
         "climate",
         "constitution",
-        "coalition"
-      ]
+        "coalition",
+        "national assembly",
+        "impeach",
+        "filibuster",
+        "ruling party",
+        "lawmaker",
+        "lee jae"
+      ],
+      "areas": true
     },
     "math": {
       "keywords": [
@@ -437,7 +477,7 @@
         "infinity",
         "puzzle"
       ],
-      "fresh_days": 14,
+      "fresh_days": 7,
       "sources": [
         {
           "name": "Quanta Magazine",
@@ -584,6 +624,73 @@
         "author",
         "writer",
         "book"
+      ],
+      "steady": true
+    },
+    "memes": {
+      "keywords": [
+        "meme",
+        "memes",
+        "viral",
+        "trend",
+        "trending",
+        "tiktok",
+        "internet",
+        "slang",
+        "catchphrase",
+        "reels",
+        "joke",
+        "origin",
+        "밈",
+        "유행",
+        "챌린지"
+      ],
+      "fresh_days": 14,
+      "sources": [
+        {
+          "name": "Know Your Meme",
+          "url": "https://knowyourmeme.com/newsfeed.rss",
+          "trust": 7,
+          "all": true
+        },
+        {
+          "name": "Daily Dot",
+          "url": "https://www.dailydot.com/feed/",
+          "trust": 6
+        },
+        {
+          "name": "Daily Dot",
+          "url": "https://www.dailydot.com/memes/feed/",
+          "trust": 6,
+          "all": true
+        },
+        {
+          "name": "Mashable",
+          "url": "https://mashable.com/feeds/rss/all",
+          "trust": 7
+        },
+        {
+          "name": "고구마팜",
+          "url": "https://gogumafarm.kr/feed/",
+          "trust": 6
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/internet/rss",
+          "trust": 8,
+          "read": false
+        }
+      ],
+      "must": [
+        "meme",
+        "memes",
+        "viral trend",
+        "tiktok trend",
+        "catchphrase",
+        "slang",
+        "밈",
+        "유행어",
+        "챌린지"
       ]
     }
   }

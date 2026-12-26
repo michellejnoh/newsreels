@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Checks an edition before it goes live and rebuilds the list of dates.
 Use: python3 finder/check_edition.py 2026-12-23"""
+import datetime as dt
 import json
 import re
 import sys
@@ -9,7 +10,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 ED = ROOT / "editions"
-CATS = ["linguistics", "music", "society", "math", "literature"]
+# fewest and most stories of each section, and how many days old its news may be. Music and literature always have two.
+CATS = {"politics": (0, 4, 3), "math": (0, 3, 7), "linguistics": (0, 3, 7), "memes": (0, 3, 14), "music": (2, 2, 0), "literature": (2, 2, 0)}
 LIMITS = {"en": {"title": 60, "body": 175, "fact": 190, "def": 75}, "ko": {"title": 34, "body": 100, "fact": 100, "def": 34}}
 
 
@@ -17,12 +19,12 @@ def problems(d, name):
     out, items = [], d.get("items", [])
     if d.get("date") != name:
         out.append("date does not match the file name")
-    if not 5 <= len(items) <= 10:
-        out.append(f"{len(items)} stories; 10 wanted, 5 at the least")
+    if not 5 <= len(items) <= 14:
+        out.append(f"{len(items)} stories; 5 at the least, 14 at the most")
     pics = {p.stem for p in (ROOT / "assets/pics").glob("*.webp")} - {"press"}
-    for k, n in Counter(i.get("cat") for i in items).items():
-        if k not in CATS or n > 2:
-            out.append(f"category {k}: {n}")
+    count = Counter(i.get("cat") for i in items)
+    out += [f"no section called {k}" for k in count if k not in CATS]
+    out += [f"{k}: {count[k]} stories, {a} to {b} wanted" for k, (a, b, _) in CATS.items() if not a <= count[k] <= b]
     for key in ("url", "pic", "word"):
         out += [f"{key} used twice: {v}" for v, n in Counter(i.get(key) for i in items).items() if n > 1]
     for n, i in enumerate(items, 1):
@@ -33,6 +35,10 @@ def problems(d, name):
             bad(f"no picture called {i.get('pic')}")
         if not re.match(r"\d{4}-\d\d-\d\d$", i.get("date", "")) or i["date"] > name:
             bad("date")
+        elif (days := CATS.get(i.get("cat"), (0, 0, 0))[2]) and (dt.date.fromisoformat(name) - dt.date.fromisoformat(i["date"])).days > days:
+            bad(f"too old: {i['cat']} takes news of the last {days} days; leave it out")
+        if i.get("cat") == "politics" and i.get("area") not in ("kr", "world"):
+            bad("area: kr (Korea) or world")
         if not re.match(r"/.+/$", i.get("ipa", "")) or not i.get("word") or not i.get("source"):
             bad("word, ipa or source")
         for lang, lim in LIMITS.items():

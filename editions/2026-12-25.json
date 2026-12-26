@@ -2,7 +2,8 @@
  "date": "2026-12-25",
  "items": [
   {
-   "cat": "society",
+   "cat": "politics",
+   "area": "world",
    "source": "Associated Press / WMUR",
    "date": "2026-12-24",
    "url": "https://www.wmur.com/article/us-china-tariff-truce-extended-until-2027/74785538",
@@ -167,7 +168,8 @@
    }
   },
   {
-   "cat": "society",
+   "cat": "politics",
+   "area": "kr",
    "source": "Financial News",
    "date": "2026-12-24",
    "url": "https://en.fnnews.com/news/202612241552017661",
