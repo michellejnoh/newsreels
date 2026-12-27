@@ -38,7 +38,7 @@
   },
   {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-   "items": 30
+   "items": 24
   },
   {
    "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
@@ -118,7 +118,7 @@
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-   "items": 53
+   "items": 54
   },
   {
    "url": "https://terrytao.wordpress.com/feed/",
@@ -170,7 +170,7 @@
   },
   {
    "url": "https://www.koreaherald.com/rss/newsAll",
-   "items": 33
+   "items": 50
   },
   {
    "url": "https://www.livescience.com/feeds/all",
@@ -269,14 +269,14 @@
  "found": {
   "linguistics": 3,
   "music": 59,
-  "politics": 124,
-  "math": 7,
-  "literature": 44,
+  "politics": 148,
+  "math": 6,
+  "literature": 47,
   "memes": 8
  },
  "signals": {
   "mastodon": "ok, 60 links",
-  "wikipedia": "ok, 829 names from 2026-12-25",
+  "wikipedia": "ok, 831 names from 2026-12-26",
   "hacker_news": "0 failed"
  }
 }
