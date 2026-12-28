@@ -30,7 +30,7 @@
   },
   {
    "url": "https://en.yna.co.kr/RSS/news.xml",
-   "items": 97
+   "items": 99
   },
   {
    "url": "https://english.hani.co.kr/rss/english_edition/",
@@ -38,11 +38,11 @@
   },
   {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-   "items": 24
+   "items": 23
   },
   {
    "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-   "items": 71
+   "items": 70
   },
   {
    "url": "https://feeds.npr.org/1004/rss.xml",
@@ -70,7 +70,7 @@
   },
   {
    "url": "https://knowyourmeme.com/newsfeed.rss",
-   "items": 4
+   "items": 3
   },
   {
    "url": "https://languagelog.ldc.upenn.edu/nll/?feed=rss2",
@@ -268,15 +268,15 @@
  ],
  "found": {
   "linguistics": 3,
-  "music": 59,
-  "politics": 148,
-  "math": 6,
-  "literature": 47,
-  "memes": 8
+  "music": 49,
+  "politics": 223,
+  "math": 5,
+  "literature": 48,
+  "memes": 6
  },
  "signals": {
   "mastodon": "ok, 60 links",
-  "wikipedia": "ok, 831 names from 2026-12-26",
+  "wikipedia": "ok, 821 names from 2026-12-27",
   "hacker_news": "0 failed"
  }
 }
