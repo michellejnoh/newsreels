@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-30",
+ "items": [
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "AP / KSAT",
+   "date": "2026-12-29",
+   "url": "https://www.ksat.com/news/world/2026/12/29/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/",
+   "pic": "boat",
+   "word": "sever",
+   "ipa": "/ˈsevər/",
+   "en": {
+    "title": "US strikes a Havana shipyard, and Cuba cuts ties",
+    "body": "Before dawn on December 28, US planes hit a naval shipyard in Havana. AP calls it the biggest known US military action against Cuba since the Bay of Pigs in 1961.",
+    "facts": [
+     "President Trump says the target was a missile and drone program that directly threatened the US. Cuba denies this, and AP says Washington has shown no evidence. Weapons experts are doubtful.",
+     "Cuba ended its remaining diplomatic ties and told US diplomats to leave. It says the strikes broke international law, and legal experts told AP that is almost certainly true.",
+     "Many leaders, some of them US partners, criticized the attack before a UN Security Council meeting. Trump left the door open to more strikes. The report gives no number of deaths."
+    ],
+    "def": "To cut or end something completely.",
+    "em": "Havana shipyard",
+    "line": "hit a naval shipyard in Havana"
+   },
+   "ko": {
+    "title": "미국, 아바나 조선소 공습… 쿠바는 외교 단절",
+    "body": "12월 28일 새벽 미국이 쿠바 아바나의 해군 조선소를 공습했다. AP는 1961년 피그스만 침공 이후 알려진 가장 큰 대쿠바 군사 행동이라고 전했다.",
+    "facts": [
+     "트럼프 대통령은 미국을 직접 위협하는 미사일·드론 계획을 노렸다고 했다. 쿠바는 부인했고, AP는 미국이 증거를 내놓지 않았다고 전했다. 무기 전문가들도 의심한다.",
+     "쿠바는 남은 외교 관계를 끊고 미국 외교관에게 떠나라고 했다. 국제법 위반이라는 주장이다. AP가 전한 법률 전문가들도 위반이 거의 확실하다고 봤다.",
+     "유엔 안보리 회의를 앞두고 미국의 협력국을 포함한 여러 정상이 비판했다. 트럼프는 추가 공격 가능성을 열어 두었다. 이 기사에는 사망자 수가 나오지 않는다."
+    ],
+    "def": "관계나 물건을 완전히 끊다.",
+    "em": "아바나 조선소",
+    "line": "아바나의 해군 조선소를 공습"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Nacionale News",
+   "date": "2026-12-29",
+   "url": "https://www.nacionale.com/en/articles/did-ai-solve-langlands-program-anonymous-proof-mit-checks-mathematics",
+   "pic": "torus",
+   "word": "anonymous",
+   "ipa": "/əˈnɑːnɪməs/",
+   "en": {
+    "title": "Who posted a giant proof without signing it?",
+    "body": "An unnamed person has put online an AI-assisted proof of a large part of the Langlands program, a set of ideas linking whole numbers to a distant area of math.",
+    "facts": [
+     "The files hold about 18 million lines of Lean, a language computers can check. Robert Langlands set out the ideas in 1966, and one small thread led to the proof of Fermat’s Last Theorem.",
+     "Andrew Sutherland of MIT is testing it. By December 29, five of eight checker runs had passed and one was still going. Two gave no answer because the file was too big. None rejected it.",
+     "Passing does not settle it. The proof uses its own definitions, over 37,000 lines of them, and people must still read these to see if they match the real Langlands ideas."
+    ],
+    "def": "Without a name given, so nobody knows who did it.",
+    "em": "without signing it",
+    "line": "a large part of the Langlands program"
+   },
+   "ko": {
+    "title": "이름 없이 올라온 거대한 수학 증명",
+    "body": "누군가 이름을 밝히지 않고 AI로 만든 증명을 인터넷에 올렸다. 정수와 먼 수학 분야를 잇는 ‘랭글랜즈 프로그램’의 큰 부분을 풀었다는 주장이다.",
+    "facts": [
+     "컴퓨터가 검사할 수 있는 언어 ‘린’으로 약 1,800만 줄이다. 로버트 랭글랜즈가 1966년에 내놓은 구상으로, 그 작은 갈래 하나가 페르마의 마지막 정리 증명으로 이어졌다.",
+     "MIT의 앤드루 서덜랜드가 검사하고 있다. 29일까지 여덟 번 가운데 다섯 번 통과했고 하나는 진행 중이다. 둘은 파일이 너무 커서 답을 못 냈다. 틀렸다는 결과는 없다.",
+     "통과해도 끝은 아니다. 증명이 스스로 정한 정의만 3만 7천 줄이 넘는다. 그 정의가 진짜 랭글랜즈 추측과 같은지는 사람이 읽고 확인해야 한다."
+    ],
+    "def": "누가 했는지 이름을 밝히지 않은.",
+    "em": "이름 없이",
+    "line": "‘랭글랜즈 프로그램’의 큰 부분"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "International Business Times AU",
+   "date": "2026-12-27",
+   "url": "https://www.ibtimes.com.au/japan-gyurareru-ai-job-loss-word-year-1882015",
+   "pic": "wave",
+   "word": "obsolete",
+   "ipa": "/ˌɑːbsəˈliːt/",
+   "en": {
+    "title": "‘Gyurareru’: Japan’s new verb for losing out to AI",
+    "body": "Dictionary publisher Sanseido chose this slang verb as its word of the year. It describes being overtaken by AI, or having your work taken by it.",
+    "facts": [
+     "‘Gyu’ comes from the middle of the Japanese word for ‘singularity’, the point where AI passes humans. ‘Rareru’ is an ending often used when something unwelcome happens to you.",
+     "Sanseido says it appeared on social media in early 2025 and took off in 2026. Its editors choose words likely to last, not the most popular: only 14 of 2,527 entries suggested this one.",
+     "The word does not prove that AI is ending jobs. An OECD study across 13 countries found no sign of widespread losses so far. Slang can also fade fast, and some found the choice too early."
+    ],
+    "def": "No longer used or needed because something newer exists.",
+    "em": "Gyurareru",
+    "line": "being overtaken by AI"
+   },
+   "ko": {
+    "title": "‘규라레루’, AI에 밀려난다는 일본의 새 동사",
+    "body": "일본 사전 출판사 산세이도가 올해의 단어로 이 속어를 골랐다. AI에 뒤처지거나 일을 빼앗긴다는 뜻이다.",
+    "facts": [
+     "‘규’는 AI가 사람을 넘어서는 시점인 ‘싱귤래리티’의 일본어 발음 가운데에서 왔다. ‘라레루’는 달갑지 않은 일을 당할 때 자주 붙는 말끝이다.",
+     "산세이도는 2025년 초 SNS에 나타나 2026년에 크게 퍼졌다고 했다. 인기보다 오래 남을 말을 고른다. 응모 2,527건 가운데 이 말은 14건뿐이었다.",
+     "이 말이 AI가 일자리를 없앤다는 증거는 아니다. 13개국을 살핀 OECD 연구에서는 아직 대규모 감소가 보이지 않았다. 선정이 이르다는 의견도 있었다."
+    ],
+    "def": "새것이 나와 더는 쓰이지 않는.",
+    "em": "규라레루",
+    "line": "AI에 뒤처지거나 일을 빼앗긴다"
+   }
+  },
+  {
+   "cat": "memes",
+   "source": "용데브 (yongdev.dev)",
+   "date": "2026-12-25",
+   "url": "https://yongdev.dev/post/2026%EB%85%84-12%EC%9B%94-%EB%A7%88%EC%A7%80%EB%A7%89-%EC%A3%BC-sns-%ED%8A%B8%EB%A0%8C%EB%93%9C%EB%B0%88-top-10",
+   "pic": "laugh",
+   "word": "remix",
+   "ipa": "/ˈriːmɪks/",
+   "en": {
+    "title": "‘Huss huss huss’, the sound everyone is lip-syncing",
+    "body": "A voice from a Roblox-style cartoon was mixed with Brazilian funk. Now people mouth the words and dance along. A Korean blogger ranks it first among late December trends.",
+    "facts": [
+     "How to use it: play the sound, move your lips to the voice, then dance when the beat drops. The K-pop group CORTIS has posted one too.",
+     "The tracking site Virlo counted 3,809 creators using it on December 24. That is one site’s count, not a full total.",
+     "Its start date is unclear. The blog’s data points to November 20, while a Korean meme dictionary says a TikTok cartoon started it on November 13. The ranking is the blogger’s own view."
+    ],
+    "def": "A new version of a song or sound made by changing the original.",
+    "em": "Huss huss huss",
+    "line": "mouth the words and dance along"
+   },
+   "ko": {
+    "title": "입만 벙긋하면 되는 ‘후스 후스’",
+    "body": "로블록스풍 애니메이션의 목소리에 브라질 펑크를 섞은 소리다. 사람들은 입 모양을 맞추고 춤을 춘다. 한 국내 블로그는 12월 마지막 주 유행 1위로 꼽았다.",
+    "facts": [
+     "쓰는 법: 소리를 틀고 목소리에 맞춰 입을 움직이다가 박자가 터지면 춤춘다. 그룹 코르티스도 영상을 올렸다.",
+     "집계 사이트 ‘바이를로’는 12월 24일 기준 3,809명이 이 소리를 썼다고 셌다. 한 사이트의 집계일 뿐 전체 수는 아니다.",
+     "시작한 날은 분명하지 않다. 블로그가 본 자료는 11월 20일, 다른 밈 사전은 11월 13일 틱톡 애니메이션이라고 한다. 순위도 블로거 개인의 판단이다."
+    ],
+    "def": "원래 소리를 바꿔 새로 만든 것.",
+    "em": "후스 후스",
+    "line": "입 모양을 맞추고 춤을 춘다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "Parade / Yahoo",
+   "date": "2026-12-28",
+   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/bing-crosbys-ultimate-christmas-tops-030855780.html",
+   "pic": "vinyl",
+   "word": "streaming",
+   "ipa": "/ˈstriːmɪŋ/",
+   "en": {
+    "title": "Bing Crosby is No. 1 again, almost 69 years later",
+    "body": "The singer died in 1977. This week his Ultimate Christmas leads the US album chart, his first No. 1 album since January 1958.",
+    "facts": [
+     "The gap is 68 years, 11 months and 27 days, a new record. Barbra Streisand held the old one, with nearly 52 years between her No. 1 albums in 1964 and 2016.",
+     "The album came out in 2024 and includes White Christmas. It earned 113,000 units in the week of December 18 to 24, mostly from streaming.",
+     "Holiday albums rarely reach the top: this is only the 11th, and the first in ten years. The count covers just the United States, in the week before Christmas."
+    ],
+    "def": "Playing music or video online without downloading it.",
+    "em": "almost 69 years later",
+    "line": "his first No. 1 album since January 1958"
+   },
+   "ko": {
+    "title": "빙 크로스비, 69년 만에 다시 1위",
+    "body": "1977년에 세상을 떠난 가수의 음반 ‘얼티밋 크리스마스’가 이번 주 미국 앨범 차트 1위에 올랐다. 1958년 1월 이후 처음이다.",
+    "facts": [
+     "두 1위 사이는 68년 11개월 27일로 새 기록이다. 전에는 바브라 스트라이샌드가 1964년과 2016년 사이, 약 52년으로 가장 길었다.",
+     "2024년에 나온 음반으로 ‘화이트 크리스마스’가 들어 있다. 12월 18~24일 한 주에 11만 3천 장어치를 기록했고, 대부분 스트리밍이었다.",
+     "성탄 음반이 1위에 오르는 일은 드물다. 이번이 열한 번째이고 10년 만이다. 다만 미국만 센 것이고, 성탄절 직전 한 주의 성적이다."
+    ],
+    "def": "내려받지 않고 온라인으로 바로 듣기.",
+    "em": "69년 만에",
+    "line": "1958년 1월 이후 처음"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "JSTOR Daily",
+   "date": "2026-12-28",
+   "url": "https://daily.jstor.org/how-childrens-books-celebrated-destruction/",
+   "pic": "stack",
+   "word": "demolish",
+   "ipa": "/dɪˈmɑːlɪʃ/",
+   "en": {
+    "title": "When the bulldozer was a hero in children’s books",
+    "body": "After World War II, American picture books cheered for bulldozers. Historian Francesca Russello Ammon argues they taught children to see clearing land as progress.",
+    "facts": [
+     "Benny the Bulldozer came out in 1947 and Buster the Bulldozer in 1952. Ammon says such books left out the harm, and that building, car and gas companies backed some of them.",
+     "In real life, about 6 million homes were torn down in US cities between 1950 and 1970. Communities of color were pushed out more than others.",
+     "Not every book agreed. By 1969 and 1970, stories for older readers showed people losing or saving homes. Ammon’s study is from 2012, and the article does not say how many books she read."
+    ],
+    "def": "To destroy a building completely.",
+    "em": "bulldozer was a hero",
+    "line": "cheered for bulldozers"
+   },
+   "ko": {
+    "title": "불도저가 주인공이던 시절의 어린이책",
+    "body": "2차 세계대전 뒤 미국 그림책은 불도저를 응원했다. 역사학자 프란체스카 루셀로 애먼은 이런 책이 땅을 밀어내는 일을 발전으로 가르쳤다고 본다.",
+    "facts": [
+     "1947년에는 ‘불도저 베니’, 1952년에는 ‘불도저 버스터’가 나왔다. 애먼은 이런 책이 피해를 보여 주지 않았고, 일부는 건설·자동차·가스 회사가 도왔다고 말한다.",
+     "현실에서는 1950~1970년에 미국 도시에서 집 약 600만 채가 헐렸다. 유색인 공동체가 더 많이 밀려났다.",
+     "모든 책이 그랬던 것은 아니다. 1969년과 1970년에는 집을 지키거나 잃는 이야기도 나왔다. 2012년 연구이며, 몇 권을 살폈는지는 기사에 없다."
+    ],
+    "def": "건물을 완전히 헐다.",
+    "em": "불도저가 주인공",
+    "line": "그림책은 불도저를 응원했다"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "kr",
+   "source": "Seoul Economic Daily",
+   "date": "2026-12-29",
+   "url": "https://m.sedaily.com/article/20132279",
+   "pic": "scale",
+   "word": "lapse",
+   "ipa": "/læps/",
+   "en": {
+    "title": "Three Korean laws saved, five still up against the clock",
+    "body": "On December 29 Korea’s parliament extended three expiring laws, including one on youth jobs. Five more are held up by a filibuster planned to run to the end of the year.",
+    "facts": [
+     "The People Power Party had planned to block all eight, then let three through. It says it will go on until there is a vote on canceling Chief Justice Cho Hee-dae’s impeachment.",
+     "The ruling Democratic Party asks it to stop, and says its members will stay in parliament until midnight on December 31. Ending a filibuster takes 24 hours and 180 votes.",
+     "So only one or two more bills are likely to pass in time. If the rest lapse, a housing fund and special support for Sejong City would end. Four troop missions abroad were also extended."
+    ],
+    "def": "To end because nobody renewed it in time.",
+    "em": "against the clock",
+    "line": "extended three expiring laws"
+   },
+   "ko": {
+    "title": "끝나는 법 3건은 연장, 5건은 시간과 싸움",
+    "body": "12월 29일 국회가 청년고용법 등 곧 끝나는 법 3건을 연장했다. 나머지 5건은 연말까지 이어질 필리버스터에 묶여 있다.",
+    "facts": [
+     "국민의힘은 여덟 건을 모두 막으려다 세 건은 풀었다. 조희대 대법원장 탄핵소추를 취소하는 결의안이 본회의에 오를 때까지 계속하겠다고 한다.",
+     "민주당은 필리버스터를 거두라고 요구하며 31일 자정까지 국회를 지키겠다고 했다. 필리버스터를 끝내려면 24시간이 지난 뒤 180표가 필요하다.",
+     "그래서 연내에 더 처리할 수 있는 법은 한두 건으로 꼽힌다. 나머지가 끝나면 지방주거복지기금과 세종시 특례가 사라진다. 해외 파병 연장안 4건은 통과됐다."
+    ],
+    "def": "제때 연장하지 않아 효력이 끝나다.",
+    "em": "시간과 싸움",
+    "line": "곧 끝나는 법 3건을 연장했다"
+   }
+  },
+  {
+   "cat": "memes",
+   "source": "NewsCubby",
+   "date": "2026-12-29",
+   "url": "https://www.newscubby.com/briefings/el-silbon-venezuelan-legend-tiktok",
+   "pic": "phone",
+   "word": "folklore",
+   "ipa": "/ˈfoʊklɔːr/",
+   "en": {
+    "title": "If the whistle sounds far away, the ghost is close",
+    "body": "El Silbón, ‘the Whistler’, is an old ghost story from the plains of Venezuela and Colombia. This month he is all over TikTok, sometimes near an electric bike.",
+    "facts": [
+     "In the legend, a young man who killed his father must wander forever with a sack of bones. A loud whistle means he is far off. A faint one means he may be right behind you.",
+     "How it is used: some clips retell the horror story. Others build up the fear as he comes closer, then turn it into a joke about riding an electric bike.",
+     "One clip was put at about 34.4 million views by December 28, but that comes from an outside tracker with partial data. The tale was passed on by voice, so its age is unknown."
+    ],
+    "def": "Old stories and customs passed on by ordinary people.",
+    "em": "ghost is close",
+    "line": "an old ghost story"
+   },
+   "ko": {
+    "title": "휘파람이 멀게 들리면 귀신은 바로 뒤에",
+    "body": "‘엘 실본’은 베네수엘라와 콜롬비아 초원에 전해 오는 휘파람 귀신이다. 요즘 틱톡 곳곳에 나타나고, 전기 자전거와 엮이기도 한다.",
+    "facts": [
+     "전설에서 아버지를 죽인 젊은이는 뼈가 든 자루를 메고 영원히 떠돈다. 휘파람이 크면 멀리 있고, 희미하면 바로 뒤에 있을지도 모른다.",
+     "쓰는 법: 무서운 이야기를 그대로 들려주거나, 귀신이 다가오는 긴장을 쌓다가 전기 자전거 농담으로 뒤집는다.",
+     "한 영상은 12월 28일까지 약 3,440만 회를 기록했다고 하나, 일부만 재는 외부 집계다. 입으로 전해진 이야기라 언제 생겼는지는 알 수 없다."
+    ],
+    "def": "사람들 사이에 전해 오는 옛이야기.",
+    "em": "귀신은 바로 뒤",
+    "line": "초원에 전해 오는 휘파람 귀신"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "The Quietus",
+   "date": "2026-12-28",
+   "url": "https://thequietus.com/interviews/juan-atkins-interview/",
+   "pic": "cassette",
+   "word": "pioneer",
+   "ipa": "/ˌpaɪəˈnɪr/",
+   "en": {
+    "title": "Juan Atkins on how Detroit techno was born",
+    "body": "The Quietus has republished long interviews with the late musician known as techno’s Originator. Dan Bean spoke with him in 2008 and 2009.",
+    "facts": [
+     "He grew up around his grandmother’s Hammond organ and taught himself drums, bass and guitar. Donna Summer’s I Feel Love, made with Giorgio Moroder, was a big influence.",
+     "With Rik Davis he formed Cybotron and made Alleys of Your Mind, first sold only as a 7-inch single. He says he had no idea that their track Clear would be a hit.",
+     "These are his own memories, told more than 20 years after the events. Who made the first techno record is still argued over."
+    ],
+    "def": "One of the first people to do something new.",
+    "em": "techno was born",
+    "line": "techno’s Originator"
+   },
+   "ko": {
+    "title": "후안 앳킨스가 말하는 디트로이트 테크노의 탄생",
+    "body": "‘테크노의 창시자’로 불린 고(故) 후안 앳킨스의 긴 인터뷰를 음악 매체 더 콰이어터스가 다시 실었다. 2008년과 2009년에 댄 빈이 만나 들은 이야기다.",
+    "facts": [
+     "할머니의 해먼드 오르간 곁에서 자랐고 드럼, 베이스, 기타를 혼자 익혔다. 조르조 모로더와 도나 서머의 ‘아이 필 러브’에서 큰 영향을 받았다고 한다.",
+     "릭 데이비스와 ‘사이보트론’을 꾸려 ‘앨리스 오브 유어 마인드’를 냈다. 처음에는 7인치 싱글로만 나왔다. ‘클리어’가 인기를 끌 줄은 몰랐다고 했다.",
+     "20년도 더 지난 뒤에 떠올린 본인의 기억이다. 첫 테크노 음반이 무엇인지는 지금도 의견이 갈린다."
+    ],
+    "def": "새로운 일을 맨 먼저 해낸 사람.",
+    "em": "테크노의 탄생",
+    "line": "‘테크노의 창시자’로 불린"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "AP / PBS News",
+   "date": "2026-12-29",
+   "url": "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china",
+   "pic": "mic",
+   "word": "endorse",
+   "ipa": "/ɪnˈdɔːrs/",
+   "en": {
+    "title": "Taiwan objects after Trump’s ‘China (Taiwan!)’ post",
+    "body": "On December 27 President Trump wrote that almost all chips are made in ‘China (Taiwan!)’. Taiwan’s foreign ministry called such remarks wrong.",
+    "facts": [
+     "President Lai Ching-te told a visiting US lawmaker that Taiwan is Taiwan, his office said. The foreign minister said America’s AI plans need the island, a major maker of chips.",
+     "US policy is to acknowledge Beijing’s claim that Taiwan is part of China without clearly endorsing it. The US has no formal ties with Taiwan but supplies it with weapons.",
+     "China says Trump told Xi Jinping this month that he does not support the views of Taiwan’s leader. The State Department calls that account inaccurate and says policy has not changed."
+    ],
+    "def": "To say publicly that you support or agree with something.",
+    "em": "China (Taiwan!)",
+    "line": "almost all chips are made in"
+   },
+   "ko": {
+    "title": "트럼프의 ‘중국(대만!)’ 글에 대만이 반발",
+    "body": "12월 27일 트럼프 대통령이 거의 모든 반도체가 ‘중국(대만!)’에서 만들어진다고 썼다. 대만 외교부는 잘못된 발언이라고 했다.",
+    "facts": [
+     "대만 총통실은 라이칭더 총통이 미국 의원에게 “대만은 대만”이라고 강조했다고 밝혔다. 외교부장은 미국의 AI 계획에 대만이 필요하다고 했다.",
+     "미국은 대만이 중국의 일부라는 중국의 입장을 인지하되 분명히 지지하지는 않는다. 대만과 공식 외교 관계는 없지만 무기를 공급한다.",
+     "중국은 트럼프가 이달 시진핑에게 대만 지도자의 견해를 지지하지 않는다고 말했다고 전했다. 미 국무부는 부정확한 설명이며 정책은 그대로라고 했다."
+    ],
+    "def": "공개적으로 지지하거나 동의하다.",
+    "em": "중국(대만!)",
+    "line": "거의 모든 반도체"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Electric Literature",
+   "date": "2026-12-29",
+   "url": "https://electricliterature.com/10-poetry-collections-that-challenge-what-is-expected-of-the-body/",
+   "pic": "book",
+   "word": "inherit",
+   "ipa": "/ɪnˈherɪt/",
+   "en": {
+    "title": "Ten poetry books about what a body carries",
+    "body": "Shandela Contreras picks ten collections in which the body holds family grief, hard work and violence, but also joy and the right to say no.",
+    "facts": [
+     "Cameron Barnett’s Murmur starts from his own heart condition. Seven short poems link being watched by doctors with being watched because he is Black.",
+     "Taylor Byas borrows the shape of the musical The Wiz to follow a Black woman leaving Chicago’s South Side. Asa Drake writes of the Philippines, the American South and migrant work.",
+     "The list mixes first books with later ones and thin chapbooks with full collections. It is one writer’s choice, and it does not say when each book came out."
+    ],
+    "def": "To receive something from your family or from people before you.",
+    "em": "what a body carries",
+    "line": "the body holds family grief"
+   },
+   "ko": {
+    "title": "몸이 짊어진 것을 쓴 시집 열 권",
+    "body": "샨델라 콘트레라스가 시집 열 권을 골랐다. 시 속의 몸은 물려받은 슬픔과 노동, 폭력을 품으면서도 기쁨과 거절할 권리를 말한다.",
+    "facts": [
+     "캐머런 바넷의 ‘머머’는 자신의 심장병에서 출발한다. 짧은 시 일곱 편이 의사의 눈길과 흑인을 감시하는 눈길을 나란히 놓는다.",
+     "테일러 바이어스는 뮤지컬 ‘더 위즈’의 틀을 빌려 시카고 남부를 떠나는 흑인 여성을 그린다. 에이사 드레이크는 필리핀과 미국 남부, 이주 노동을 쓴다.",
+     "첫 시집과 그다음 시집, 얇은 소책자가 섞여 있다. 한 사람이 고른 목록이고, 책마다 언제 나왔는지는 적혀 있지 않다."
+    ],
+    "def": "앞선 세대에게서 물려받다.",
+    "em": "몸이 짊어진 것",
+    "line": "물려받은 슬픔과 노동, 폭력"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "The Express Gazette / DW",
+   "date": "2026-12-29",
+   "url": "https://www.express-gazette.com/world/bangladesh-blocks-ousted-premier-hasina-from-crossing-border-338831",
+   "pic": "umbrella",
+   "word": "barricade",
+   "ipa": "/ˈbærɪkeɪd/",
+   "en": {
+    "title": "Hasina reaches Bangladesh’s border and is turned back",
+    "body": "On December 28 former prime minister Sheikh Hasina came to the Indian side of the Benapole crossing. Sandbags, trucks and security forces blocked the way, and she left.",
+    "facts": [
+     "She fled in 2024 after a student-led uprising, and a court later sentenced her to death in her absence. She denies ordering the deadly crackdown and calls today’s authorities illegal.",
+     "Bangladesh’s foreign ministry called it a staged event and said Indian help for it was a grave concern. India said she wished to go back of her own free will.",
+     "Reuters reported deadly clashes that day between her supporters, rivals and security forces. This article gives no death toll. Hasina hinted that she would try again."
+    ],
+    "def": "A line of objects set up to stop people from passing.",
+    "em": "turned back",
+    "line": "the Indian side of the Benapole crossing"
+   },
+   "ko": {
+    "title": "하시나 전 총리, 방글라데시 국경에서 돌아섰다",
+    "body": "12월 28일 셰이크 하시나 전 총리가 인도 쪽 베나폴 국경 검문소에 왔다. 모래주머니와 트럭, 보안군이 길을 막았고 그는 발길을 돌렸다.",
+    "facts": [
+     "2024년 학생들이 이끈 봉기 뒤 나라를 떠났고, 법원은 본인 없이 사형을 선고했다. 그는 유혈 진압을 지시하지 않았다며 지금 당국이 불법이라고 말한다.",
+     "방글라데시 외교부는 꾸며 낸 행사이며 인도가 도운 점이 크게 우려된다고 했다. 인도는 하시나가 스스로 돌아가기를 원했다고 밝혔다.",
+     "로이터는 이날 지지자와 반대편, 보안군이 충돌해 숨진 사람이 있다고 전했다. 이 기사에 사망자 수는 없다. 하시나는 다시 시도할 뜻을 내비쳤다."
+    ],
+    "def": "지나가지 못하게 쌓아 막은 것.",
+    "em": "국경에서 돌아섰다",
+    "line": "인도 쪽 베나폴 국경 검문소"
+   }
+  }
+ ]
+}
