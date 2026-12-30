@@ -1,0 +1,438 @@
+{
+ "date": "2026-12-31",
+ "items": [
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "The Defense Post",
+   "date": "2026-12-30",
+   "url": "https://thedefensepost.com/2026/12/30/un-chief-condemns-us-strike-on-cuba-at-emergency-security-council-meeting/",
+   "pic": "globe",
+   "word": "restraint",
+   "ipa": "/rɪˈstreɪnt/",
+   "en": {
+    "title": "UN meeting on Cuba ends without a vote",
+    "body": "The UN Security Council met on December 29 about the US strike near Havana. UN chief António Guterres said it broke international law and asked both sides for restraint.",
+    "facts": [
+     "US ambassador Mike Waltz said the strike protected Americans from a growing threat 90 miles off Florida, and that Cuba was storing drone technology with Iran’s help.",
+     "Cuba’s ambassador called the attack illegal and unprovoked. He said Cuba has no weapons meant to attack the US. Russia and China backed Cuba; Argentina and Colombia sided with Washington.",
+     "The report shows no proof of the drone threat. Mexico offered to help the two sides talk. Cuba has asked for a General Assembly session, where no country has a veto."
+    ],
+    "def": "Calm, controlled behavior, even when you could act with force.",
+    "em": "without a vote",
+    "line": "asked both sides for restraint"
+   },
+   "ko": {
+    "title": "쿠바 공습 다룬 안보리, 표결 없이 끝나",
+    "body": "유엔 안전보장이사회가 12월 29일 미국의 쿠바 공습을 논의했다. 구테흐스 사무총장은 국제법 위반이라며 양쪽에 자제를 요청했다.",
+    "facts": [
+     "왈츠 미국 대사는 플로리다에서 145km 떨어진 곳의 커지는 위협을 막았다고 했다. 쿠바가 이란의 도움으로 드론 기술을 쌓아 왔다는 주장이다.",
+     "쿠바 대사는 이유 없는 불법 공격이라며 미국을 공격할 무기가 없다고 했다. 러시아와 중국은 쿠바를, 아르헨티나와 콜롬비아는 미국을 편들었다.",
+     "기사에는 드론 위협의 증거가 나오지 않는다. 멕시코는 대화를 돕겠다고 했다. 쿠바는 거부권이 없는 유엔 총회를 열어 달라고 요청했다."
+    ],
+    "def": "힘을 쓸 수 있어도 참고 억누름.",
+    "em": "표결 없이",
+    "line": "양쪽에 자제를 요청"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "Math Bonk!",
+   "date": "2026-12-24",
+   "url": "https://mathbonk.com/blog/2027-year-game/",
+   "pic": "dice",
+   "word": "factorial",
+   "ipa": "/fækˈtɔːriəl/",
+   "en": {
+    "title": "Can you make 1 to 100 from just 2, 0, 2 and 7?",
+    "body": "A New Year puzzle: Use each digit of 2027 exactly once, in any order, and try to build every whole number from 1 to 100. A math site has posted answers.",
+    "facts": [
+     "You may join digits, as in 20 or 72, and use + − × ÷, brackets, powers, square roots and factorials. An easy one to start: 20 × (7 − 2) = 100.",
+     "The site says 39 of the numbers need only + − × ÷ and brackets. Others are harder. For 39, it takes the square root of 2 to the power 20, takes the root again to get 32, then adds 7.",
+     "It says 14 numbers, such as 41 and 91, need extra tools like a decimal point. That comes from its own computer search, which the page does not show, so you could try to beat it."
+    ],
+    "def": "A number times every whole number below it: 4! = 4 × 3 × 2 × 1.",
+    "em": "1 to 100",
+    "line": "Use each digit of 2027 exactly once"
+   },
+   "ko": {
+    "title": "2, 0, 2, 7로 1부터 100까지 만들기",
+    "body": "새해마다 즐기는 ‘연도 게임’이다. 2027의 네 숫자를 한 번씩만 써서 1부터 100까지 모든 수를 만든다. 한 수학 학습 사이트가 답을 공개했다.",
+    "facts": [
+     "20이나 72처럼 숫자를 붙여도 되고 사칙연산, 괄호, 거듭제곱, 제곱근, 팩토리얼을 쓸 수 있다. 쉬운 예는 20 × (7 − 2) = 100이다.",
+     "39개는 사칙연산과 괄호만으로 된다고 한다. 39를 만드는 법은 어렵다. 2의 20제곱에 제곱근을 두 번 씌워 32를 얻고 7을 더한다.",
+     "41과 91 등 14개는 소수점 같은 도구가 더 필요하다고 한다. 사이트가 컴퓨터로 찾아본 결과인데 과정은 공개하지 않았다. 직접 도전해 볼 만하다."
+    ],
+    "def": "1부터 그 수까지 모두 곱한 값(계승).",
+    "em": "1부터 100까지",
+    "line": "네 숫자를 한 번씩만 써서"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "ABC News Australia",
+   "date": "2026-12-29",
+   "url": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
+   "pic": "type",
+   "word": "immersion",
+   "ipa": "/ɪˈmɜːrʒən/",
+   "en": {
+    "title": "A school where English will come second",
+    "body": "From February, the youngest class at a school in Coffs Harbour, Australia, will learn almost entirely in Gumbaynggirr, an Aboriginal language with few fluent speakers.",
+    "facts": [
+     "Children will learn to read and write in Gumbaynggirr until Year 4. School director Clark Webb says they will then use those skills in English. The school has 91 students.",
+     "Stephen May, a language education professor in Auckland, says at least half of lessons should be in the target language, and ideally up to 90 percent in the early years.",
+     "Teachers are the hard part. Only three are proficient in the language now, and four more fluent speakers are close to qualifying. The article quotes no one who opposes the plan."
+    ],
+    "def": "Learning a language by using it all day, not just in one class.",
+    "em": "English",
+    "line": "almost entirely in Gumbaynggirr"
+   },
+   "ko": {
+    "title": "영어가 두 번째 언어가 되는 학교",
+    "body": "호주 콥스하버의 한 학교가 2월부터 가장 어린 반을 거의 굼바잉기르어로만 가르친다. 유창한 사람이 얼마 남지 않은 원주민 언어다.",
+    "facts": [
+     "아이들은 4학년까지 이 언어로 읽기와 쓰기를 배운다. 클라크 웹 교장은 그 능력을 영어에도 쓰게 된다고 말한다. 학생은 모두 91명이다.",
+     "오클랜드대의 언어 교육학자 스티븐 메이는 수업의 절반 이상을 배우려는 언어로 해야 하고, 저학년은 90%까지가 이상적이라고 말한다.",
+     "어려운 점은 교사다. 지금 이 언어에 능숙한 교사는 셋뿐이고, 유창한 네 명이 자격 취득을 앞두고 있다. 기사에 반대 의견은 나오지 않는다."
+    ],
+    "def": "배우려는 언어로 온종일 생활하는 학습.",
+    "em": "두 번째 언어",
+    "line": "거의 굼바잉기르어로만"
+   }
+  },
+  {
+   "cat": "memes",
+   "source": "meme.com",
+   "date": "2026-12-29",
+   "url": "https://meme.com/memes/doom-demands-a-banana-split",
+   "pic": "laugh",
+   "word": "villain",
+   "ipa": "/ˈvɪlən/",
+   "en": {
+    "title": "Why Doctor Doom is asking for a banana split",
+    "body": "In a 2012 Spider-Man cartoon, the villain Doctor Doom is tied up at a table and demands a dessert. With a new Avengers film in theaters, that one line is everywhere again.",
+    "facts": [
+     "How to use it: put the serious voice, often made higher and set to music, over a video that has nothing to do with it. Film scenes, action figures and a Lego version have all been used.",
+     "Meme.com says the edited sound began on August 29, 2026, with a TikTok account that plays Doctor Doom. The original scene is from the series ‘Ultimate Spider-Man’.",
+     "The site links the late December jump to the film ‘Avengers: Doomsday’. That is its own reading. It lists videos with over a million views but does not say how it checked the counts."
+    ],
+    "def": "The bad character in a story.",
+    "em": "banana split",
+    "line": "demands a dessert"
+   },
+   "ko": {
+    "title": "닥터 둠은 왜 바나나 스플릿을 찾을까",
+    "body": "2012년 스파이더맨 만화에서 악당 닥터 둠은 식탁에 묶인 채 디저트를 내놓으라고 한다. 새 어벤져스 영화가 개봉하면서 이 대사가 다시 퍼졌다.",
+    "facts": [
+     "쓰는 법: 진지한 목소리를 높게 바꾸고 음악을 깔아 아무 상관 없는 영상에 붙인다. 영화 장면, 피규어, 레고로 만든 영상도 있다.",
+     "밈닷컴은 2026년 8월 29일 닥터 둠을 흉내 내는 틱톡 계정이 편집한 소리에서 시작됐다고 한다. 원래 장면은 ‘얼티밋 스파이더맨’에 나온다.",
+     "12월 말에 다시 뜬 것이 영화 ‘어벤져스: 둠스데이’ 덕분이라는 말은 이 사이트의 해석이다. 100만 회가 넘는다는 조회수도 확인 방법은 밝히지 않았다."
+    ],
+    "def": "이야기 속의 악당.",
+    "em": "바나나 스플릿",
+    "line": "디저트를 내놓으라고 한다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "SPIN",
+   "date": "2026-12-27",
+   "url": "https://www.spinmagazine.com/2026/12/frank-ocean-new-song/",
+   "pic": "wave",
+   "word": "ballad",
+   "ipa": "/ˈbæləd/",
+   "en": {
+    "title": "Frank Ocean returns with a song that has no title",
+    "body": "On December 27 the singer posted a six-minute acoustic song on Instagram. SPIN calls it his first new song in six years, a sad Christmas ballad about loneliness and rejection.",
+    "facts": [
+     "It opens with a spoken greeting from the actress Taylor Russell, who says sorry for being late. Fans have started calling the song ‘My Letter’, but that is not an official name.",
+     "The words move from worries about love to the economists Karl Marx and John Maynard Keynes. When SPIN wrote its story, the song was not on the big streaming services.",
+     "Sources disagree on his last release: SPIN names a 2021 track, while JamBase says his last official singles came in 2020. His last album, ‘Blonde’, is from 2016."
+    ],
+    "def": "A slow song, often about love or sadness.",
+    "em": "no title",
+    "line": "a six-minute acoustic song on Instagram"
+   },
+   "ko": {
+    "title": "프랭크 오션, 제목 없는 노래로 돌아오다",
+    "body": "가수 프랭크 오션이 12월 27일 인스타그램에 6분짜리 어쿠스틱 곡을 올렸다. 스핀은 6년 만의 신곡으로, 외로움을 담은 슬픈 성탄 노래라고 전했다.",
+    "facts": [
+     "배우 테일러 러셀이 늦어서 미안하다고 말하며 시작한다. 팬들은 ‘마이 레터’라고 부르지만 공식 제목은 아니다.",
+     "가사는 사랑의 불안에서 경제학자 마르크스와 케인스 이야기로 넘어간다. 기사가 나올 때까지 주요 음원 서비스에는 올라오지 않았다.",
+     "마지막 발표곡은 매체마다 다르게 적었다. 스핀은 2021년 곡을, 잼베이스는 2020년 싱글을 꼽는다. 앨범 ‘블론드’는 2016년에 나왔다."
+    ],
+    "def": "사랑이나 슬픔을 담은 느린 노래.",
+    "em": "제목 없는 노래",
+    "line": "6분짜리 어쿠스틱 곡"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Language Arts",
+   "date": "2026-12-23",
+   "url": "https://languagearts.substack.com/p/dinah-panky-brooke-interview-mcnally-editions",
+   "pic": "candle",
+   "word": "candid",
+   "ipa": "/ˈkændɪd/",
+   "en": {
+    "title": "At 90, a novelist meets her new young readers",
+    "body": "Dinah Brooke wrote bold novels in the 1970s and then stopped. Two are back in print, and in an interview she says she is surprised that young women see themselves in them.",
+    "facts": [
+     "McNally Editions brought back ‘Lord Jim at Home’ in 2023 and ‘Love Life of a Cheltenham Lady’ in 2025. The second was her first novel, published in 1971.",
+     "She says she was upset at first that so little had changed for women in 50 years. Then she met her young readers in New York and was impressed by them.",
+     "She stopped after a stay in India, feeling she had said all she wanted to say. Her advice to young writers: write what you truly feel, even things you would not want anyone to know."
+    ],
+    "def": "Open and honest, even about difficult things.",
+    "em": "new young readers",
+    "line": "surprised that young women see themselves in them"
+   },
+   "ko": {
+    "title": "아흔 살 소설가가 만난 젊은 독자들",
+    "body": "다이나 브룩은 1970년대에 대담한 소설을 쓰고 펜을 놓았다. 두 권이 다시 나온 지금, 젊은 여성들이 공감해 놀랐다고 인터뷰에서 말한다.",
+    "facts": [
+     "맥널리 에디션스가 2023년 ‘로드 짐 앳 홈’, 2025년 ‘첼트넘 숙녀의 연애 생활’을 다시 냈다. 뒤의 책은 1971년에 나온 첫 소설이다.",
+     "50년 동안 여성의 삶이 별로 바뀌지 않은 것 같아 처음에는 속상했다고 한다. 뉴욕에서 젊은 독자들을 만나고는 깊은 인상을 받았다.",
+     "인도에서 지낸 뒤 하고 싶은 말을 다 했다고 느껴 그만 썼다. 젊은 작가에게는 남에게 알리기 싫은 것까지 진짜 느낌을 쓰라고 권한다."
+    ],
+    "def": "어려운 일도 숨김없이 솔직한.",
+    "em": "젊은 독자들",
+    "line": "젊은 여성들이 공감해 놀랐다"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "kr",
+   "source": "Kyunghyang Shinmun",
+   "date": "2026-12-30",
+   "url": "https://www.khan.co.kr/en/article/202612301832007/",
+   "pic": "hourglass",
+   "word": "impeach",
+   "ipa": "/ɪmˈpiːtʃ/",
+   "en": {
+    "title": "One day left, and Korea’s parties still blame each other",
+    "body": "Five bills to extend expiring Korean laws were still stuck on December 30, a day before the deadline. The fight is over a motion to impeach Chief Justice Cho Hee-dae.",
+    "facts": [
+     "The opposition People Power Party is holding a filibuster, a debate with no time limit. It says it will go on unless the motion against the chief justice is withdrawn.",
+     "The ruling Democratic Party’s floor leader, Han Byung-do, held an overnight sit-in and warned of economic trouble from January 1. His rival Jeong Jeom-sig called such claims false.",
+     "Ending the debate takes 180 votes. Four small parties close to the government say they will not help, in protest at longer troop missions abroad. The outcome was still open."
+    ],
+    "def": "To formally accuse a top official of wrongdoing, to remove them.",
+    "em": "One day left",
+    "line": "Five bills to extend expiring Korean laws"
+   },
+   "ko": {
+    "title": "시한 하루 앞, 여야는 여전히 네 탓 공방",
+    "body": "곧 효력이 끝나는 법을 연장할 법안 5건이 시한 하루 전인 12월 30일에도 묶여 있었다. 조희대 대법원장 탄핵안을 둘러싼 대립 때문이다.",
+    "facts": [
+     "야당인 국민의힘은 시간제한 없는 토론인 필리버스터를 하고 있다. 대법원장 탄핵안을 거두지 않으면 계속하겠다고 한다.",
+     "여당인 더불어민주당 한병도 원내대표는 밤샘 농성을 하며 1월 1일부터 경제에 혼란이 온다고 했다. 국민의힘 정점식 원내대표는 거짓이라고 맞섰다.",
+     "토론을 끝내려면 180표가 필요하다. 범여권 네 정당은 전날 통과된 파병 연장에 항의해 돕지 않겠다고 했다. 기사가 나올 때까지 결론은 없었다."
+    ],
+    "def": "고위 공직자의 파면을 정식으로 요구하다.",
+    "em": "시한 하루 앞",
+    "line": "법을 연장할 법안 5건"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Language Log",
+   "date": "2026-12-27",
+   "url": "https://languagelog.ldc.upenn.edu/nll/?p=74779",
+   "pic": "book",
+   "word": "gloss",
+   "ipa": "/ɡlɑːs/",
+   "en": {
+    "title": "Spilled tea, and a Greek word with too many meanings",
+    "body": "Tea wiped out one word in linguist Mark Liberman’s book. It was ‘poros’, a name from Plato, translated there as ‘excess’. That seemed odd, so he went to check.",
+    "facts": [
+     "In Greek, ‘poros’ could mean a river crossing, a path, a way to get something done, or a source of money. In Plato’s ‘Symposium’, Poros is also a character, the father of Love.",
+     "He compared translations from 1840 to 2026. They call the character ‘Plenty’ or ‘Resource’. He did not find ‘Excess’ in any of them.",
+     "Some modern thinkers are said to read the name as ‘excess’, as Poros gets drunk at a feast. But Liberman got that explanation from an AI, Gemini, and gives no other source for it."
+    ],
+    "def": "A short note that explains what a word means.",
+    "em": "Greek word",
+    "line": "translated there as ‘excess’"
+   },
+   "ko": {
+    "title": "쏟은 차가 불러낸 그리스어 ‘포로스’",
+    "body": "언어학자 마크 리버먼의 책에 차가 쏟아져 단어 하나가 지워졌다. 플라톤 글에 나오는 이름 ‘포로스’였다. ‘과잉’이라는 번역이 이상해 찾아 나섰다.",
+    "facts": [
+     "그리스어 ‘포로스’는 강을 건너는 곳, 길, 일을 해낼 방법, 돈이 나올 곳을 뜻했다. 플라톤의 ‘향연’에서는 사랑의 신의 아버지 이름이기도 하다.",
+     "1840년부터 2026년까지 나온 영어 번역을 견주어 보니 ‘풍요’나 ‘방편’으로 옮겼다. ‘과잉’이라고 한 번역은 찾지 못했다.",
+     "포로스가 잔치에서 취한 장면 때문에 ‘과잉’으로 읽는 현대 사상가도 있다고 한다. 다만 이 설명은 AI 제미나이의 답이고 다른 출처는 없다."
+    ],
+    "def": "낱말의 뜻을 짧게 풀어 쓴 설명.",
+    "em": "포로스",
+    "line": "‘과잉’이라는 번역이 이상해"
+   }
+  },
+  {
+   "cat": "memes",
+   "source": "이투데이 (Etoday)",
+   "date": "2026-12-22",
+   "url": "https://www.etoday.co.kr/news/view/2664143",
+   "pic": "smile",
+   "word": "mismatch",
+   "ipa": "/ˈmɪsmætʃ/",
+   "en": {
+    "title": "How the gamers’ ‘GG’ became ‘jwejwe-iya’ in Korea",
+    "body": "Gamers type ‘GG’, for ‘good game’, when a match ends. In Korea it has turned into the funny cry ‘jwejwe-iya’, which Etoday lists among the memes of 2026.",
+    "facts": [
+     "In November the actor Go Soo posted a photo of a sightseeing train with the words ‘healing’ and ‘jwejwe-iya’. When he edited the caption, fans asked him to bring it back.",
+     "How to use it: shout it as a cheer, even when no game is involved. Etoday says the fun is the gap between the calm scene and the silly word, so non-gamers laugh too.",
+     "Etoday does not say who started it. The summary of a page on the site Tripsoda credits the way a streamer, Jeoladet, says ‘GG’. We could not confirm that."
+    ],
+    "def": "Two things that do not fit together.",
+    "em": "jwejwe-iya",
+    "line": "Gamers type ‘GG’"
+   },
+   "ko": {
+    "title": "게임 인사 ‘GG’가 ‘줴줴이야’가 되기까지",
+    "body": "게임이 끝날 때 건네는 인사 ‘GG’가 ‘줴줴이야’라는 우스운 외침으로 바뀌었다. 이투데이는 이 말을 2026년의 밈 가운데 하나로 꼽았다.",
+    "facts": [
+     "11월 배우 고수가 관광열차 사진에 ‘힐링’과 ‘줴줴이야’를 함께 적어 올렸다. 그가 글을 고치자 팬들은 다시 써 달라고 했다.",
+     "쓰는 법: 게임과 상관없는 일에도 감탄사처럼 외친다. 이투데이는 상황과 말이 어긋나는 재미 덕에 게임을 몰라도 웃게 된다고 풀이했다.",
+     "누가 시작했는지 이투데이는 밝히지 않았다. 트립소다의 글 소개에는 스트리머 저라뎃의 ‘GG’ 발음에서 나왔다고 돼 있으나 확인하지는 못했다."
+    ],
+    "def": "서로 어울리지 않고 어긋남.",
+    "em": "줴줴이야",
+    "line": "게임이 끝날 때 건네는 인사"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "The Rio Times",
+   "date": "2026-12-30",
+   "url": "https://www.riotimesonline.com/serbia-student-president-saicic-explained-2026/",
+   "pic": "stack",
+   "word": "turnout",
+   "ipa": "/ˈtɜːrnaʊt/",
+   "en": {
+    "title": "Serbia’s students get their president, on a low turnout",
+    "body": "Chemistry professor Radomir Saičić, backed by Serbia’s student movement, won the December 27 election with about 85 percent. Only about a third of voters took part.",
+    "facts": [
+     "The party of former president Aleksandar Vučić put up no candidate. He asked whether it should ‘give legitimacy to their revolution’, and blamed the low turnout on persecution of his side.",
+     "Saičić says joining the students was a moral duty, not the start of a political career. The Student List also holds 140 of the 250 seats in parliament after an October election.",
+     "The numbers are early ones, from nearly all polling stations. Turnout was over 54 percent in the last three such votes, but a low figure does not cancel the result under Serbian law."
+    ],
+    "def": "The share of people who actually vote in an election.",
+    "em": "students",
+    "line": "won the December 27 election"
+   },
+   "ko": {
+    "title": "세르비아 학생들이 민 후보, 대통령 당선",
+    "body": "학생 운동의 지지를 받은 화학 교수 라도미르 사이치치가 12월 27일 세르비아 대선에서 약 85%를 얻어 이겼다. 투표율은 33%쯤이었다.",
+    "facts": [
+     "부치치 전 대통령의 당은 후보를 내지 않았다. 그는 ‘그들의 혁명에 정당성을 줘야 하느냐’고 물었고, 낮은 투표율은 자기 쪽을 박해한 탓이라고 했다.",
+     "사이치치는 학생들과 함께한 것이 정치 경력의 시작이 아니라 도덕적 의무였다고 말한다. 학생 명부는 10월 총선에서 250석 중 140석을 얻었다.",
+     "거의 모든 투표소를 센 잠정 결과다. 지난 세 차례 대선 투표율은 54%를 넘었다. 다만 세르비아 법에서는 투표율이 낮아도 결과는 유효하다."
+    ],
+    "def": "선거에서 실제로 투표한 사람의 비율.",
+    "em": "학생들",
+    "line": "세르비아 대선에서 약 85%를 얻어"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "Gazet Magazine",
+   "date": "2026-12-26",
+   "url": "https://gazetmagazine.com/stories/vienna-new-years-concert-2027-tugan-sokhiev-time-tv-josef-strauss",
+   "pic": "keys",
+   "word": "encore",
+   "ipa": "/ˈɑːnkɔːr/",
+   "en": {
+    "title": "Vienna’s New Year concert turns to the other Strauss",
+    "body": "On January 1 the Vienna Philharmonic plays its famous New Year’s Concert. This time it marks 200 years since the birth of Josef Strauss, brother of the ‘Blue Danube’ composer.",
+    "facts": [
+     "Josef trained as an engineer but wrote more than 280 works. The program includes his waltzes ‘Dynamiden’ and ‘Sphärenklänge’, whose name means ‘music of the spheres’.",
+     "Tugan Sokhiev, born in North Ossetia in 1977, leads this concert for the first time. He first worked with the orchestra in Seoul in 2009.",
+     "The end stays the same every year: ‘The Blue Danube’, then the ‘Radetzky March’ with the audience clapping. The hall holds under 1,800 people, so tickets are drawn by lottery."
+    ],
+    "def": "An extra piece played at the end of a concert.",
+    "em": "the other Strauss",
+    "line": "200 years since the birth of Josef Strauss"
+   },
+   "ko": {
+    "title": "빈 신년 음악회, 올해는 ‘다른 슈트라우스’",
+    "body": "빈 필하모닉이 1월 1일 신년 음악회를 연다. 이번에는 ‘푸른 도나우’ 작곡가의 동생 요제프 슈트라우스가 태어난 지 200년이 된 것을 기념한다.",
+    "facts": [
+     "요제프는 공학을 배운 기술자였지만 280곡이 넘는 작품을 남겼다. ‘디나미덴’과 ‘천체의 음악’ 같은 왈츠가 연주된다.",
+     "지휘는 1977년 북오세티야에서 태어난 투간 소키예프가 맡는다. 이 음악회는 처음이다. 빈 필과는 2009년 서울에서 처음 만났다.",
+     "끝 곡은 해마다 같다. ‘푸른 도나우’에 이어 ‘라데츠키 행진곡’에서 관객이 손뼉을 친다. 자리가 1,800석이 안 돼 표는 추첨으로 판다."
+    ],
+    "def": "공연 끝에 덧붙여 연주하는 곡.",
+    "em": "다른 슈트라우스",
+    "line": "태어난 지 200년"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "Literary Hub",
+   "date": "2026-12-02",
+   "url": "https://lithub.com/2026-was-the-year-of-the-classicist/",
+   "pic": "boat",
+   "word": "antiquity",
+   "ipa": "/ænˈtɪkwəti/",
+   "en": {
+    "title": "Why did people get angry about ancient Greek in 2026?",
+    "body": "Critic Duncan Nortier calls 2026 the year of the classicist, a scholar of ancient Greece and Rome. Anne Carson won the Nobel Prize, and a film sent readers back to Homer.",
+    "facts": [
+     "Emily Wilson’s 2017 translation of ‘The Odyssey’ became a bestseller after Christopher Nolan’s film. The essay says Carson is the first classicist to win the Nobel since 1902.",
+     "Both women drew angry reactions. Nortier says some critics on the right, and some lovers of ‘the classics’, miss a past that never really existed.",
+     "For him, reading old books is a talk between past and present. This is one writer’s opinion, and it groups together critics who may have quite different reasons."
+    ],
+    "def": "The ancient past, especially Greek and Roman times.",
+    "em": "ancient Greek",
+    "line": "the year of the classicist"
+   },
+   "ko": {
+    "title": "2026년, 고대 그리스가 왜 화를 불렀나",
+    "body": "평론가 덩컨 노티어는 2026년을 ‘고전학자의 해’라고 부른다. 고전학자 앤 카슨이 노벨 문학상을 받았고, 영화 덕에 호메로스를 다시 읽는 사람이 늘었다.",
+    "facts": [
+     "크리스토퍼 놀런의 영화가 나온 뒤 에밀리 윌슨이 2017년에 옮긴 ‘오디세이아’가 많이 팔렸다. 고전학자의 노벨상은 1902년 이후 처음이라고 한다.",
+     "두 사람에게 화를 낸 이들도 많았다. 노티어는 일부 우파 논객과 고전 애호가가 실제로는 없었던 과거를 그리워한다고 본다.",
+     "그에게 고전 읽기는 과거와 현재의 대화다. 한 사람의 의견이며, 비판한 까닭이 저마다 다를 수 있는데도 하나로 묶었다는 한계가 있다."
+    ],
+    "def": "고대, 특히 그리스와 로마 시대.",
+    "em": "고대 그리스",
+    "line": "고전학자의 해"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "Meduza",
+   "date": "2026-12-30",
+   "url": "https://meduza.io/en/news/2026/12/30/kremlin-announces-new-round-of-ukraine-peace-talks-in-january-after-putin-calls-trump",
+   "pic": "columns",
+   "word": "mediate",
+   "ipa": "/ˈmiːdieɪt/",
+   "en": {
+    "title": "Kremlin says Ukraine peace talks will resume in January",
+    "body": "Russia says a new round of talks to end the war in Ukraine will be held in Abu Dhabi in January. It says Putin and Trump agreed on this by phone, and the US will join.",
+    "facts": [
+     "The news comes from Putin’s aide Yuri Ushakov, who said Russia asked for the call. Ukraine had not yet commented when Meduza published its report.",
+     "Russia, Ukraine and the US last met this way in Abu Dhabi in early November. They agreed on a large exchange of prisoners, which took place in December.",
+     "The hardest question, who controls which land, is still open. The report gives no exact date for the talks and does not say what either side might offer."
+    ],
+    "def": "To help two sides in a fight reach an agreement.",
+    "em": "peace talks",
+    "line": "Putin and Trump agreed on this by phone"
+   },
+   "ko": {
+    "title": "러시아 “1월에 우크라이나 평화 협상 재개”",
+    "body": "러시아가 우크라이나 전쟁을 끝내기 위한 새 협상이 1월 아부다비에서 열린다고 밝혔다. 푸틴과 트럼프가 전화로 합의했고 미국도 참여한다고 했다.",
+    "facts": [
+     "푸틴의 보좌관 유리 우샤코프가 전한 내용으로, 통화는 러시아가 먼저 요청했다고 한다. 메두자 보도 때까지 우크라이나는 입장을 내지 않았다.",
+     "러시아, 우크라이나, 미국은 11월 초에도 아부다비에서 만났다. 그때 합의한 대규모 포로 교환은 12월에 이루어졌다.",
+     "가장 어려운 영토 문제는 아직 풀리지 않았다. 기사에는 정확한 날짜도, 양쪽이 무엇을 내놓을지도 나오지 않는다."
+    ],
+    "def": "다투는 두 쪽 사이에서 합의를 돕다.",
+    "em": "평화 협상",
+    "line": "푸틴과 트럼프가 전화로 합의"
+   }
+  }
+ ]
+}
