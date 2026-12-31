@@ -30,7 +30,7 @@
   },
   {
    "url": "https://en.yna.co.kr/RSS/news.xml",
-   "items": 95
+   "items": 101
   },
   {
    "url": "https://english.hani.co.kr/rss/english_edition/",
@@ -38,11 +38,11 @@
   },
   {
    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-   "items": 27
+   "items": 34
   },
   {
    "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-   "items": 75
+   "items": 72
   },
   {
    "url": "https://feeds.npr.org/1004/rss.xml",
@@ -110,11 +110,11 @@
   },
   {
    "url": "https://rss.dw.com/rdf/rss-en-world",
-   "items": 13
+   "items": 11
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml",
-   "items": 28
+   "items": 27
   },
   {
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
@@ -231,7 +231,7 @@
   },
   {
    "url": "https://www.theguardian.com/books/rss",
-   "items": 29
+   "items": 27
   },
   {
    "url": "https://www.theguardian.com/music/hip-hop/rss",
@@ -239,7 +239,7 @@
   },
   {
    "url": "https://www.theguardian.com/music/rss",
-   "items": 29
+   "items": 30
   },
   {
    "url": "https://www.theguardian.com/science/language/rss",
@@ -267,16 +267,16 @@
   }
  ],
  "found": {
-  "linguistics": 3,
-  "music": 45,
-  "politics": 226,
-  "math": 5,
-  "literature": 51,
-  "memes": 11
+  "linguistics": 4,
+  "music": 52,
+  "politics": 208,
+  "math": 7,
+  "literature": 49,
+  "memes": 13
  },
  "signals": {
   "mastodon": "ok, 60 links",
-  "wikipedia": "ok, 809 names from 2026-12-29",
+  "wikipedia": "ok, 805 names from 2026-12-30",
   "hacker_news": "0 failed"
  }
 }
