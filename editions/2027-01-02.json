@@ -1,0 +1,372 @@
+{
+ "date": "2027-01-02",
+ "items": [
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "Daily Times",
+   "date": "2027-01-01",
+   "url": "https://dailytimes.com.pk/1604777/catherine-pollard-becomes-uns-first-woman-leader/",
+   "pic": "globe",
+   "word": "caretaker",
+   "ipa": "/ˈkerˌteɪkər/",
+   "en": {
+    "title": "A woman leads the UN for the first time, for two months",
+    "body": "Catherine Pollard of Guyana became caretaker secretary-general on January 1. António Guterres has finished his second term, and countries have not yet chosen who comes next.",
+    "facts": [
+     "The General Assembly appointed her on December 23, after the Security Council recommended her. She serves until February 28 and cannot be a candidate for the permanent job.",
+     "Pollard joined the UN in 1989. Before this, she was the under-secretary-general in charge of management. Daily Times says the UN last turned to a temporary leader in 1961.",
+     "Spanish outlet Demócrata says the Security Council could not agree on a successor. The two reports do not say which countries disagreed, or what happens if there is no choice by March."
+    ],
+    "def": "Doing a job for a short time until someone is chosen.",
+    "em": "first time",
+    "line": "countries have not yet chosen who comes next"
+   },
+   "ko": {
+    "title": "유엔 첫 여성 수장, 임기는 두 달",
+    "body": "가이아나 출신 캐서린 폴라드가 1월 1일 유엔 임시 사무총장이 됐다. 안토니우 구테흐스의 두 번째 임기가 끝났지만 다음 사무총장은 아직 정해지지 않았다.",
+    "facts": [
+     "안전보장이사회가 추천하고 총회가 12월 23일 임명했다. 임기는 2월 28일까지이고, 정식 사무총장 후보로는 나설 수 없다.",
+     "1989년 유엔에 들어와 직전까지 관리 업무를 맡은 사무차장이었다. 데일리 타임스는 유엔이 임시 수장을 둔 것이 1961년 이후 처음이라고 전했다.",
+     "스페인 매체 데모크라타는 안보리가 후임을 합의하지 못했다고 전했다. 어느 나라가 맞섰는지, 3월까지 못 정하면 어떻게 되는지는 두 기사에 없다."
+    ],
+    "def": "새 사람이 정해질 때까지 잠시 일을 맡은.",
+    "em": "첫 여성 수장",
+    "line": "다음 사무총장은 아직 정해지지 않았다"
+   }
+  },
+  {
+   "cat": "math",
+   "source": "TechCrunch",
+   "date": "2026-12-31",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "pic": "torus",
+   "word": "skeptic",
+   "ipa": "/ˈskeptɪk/",
+   "en": {
+    "title": "AI is making math that looks strange even to experts",
+    "body": "TechCrunch, citing The New York Times, says OpenAI’s AI agents mixed ideas into a method now called ‘tensor geometry’. It reportedly led to a proof of the Riemann hypothesis.",
+    "facts": [
+     "The method is said to have grown from a problem about circuits in computer chips. It was then used on a big algebra problem, and after that on Riemann’s question about prime numbers.",
+     "Oxford’s James Maynard, once a skeptic, says AI is starting to build real theories. Writer Steven Johnson, who works at Google, says most new ideas are remixes of old ones anyway.",
+     "Top mathematicians say they do not fully understand the method yet. People also chose the big questions. Who was first is disputed, as an Anthropic researcher announced a proof earlier."
+    ],
+    "def": "A person who doubts that something is true.",
+    "em": "strange",
+    "line": "mixed ideas into a method"
+   },
+   "ko": {
+    "title": "전문가 눈에도 낯선 수학을 만드는 AI",
+    "body": "테크크런치는 뉴욕타임스를 인용해, 오픈AI의 AI가 여러 아이디어를 섞어 ‘텐서 기하학’이라는 방법을 만들고 리만 가설까지 증명한 것으로 알려졌다고 전했다.",
+    "facts": [
+     "컴퓨터 칩의 회로에 관한 문제를 풀다가 나온 방법이라고 한다. 이어서 대수학의 큰 문제에, 그다음에는 소수에 관한 리만 가설에 쓰였다.",
+     "AI를 의심하던 옥스퍼드대 제임스 메이너드는 AI가 진짜 이론을 세우기 시작했다고 본다. 구글의 스티븐 존슨은 새 생각은 대부분 옛것의 조합이라고 말한다.",
+     "최고의 수학자들도 이 방법을 아직 다 이해하지 못했다고 한다. 큰 질문을 고른 것은 사람이다. 앤트로픽 연구원이 먼저 증명을 발표해 누가 처음인지도 다툰다."
+    ],
+    "def": "어떤 것이 사실인지 의심하는 사람.",
+    "em": "낯선 수학",
+    "line": "여러 아이디어를 섞어"
+   }
+  },
+  {
+   "cat": "linguistics",
+   "source": "Michigan Public",
+   "date": "2027-01-01",
+   "url": "https://michiganpublic.org/education/2027-01-01/maxxing-slopaganda-and-hits-different-make-lake-superior-state-universitys-annual-banished-words-list",
+   "pic": "type",
+   "word": "banish",
+   "ipa": "/ˈbænɪʃ/",
+   "en": {
+    "title": "Ten words a US university wants to ‘banish’ in 2027",
+    "body": "Lake Superior State University’s yearly list names words that people are tired of hearing. This year it includes two that were also picked as words of the year.",
+    "facts": [
+     "‘Slopaganda’ was Oxford’s word of 2026 and ‘maxxing’ was Dictionary.com’s. Also listed are ‘low-key’, ‘vibe coding’, ‘hits different’, ‘masterclass’ and ‘of course’.",
+     "People send in words with a reason. One says ‘beloved’ is too strong when ‘popular’ would do. Another says ‘of course’ often replaces a simple ‘you’re welcome’.",
+     "The school has done this for about 50 years, and nobody has to obey it. It is built from people’s complaints, not a study, and the report gives no vote counts."
+    ],
+    "def": "To send someone or something away and not allow it back.",
+    "em": "banish",
+    "line": "words that people are tired of hearing"
+   },
+   "ko": {
+    "title": "미국 대학이 뽑은 2027년 ‘추방할 말’ 10개",
+    "body": "레이크 슈피리어 주립대가 해마다 내는 목록으로, 사람들이 듣기 지겨워하는 말을 모았다. 올해는 다른 곳에서 ‘올해의 단어’로 뽑힌 말도 둘 들어갔다.",
+    "facts": [
+     "‘슬로파간다’는 옥스퍼드, ‘맥싱’은 딕셔너리닷컴이 고른 2026년의 단어다. ‘low-key’, ‘vibe coding’, ‘of course’도 올랐다.",
+     "사람들이 이유를 적어 단어를 보낸다. ‘인기 있는’이면 될 자리에 ‘사랑받는(beloved)’을 쓰는 것은 지나치다는 의견이 그런 예다.",
+     "50년쯤 이어진 행사이고 따라야 할 의무는 없다. 연구가 아니라 사람들의 불평을 모은 것이며, 단어마다 몇 명이 추천했는지는 기사에 없다."
+    ],
+    "def": "멀리 쫓아내고 돌아오지 못하게 하다.",
+    "em": "추방할 말",
+    "line": "사람들이 듣기 지겨워하는 말"
+   }
+  },
+  {
+   "cat": "memes",
+   "source": "밈캐치 (MemeCatch)",
+   "date": "2026-12-26",
+   "url": "https://catchmeme.com/memes/rqjcm7af-%EA%B3%B6%EA%B0%90-%EC%B1%8C%EB%A6%B0%EC%A7%80",
+   "pic": "smile",
+   "word": "pun",
+   "ipa": "/pʌn/",
+   "en": {
+    "title": "Late again? In Korea, say sorry with a dried persimmon",
+    "body": "‘Got gam’, short for ‘I’ll be there soon’, sounds just like ‘gotgam’, a dried persimmon. So late friends say ‘Sorry, now gotgam’ and do a short dance.",
+    "facts": [
+     "MemeCatch traces it to an October 26 YouTube Short by the creator Waeyo-ssaem. He asked for remixes the next day, and the K-pop group NMIXX’s channel posted one in November.",
+     "How to use it: text the pun, then say when you will arrive. The site warns against sending only the joke to a friend who has already been waiting for a long time.",
+     "The pun now also advertises a persimmon festival in Sangju, set for January 22 to 24. The page dates from December 2 and was updated on the 26th. An earlier video may exist."
+    ],
+    "def": "A joke that uses words that sound the same.",
+    "em": "dried persimmon",
+    "line": "sounds just like ‘gotgam’"
+   },
+   "ko": {
+    "title": "늦었을 때 하는 말, “미안 이제 곶감”",
+    "body": "‘곧 간다’를 줄인 ‘곧 감’이 ‘곶감’과 똑같이 들린다는 말장난이다. 약속에 늦은 사람이 “미안 이제 곶감”이라고 하며 짧은 춤을 춘다.",
+    "facts": [
+     "밈캐치는 10월 26일 크리에이터 왜요쌤이 올린 유튜브 쇼츠를 시작으로 본다. 다음 날 따라 해 달라는 영상이 나왔고, 11월에는 엔믹스 채널도 참여했다.",
+     "쓰는 법: 곶감이라고 보낸 뒤 언제 도착하는지도 말한다. 오래 기다린 친구에게 사과 없이 이 말만 보내지는 말라고 밈캐치는 권한다.",
+     "1월 22~24일로 잡힌 상주곶감축제 홍보에도 쓰인다. 12월 2일에 나와 26일에 고친 글이다. 더 이른 영상이 있을 수도 있다."
+    ],
+    "def": "소리가 같은 말을 이용한 농담.",
+    "em": "곶감",
+    "line": "‘곶감’과 똑같이 들린다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "The Irish Times",
+   "date": "2026-11-14",
+   "url": "https://www.irishtimes.com/culture/books/review/2026/11/07/birth-of-a-culture-by-grandmaster-flash-a-proud-and-generous-account-of-the-birth-of-hip-hop/",
+   "pic": "wave",
+   "word": "ambivalent",
+   "ipa": "/æmˈbɪvələnt/",
+   "en": {
+    "title": "The boy who took machines apart and helped build hip-hop",
+    "body": "Joseph Saddler, known as Grandmaster Flash, tells how DJs in the 1970s Bronx made new music from pieces of old records. Scoop Jackson co-wrote the book.",
+    "facts": [
+     "As a child he was beaten for touching his father’s record player. He later took home appliances apart, and his mother sent him to a trade school to train as an electrician.",
+     "His skill was joining short parts of songs on the beat, before digital tools. The group’s hit ‘The Message’ came out under his name, but he and his style are not on it.",
+     "Historian Daniel Geary says Flash gives credit to others, especially women, and is ambivalent about how hip-hop spread. He also finds the book rambling and less focused on the 1980s."
+    ],
+    "def": "Having both good and bad feelings about something.",
+    "em": "hip-hop",
+    "line": "made new music from pieces of old records"
+   },
+   "ko": {
+    "title": "기계를 뜯던 소년, 힙합을 만들다",
+    "body": "그랜드마스터 플래시로 불리는 조지프 새들러가 책을 냈다. 1970년대 뉴욕 브롱크스의 DJ들이 옛 음반 조각으로 새 음악을 만든 이야기다.",
+    "facts": [
+     "어릴 때 아버지의 턴테이블을 만졌다가 매를 맞았다. 그 뒤 집 안의 전자제품을 뜯어 보았고, 어머니는 그를 전기 기술을 배우는 학교에 보냈다.",
+     "디지털 기기가 없던 때에 노래의 짧은 부분을 박자에 맞춰 이어 붙였다. 정작 그의 이름이 붙은 히트곡 ‘더 메시지’에는 그가 나오지 않는다.",
+     "역사학자 대니얼 기어리는 플래시가 다른 이들, 특히 여성의 공을 인정한다고 평했다. 다만 이야기가 때로 늘어지고 1980년대에서 초점이 흐려진다고 했다."
+    ],
+    "def": "좋은 마음과 싫은 마음이 함께 드는.",
+    "em": "힙합",
+    "line": "옛 음반 조각으로 새 음악을 만든"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "BBC Culture / Yahoo",
+   "date": "2026-12-29",
+   "url": "https://www.yahoo.com/entertainment/articles/40-best-books-look-forward-105942074.html",
+   "pic": "boat",
+   "word": "infiltrate",
+   "ipa": "/ɪnˈfɪltreɪt/",
+   "en": {
+    "title": "A new Ishiguro novel is coming in March",
+    "body": "BBC Culture lists 40 books to look for in 2027. One is Kazuo Ishiguro’s ninth novel, about a woman who infiltrates a secret group spreading Nazi propaganda.",
+    "facts": [
+     "Its title is ‘Miss Lambert Steps Aboard Danger’. A man named Richard looks back on meeting her. Percival Everett’s ‘Serious Music’, about a Black musician in the 1920s, is also due in March.",
+     "Nick Hornby’s first novel in seven years, ‘Cash Out’, comes in January. It is a romantic comedy set while the soccer team Leicester City was winning the league in 2015–16.",
+     "Brit Bennett’s ‘The Last Diva’, about two rival singers, follows in June. This is one writer’s choice, made before most of the books are out, and release dates can change."
+    ],
+    "def": "To join a group secretly in order to learn about it.",
+    "em": "Ishiguro",
+    "line": "a secret group spreading Nazi propaganda"
+   },
+   "ko": {
+    "title": "이시구로의 새 소설, 3월에 나온다",
+    "body": "BBC 컬처가 2027년에 나올 기대작 40권을 꼽았다. 가즈오 이시구로의 아홉 번째 장편은 나치 선전을 퍼뜨리는 비밀 조직에 숨어든 여자의 이야기다.",
+    "facts": [
+     "원제는 ‘Miss Lambert Steps Aboard Danger’이고, 리처드라는 남자가 그녀와의 만남을 떠올린다. 퍼시벌 에버렛의 새 소설도 3월에 나온다.",
+     "닉 혼비가 7년 만에 쓴 장편 ‘Cash Out’은 1월에 나온다. 축구팀 레스터 시티가 우승한 2015~16 시즌이 배경인 로맨틱 코미디다.",
+     "브릿 베넷이 두 라이벌 가수를 그린 ‘The Last Diva’는 6월 예정이다. 대부분 나오기 전에 한 필자가 고른 목록이고, 출간일은 바뀔 수 있다."
+    ],
+    "def": "정체를 숨기고 조직에 들어가다.",
+    "em": "새 소설",
+    "line": "비밀 조직에 숨어든 여자"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "kr",
+   "source": "쿠키뉴스 (Kukinews)",
+   "date": "2027-01-01",
+   "url": "https://www.kukinews.com/article/view/kuk202701010015",
+   "pic": "columns",
+   "word": "accountable",
+   "ipa": "/əˈkaʊntəbəl/",
+   "en": {
+    "title": "Korea’s two main parties start 2027 still far apart",
+    "body": "In New Year messages, both parties promised to help with daily costs. They disagree on the Democratic Party’s push to impeach Chief Justice Cho Hee-de.",
+    "facts": [
+     "Democratic Party leader Kim Min-seok says impeachment will restore the constitutional order. SBS reports that he wants five parties to join in holding Cho accountable.",
+     "People Power Party leader Jang Dong-hyeok says the rule of law must be rebuilt. He spoke of students who marched against the impeachment and said they should not have to do so again.",
+     "Both talk about homes and money worries. The Democrats plan to pass three delayed bills in January; the PPP blames the government for high rents. The report does not check these claims."
+    ],
+    "def": "Having to answer for what you have done.",
+    "em": "far apart",
+    "line": "both parties promised to help with daily costs"
+   },
+   "ko": {
+    "title": "새해 첫날에도 엇갈린 여야",
+    "body": "여야 모두 새해 메시지에서 민생을 챙기겠다고 했다. 그러나 더불어민주당이 추진하는 조희대 대법원장 탄핵을 두고는 말이 갈렸다.",
+    "facts": [
+     "민주당 김민석 대표는 탄핵으로 헌정 질서를 바로 세우겠다고 했다. SBS에 따르면 국민의힘을 뺀 다섯 정당이 함께 책임을 묻겠다고도 했다.",
+     "국민의힘 장동혁 대표는 법치를 다시 세워야 한다고 했다. 탄핵에 반대하며 행진한 학생들을 들어, 청년이 다시 거리로 나서지 않게 하겠다고 했다.",
+     "민주당은 미뤄 둔 민생 법안 3건을 1월에 처리하겠다고 한다. 국민의힘은 전월세 상승이 정부 탓이라고 한다. 기사는 양쪽 주장을 따로 검증하지 않았다."
+    ],
+    "def": "한 일에 대해 책임을 져야 하는.",
+    "em": "엇갈린 여야",
+    "line": "민생을 챙기겠다고 했다"
+   }
+  },
+  {
+   "cat": "music",
+   "source": "Rolling Out",
+   "date": "2026-12-31",
+   "url": "https://rollingout.com/2026/12/31/black-musicians-who-died-in-2026/",
+   "pic": "candle",
+   "word": "tribute",
+   "ipa": "/ˈtrɪbjuːt/",
+   "en": {
+    "title": "From jazz to techno, remembering voices lost in 2026",
+    "body": "Rolling Out’s year-end tribute looks back at Black musicians who died in 2026. They include jazz saxophonist Sonny Rollins, who lived to 95, and singer Cassandra Wilson.",
+    "facts": [
+     "Rollins is remembered for practicing on New York’s Williamsburg Bridge. Maceo Parker, who died on December 1 at 83, played saxophone with James Brown, Parliament and Prince.",
+     "Some were heard more than seen. James Gadson played drums on Bill Withers’s ‘Lean on Me’. Nedra Talley-Ross sang with the Ronettes on ‘Be My Baby’.",
+     "Juan Atkins, who helped create Detroit techno, is here too. It is a personal tribute, not a full list: for most people it gives an age but no date or cause of death."
+    ],
+    "def": "Something said or done to show respect for someone.",
+    "em": "voices lost in 2026",
+    "line": "Black musicians who died in 2026"
+   },
+   "ko": {
+    "title": "재즈에서 테크노까지, 2026년에 떠난 음악가들",
+    "body": "롤링 아웃이 2026년에 세상을 떠난 흑인 음악가들을 기리는 글을 실었다. 95세까지 산 재즈 색소폰 연주자 소니 롤린스와 가수 커샌드라 윌슨도 있다.",
+    "facts": [
+     "롤린스는 뉴욕 윌리엄스버그 다리에서 연습한 일로도 기억된다. 12월 1일 83세로 숨진 메이시오 파커는 제임스 브라운, 프린스와 함께 연주했다.",
+     "얼굴보다 소리로 알려진 이들도 있다. 제임스 개드슨은 빌 위더스의 ‘린 온 미’에서 드럼을 쳤고, 네드라 탤리로스는 로네츠에서 노래했다.",
+     "디트로이트 테크노를 연 후안 앳킨스도 실렸다. 모든 이를 담은 명단은 아니다. 대부분 나이만 적혀 있고 사망 날짜나 원인은 나오지 않는다."
+    ],
+    "def": "누군가를 기리는 말이나 행동.",
+    "em": "떠난 음악가들",
+    "line": "흑인 음악가들을 기리는 글"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "world",
+   "source": "The National",
+   "date": "2027-01-01",
+   "url": "https://www.thenationalnews.com/news/mena/2027/01/01/nothing-imminent-trump-coy-about-renewed-strikes-on-misbehaving-iran/",
+   "pic": "hourglass",
+   "word": "imminent",
+   "ipa": "/ˈɪmɪnənt/",
+   "en": {
+    "title": "Trump says no strike on Iran is ‘imminent’",
+    "body": "Asked in Florida about new strikes, Trump said nothing was imminent but that Iran was ‘misbehaving’. He added that he would not tell reporters if an attack were planned.",
+    "facts": [
+     "US media had reported that he was weighing strikes as talks stalled and attacks in the Strait of Hormuz grew. The Wall Street Journal said he had not decided. Oil rose 6% on Thursday.",
+     "Iran’s foreign minister, Abbas Araghchi, says its forces are more prepared than ever. He says he sees no serious sign that the US wants to end the war.",
+     "Qatar and Oman held talks on Thursday to try to help. The UN’s shipping agency says at least seven sailors were killed in December. What either side will do next is not known."
+    ],
+    "def": "About to happen very soon.",
+    "em": "imminent",
+    "line": "he would not tell reporters"
+   },
+   "ko": {
+    "title": "트럼프 “이란 공습, 임박한 것 없다”",
+    "body": "트럼프 대통령은 플로리다에서 이란 공습 계획을 묻자 임박한 것은 없지만 이란이 ‘잘못 행동하고 있다’고 답했다. 계획이 있어도 말하지 않을 것이라고 했다.",
+    "facts": [
+     "앞서 미국 언론은 대화가 막히고 호르무즈 해협 공격이 늘자 그가 공습을 저울질한다고 전했다. 월스트리트저널은 결정된 것이 없다고 했다. 유가는 목요일 6% 올랐다.",
+     "아락치 이란 외무장관은 군이 어느 때보다 준비돼 있다고 했다. 미국이 전쟁을 끝내려는 진지한 뜻은 보이지 않는다고도 말했다.",
+     "카타르와 오만이 목요일 중재에 나섰다. 유엔 해운 기구에 따르면 12월에 선원이 적어도 7명 숨졌다. 두 나라가 다음에 어떻게 할지는 알 수 없다."
+    ],
+    "def": "곧 일어날 것 같은.",
+    "em": "임박한 것",
+    "line": "계획이 있어도 말하지 않을 것"
+   }
+  },
+  {
+   "cat": "literature",
+   "source": "The Marginalian",
+   "date": "2026-12-30",
+   "url": "https://www.themarginalian.org/2020/12/31/new-years-eve-rebecca-elson/",
+   "pic": "spark",
+   "word": "orbit",
+   "ipa": "/ˈɔːrbɪt/",
+   "en": {
+    "title": "An astronomer’s poem for the last night of the year",
+    "body": "Rebecca Elson studied the stars and wrote poems. In one about New Year’s Eve, people light fires as the Earth comes back to the same place in its orbit.",
+    "facts": [
+     "Born in 1960, Elson first saw the Andromeda galaxy as a university student. At 26 she won a place in Princeton to work with the first data from the Hubble Space Telescope.",
+     "At 29 she learned she had a rare blood cancer. She kept working on both science and poetry until she died at 39, leaving 56 papers and a book, ‘A Responsibility to Awe’.",
+     "Essayist Maria Popova says Elson wrote the poem knowing she had few new years left, and hears in it a love of life larger than one person. That is Popova’s reading, not the poet’s own words."
+    ],
+    "def": "The path of an object moving around a star or planet.",
+    "em": "astronomer’s poem",
+    "line": "comes back to the same place in its orbit"
+   },
+   "ko": {
+    "title": "천문학자가 쓴 한 해 마지막 밤의 시",
+    "body": "리베카 엘슨은 별을 연구하며 시를 썼다. 새해 전날을 그린 시에서 지구가 궤도의 같은 자리로 돌아오는 동안 사람들은 불을 피운다.",
+    "facts": [
+     "1960년에 태어나 대학생 때 안드로메다은하를 처음 보았다. 26세에는 프린스턴에서 허블 우주망원경의 첫 자료를 연구할 기회를 얻었다.",
+     "29세에 드문 혈액암 진단을 받고도 연구와 시를 놓지 않았다. 39세에 세상을 떠나며 논문 56편과 시집 ‘경외할 책임’(원제 직역)을 남겼다.",
+     "글쓴이 마리아 포포바는 엘슨이 남은 새해가 얼마 없음을 알고 이 시를 썼다고 말한다. 한 사람의 삶보다 큰 사랑이 느껴진다는 것은 포포바의 해석이다."
+    ],
+    "def": "별이나 행성의 둘레를 도는 길.",
+    "em": "천문학자",
+    "line": "궤도의 같은 자리로 돌아오는"
+   }
+  },
+  {
+   "cat": "politics",
+   "area": "kr",
+   "source": "The Korea Times",
+   "date": "2027-01-01",
+   "url": "https://www.koreatimes.co.kr/southkorea/20270101/lee-vows-to-tackle-polarization-in-new-year-address",
+   "pic": "umbrella",
+   "word": "polarization",
+   "ipa": "/ˌpoʊlərəˈzeɪʃən/",
+   "en": {
+    "title": "Korea’s president puts the wealth gap first for 2027",
+    "body": "In his New Year address, President Lee Jae Myung promised to work on economic polarization. He said many people are still struggling even as the economy recovers.",
+    "facts": [
+     "He named three areas: homes, jobs and financial support. On homes, he promised a steadier rental market, lower costs for residents and a faster supply of new housing.",
+     "He asked industries that are doing well to share their gains by choice. He also plans to move more public offices out of the Seoul area and keep AI from widening the gap.",
+     "Lee pointed to $1 trillion in exports and 20 million visitors in 2026. The report gives no budget for the plans and no reply from the opposition, which blames his government for high rents."
+    ],
+    "def": "A split into two groups that are far apart.",
+    "em": "wealth gap",
+    "line": "work on economic polarization"
+   },
+   "ko": {
+    "title": "이 대통령 신년사, 첫손에 꼽은 것은 양극화",
+    "body": "이재명 대통령이 신년사에서 경제 양극화를 줄이는 데 힘쓰겠다고 했다. 경제는 나아지고 있지만 여전히 살기 힘든 사람이 많다고 말했다.",
+    "facts": [
+     "집과 일자리, 금융 지원을 세 가지 과제로 들었다. 전월세 시장을 안정시키고 주거비 부담을 덜며 집을 더 빨리 공급하겠다고 했다.",
+     "호황을 누리는 업계에는 이익을 스스로 나눠 달라고 했다. 공공기관을 수도권 밖으로 옮기고, AI가 격차를 키우지 않게 하겠다고도 했다.",
+     "2026년 성과로 수출 1조 달러와 관광객 2천만 명을 들었다. 기사에는 예산도, 야당의 답도 없다. 국민의힘은 임대료 상승이 정부 탓이라고 말해 왔다."
+    ],
+    "def": "둘로 갈라져 사이가 크게 벌어지는 것.",
+    "em": "양극화",
+    "line": "경제 양극화를 줄이는 데"
+   }
+  }
+ ]
+}
